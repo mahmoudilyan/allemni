@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "tr.a1.pronunciation.alphabet-letters",
+    "level": "A1",
+    "type": "pronunciation",
+    "title": "Turkish alphabet and letter-sound mapping",
+    "description": "29 letters, one sound per letter: c = /dʒ/ (like Arabic ج), ç = /tʃ/, ş = /ʃ/ (ش), j = /ʒ/, and dotted/dotless i/ı are different letters. Arabic speakers already have most consonants; the new work is the vowels.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "cami", "en": "mosque (c = j, from Arabic جامع)", "audio": true },
+      { "tr": "çay", "en": "tea", "audio": true },
+      { "tr": "şeker", "en": "sugar", "audio": true },
+      { "tr": "ılık / ilik", "en": "lukewarm / buttonhole (ı vs i)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Phonological control A1: 'Pronunciation of a very limited repertoire of learnt words and phrases can be understood with some effort'"],
+    "tasks": ["Listen-and-tap: hear 20 words and pick the correct spelling (c/ç, s/ş, i/ı minimal pairs)"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.pronunciation.eight-vowels",
+    "level": "A1",
+    "type": "pronunciation",
+    "title": "The eight vowels (front/back, rounded/unrounded)",
+    "description": "Distinguish a e ı i o ö u ü along front/back and rounded/unrounded axes; this grid is the basis of vowel harmony. Arabic has 3 vowel qualities, so ı, ö, ü and e/a contrasts need deliberate ear training.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "kız / kiz", "en": "girl / (non-word) — ı vs i", "audio": true },
+      { "tr": "göz / güz", "en": "eye / autumn — ö vs ü", "audio": true },
+      { "tr": "sol / söl", "en": "left / (non-word) — o vs ö", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Phonological control A1 (sound articulation)"],
+    "tasks": ["Minimal-pair discrimination drill (ı/i, ö/o, ü/u) with spaced repetition", "Record yourself reading 10 vowel-contrast words; AI scores intelligibility"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.pronunciation.soft-g",
+    "level": "A1",
+    "type": "pronunciation",
+    "title": "Yumuşak g (ğ)",
+    "description": "ğ is never pronounced as a consonant in standard Istanbul Turkish; it lengthens the preceding vowel or glides between vowels. Do not pronounce it like Arabic غ.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "dağ", "en": "mountain (daa)", "audio": true },
+      { "tr": "değil", "en": "not (deyil)", "audio": true },
+      { "tr": "öğretmen", "en": "teacher (öö-retmen)", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.eight-vowels"],
+    "can_do_refs": ["CEFR CV 2020 Phonological control A1"],
+    "tasks": ["Shadow 8 ğ-words after native audio; compare waveform length of the vowel"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.pronunciation.word-stress",
+    "level": "A1",
+    "type": "pronunciation",
+    "title": "Word stress basics",
+    "description": "Stress usually falls on the last syllable and moves as suffixes are added; common exceptions are place names (ANkara, İSTanbul), many adverbs (ŞIMdi), and unstressable suffixes like -mI and -DIr.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "kitap → kitaplar → kitaplarım", "en": "book → books → my books (stress moves right)", "audio": true },
+      { "tr": "Ankara", "en": "Ankara (stress on AN)", "audio": true },
+      { "tr": "Geliyor musun?", "en": "Are you coming? (no stress on musun)", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.eight-vowels"],
+    "can_do_refs": ["CEFR CV 2020 Prosodic features A1: 'Can reproduce correctly a limited range of sounds as well as the stress on simple, familiar words and phrases'"],
+    "tasks": ["Tap the stressed syllable in 15 recorded words, then shadow them"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.vowel-harmony-2way",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Two-way vowel harmony (e/a)",
+    "description": "Suffixes with an e/a vowel (e.g. plural -ler/-lar, locative -de/-da) take e after a front last vowel (e i ö ü) and a after a back last vowel (a ı o u).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "ev → evler", "en": "house → houses", "audio": true },
+      { "tr": "okul → okullar", "en": "school → schools", "audio": true },
+      { "tr": "kitap → kitaplar", "en": "book → books (Arabic كتاب, Turkish harmony)", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.eight-vowels"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1: 'Shows only limited control of a few simple grammatical structures and sentence patterns in a learnt repertoire'"],
+    "tasks": ["Rapid-sort drill: drag 30 nouns into -ler or -lar bins under a timer"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 1 'Merhaba' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.vowel-harmony-4way",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Four-way vowel harmony (ı/i/u/ü)",
+    "description": "Suffixes with a high vowel (question -mI, personal endings, possessives, accusative) choose ı after a/ı, i after e/i, u after o/u, ü after ö/ü.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "kız mı? / ev mi? / okul mu? / göz mü?", "en": "a girl? / a house? / a school? / an eye?", "audio": true },
+      { "tr": "Türk'üm", "en": "I am Turkish", "audio": true },
+      { "tr": "doktorum", "en": "I am a doctor", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-2way"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Fill the correct form of mi/mı/mu/mü for 25 words; errors re-enter the SRS queue"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.consonant-assimilation",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Consonant assimilation (d→t, c→ç)",
+    "description": "After a voiceless consonant (f s t k ç ş h p — 'FıSTıKÇı ŞaHaP') suffix-initial d becomes t and c becomes ç: -de → -te, -den → -ten, -di → -ti, -ci → -çi.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "parkta", "en": "in the park", "audio": true },
+      { "tr": "Türkiye'den", "en": "from Türkiye", "audio": true },
+      { "tr": "kitapçı", "en": "bookseller", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-2way"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Mnemonic card 'Fıstıkçı Şahap' + 20-item suffix-choice drill"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.consonant-softening",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Consonant softening (p→b, ç→c, t→d, k→ğ)",
+    "description": "Many nouns ending in p, ç, t, k soften when a vowel-initial suffix is added; most one-syllable words and many loanwords do not (top → topu, saat → saati).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "kitap → kitabım", "en": "book → my book", "audio": true },
+      { "tr": "ağaç → ağacı", "en": "tree → its tree / the tree (acc.)", "audio": true },
+      { "tr": "çocuk → çocuğum", "en": "child → my child", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-4way"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Spot-the-change drill: 20 nouns + suffix, learner types the surface form"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.personal-pronouns",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Personal pronouns and pro-drop",
+    "description": "ben, sen, o, biz, siz, onlar; o covers he/she/it. Pronouns are usually dropped because the verb ending shows the person; siz is also the polite singular 'you'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Ben Mahmut.", "en": "I'm Mahmut.", "audio": true },
+      { "tr": "Siz nasılsınız?", "en": "How are you? (polite)", "audio": true },
+      { "tr": "O öğrenci.", "en": "He/She is a student.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness A1: 'Can establish basic social contact by using the simplest everyday polite forms'"],
+    "tasks": ["Choose sen or siz for 10 social situations (shopkeeper, friend, doctor, child)"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.copula-present",
+    "level": "A1",
+    "type": "grammar",
+    "title": "'To be' — personal endings (-(y)Im, -sIn, -(y)Iz, -sInIz, -lAr)",
+    "description": "Turkish has no separate verb 'to be' in the present; personal endings attach to nouns and adjectives with 4-way harmony and a buffer y after vowels.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Suriyeliyim.", "en": "I am Syrian.", "audio": true },
+      { "tr": "Yorgunsun.", "en": "You are tired.", "audio": true },
+      { "tr": "Öğretmeniz.", "en": "We are teachers.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-4way", "tr.a1.grammar.personal-pronouns"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production A1: 'Can produce simple, mainly isolated phrases about people and places'"],
+    "tasks": ["Build 6 'I am …' sentences about yourself (nationality, job, mood) and record them"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 1 'Merhaba' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.question-particle-mi",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Yes/no questions with mi",
+    "description": "The separate particle mi/mı/mu/mü follows the word being questioned and carries the personal ending in nominal sentences (Öğrenci misin?). It is written apart and is unstressed.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Öğrenci misin?", "en": "Are you a student?", "audio": true },
+      { "tr": "Bu çay mı?", "en": "Is this tea?", "audio": true },
+      { "tr": "Türk müsünüz?", "en": "Are you Turkish? (polite)", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: 'Can ask and answer simple questions'"],
+    "tasks": ["Turn 15 statements into questions; AI asks you 5 yes/no questions and you answer Evet/Hayır + full sentence"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.negation-degil",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Nominal negation with değil",
+    "description": "Negate noun/adjective sentences with değil + personal ending (değilim, değilsin…). Note hayır = 'no' — a false friend for Arabic خير ('good').",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Türk değilim, Suriyeliyim.", "en": "I'm not Turkish, I'm Syrian.", "audio": true },
+      { "tr": "Bu kahve değil, çay.", "en": "This isn't coffee, it's tea.", "audio": true },
+      { "tr": "Hasta değil misin?", "en": "Aren't you ill?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present", "tr.a1.grammar.question-particle-mi"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Correct the AI: it states 8 wrong facts about you, you reply with 'Hayır, … değilim, …-im'"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.demonstratives",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Demonstratives bu / şu / o and burası / şurası / orası",
+    "description": "bu (this, near), şu (that, pointed at), o (that, far); place forms burada/şurada/orada (here/there) and burası (this place).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu ne?", "en": "What is this?", "audio": true },
+      { "tr": "Şu kitap kimin?", "en": "Whose is that book?", "audio": true },
+      { "tr": "Tuvalet orada.", "en": "The toilet is over there.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can ask people for things and give people things'"],
+    "tasks": ["Point-and-ask game: app shows a scene, you ask 'Bu ne?' and the AI answers"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 2 'Buradayım' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.question-words",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Question words",
+    "description": "ne, kim, nerede, nereden, nereye, nasıl, kaç, ne zaman, neden/niçin, hangi; they sit right before the verb or predicate and never combine with mi.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Adın ne?", "en": "What's your name?", "audio": true },
+      { "tr": "Nerelisin?", "en": "Where are you from?", "audio": true },
+      { "tr": "Kaç yaşındasın?", "en": "How old are you?", "audio": true },
+      { "tr": "Ne zaman geliyorsun?", "en": "When are you coming?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: 'Can ask and answer simple questions … on very familiar topics'"],
+    "tasks": ["Interview the AI character 'Ayşe' with 8 question words and fill in her profile card"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.plural-ler",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Plural -ler / -lar",
+    "description": "Add -lEr for plural; it is NOT used after numbers or quantity words (iki kitap, çok insan).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "arkadaşlar", "en": "friends", "audio": true },
+      { "tr": "üç elma", "en": "three apples (no plural suffix)", "audio": true },
+      { "tr": "Çocuklar okulda.", "en": "The children are at school.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-2way"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Count objects in pictures: say 'iki kalem', 'beş bardak' without -ler"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.locative-de",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Locative case -de / -da / -te / -ta",
+    "description": "Marks location 'in/at/on'; combines with personal endings (evdeyim = I'm at home) and with kaç for time (saat kaçta? = at what time?).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Evdeyim.", "en": "I'm at home.", "audio": true },
+      { "tr": "Ofiste misin?", "en": "Are you at the office?", "audio": true },
+      { "tr": "İstanbul'da yaşıyorum.", "en": "I live in Istanbul.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.consonant-assimilation", "tr.a1.grammar.copula-present"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production A1: '… phrases about people and places'"],
+    "tasks": ["Answer the AI's 'Neredesin?' messages at 5 times of day with a locative sentence"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 2 'Buradayım' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.var-yok",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Existence: var / yok",
+    "description": "var = there is / exists, yok = there isn't; with possessives they express 'have' (Arabası var = He has a car). Questions: var mı? / yok mu?",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Yakında eczane var mı?", "en": "Is there a pharmacy nearby?", "audio": true },
+      { "tr": "Ekmek yok.", "en": "There's no bread.", "audio": true },
+      { "tr": "İki kardeşim var.", "en": "I have two siblings.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.locative-de"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can ask people for things'"],
+    "tasks": ["Fridge check role-play: tell the AI flatmate what 'var' and 'yok' for a shopping list"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.postpositions-location",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Location words (önünde, arkasında, yanında, içinde, üstünde, altında, karşısında)",
+    "description": "Spatial relations use noun + location noun with possessive + locative: masanın üstünde = on the table.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Telefon masanın üstünde.", "en": "The phone is on the table.", "audio": true },
+      { "tr": "Banka postanenin karşısında.", "en": "The bank is opposite the post office.", "audio": true },
+      { "tr": "Kedi kapının arkasında.", "en": "The cat is behind the door.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.var-yok", "tr.a1.grammar.genitive-possessive-compound"],
+    "can_do_refs": ["CEFR CV 2020 Understanding instructions/directions A1: 'Can follow short, simple directions'"],
+    "tasks": ["Room-picture task: describe where 6 objects are; AI checks against the image"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 2 'Buradayım' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.possessive-suffixes",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Possessive suffixes (-(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI)",
+    "description": "Ownership is a suffix on the possessed noun: evim (my house), evin, evi, evimiz, eviniz, evleri; buffer s appears in 3rd person after vowels (arabası).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Annem doktor.", "en": "My mother is a doctor.", "audio": true },
+      { "tr": "Adınız ne?", "en": "What is your name? (polite)", "audio": true },
+      { "tr": "Arabası yeni.", "en": "His/her car is new.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-4way", "tr.a1.grammar.consonant-softening"],
+    "can_do_refs": ["CEFR CV 2020 Written production A1: 'Can give information … about matters of personal relevance (e.g. likes and dislikes, family, pets)'"],
+    "tasks": ["Label your own family photo with 'annem, babam, kardeşim…' cards and record a 30-second description"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 4 'Ailem ve Çevrem' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.genitive-possessive-compound",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Genitive + possessive (Ali'nin arabası) and noun compounds (Türk kahvesi)",
+    "description": "Possessor takes genitive -(n)In, possessed takes 3rd-person possessive: Ali'nin evi. Without genitive it forms a compound name: Türk kahvesi, otobüs durağı — structurally like Arabic iḍāfa.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "benim telefonum", "en": "my phone", "audio": true },
+      { "tr": "Ahmet'in kardeşi", "en": "Ahmet's sibling", "audio": true },
+      { "tr": "otobüs durağı", "en": "bus stop (compare Arabic موقف الباص)", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.possessive-suffixes"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Match 12 possessors to possessed items and produce the full phrase aloud"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.present-continuous-iyor",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Present continuous -(I)yor (positive, negative, question)",
+    "description": "The main A1 tense for now, habits and near future: gel-iyor-um; negative -mIyor (gelmiyorum); question with separate mu + person (geliyor musun?). Stems ending in a/e drop the vowel (bekle → bekliyor).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Türkçe öğreniyorum.", "en": "I'm learning Turkish.", "audio": true },
+      { "tr": "Anlamıyorum.", "en": "I don't understand.", "audio": true },
+      { "tr": "Nerede çalışıyorsun?", "en": "Where do you work?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present", "tr.a1.grammar.question-particle-mi"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production A1: 'Can produce simple, mainly isolated phrases about people and places'"],
+    "tasks": ["Conjugation sprint: 10 verbs × 6 persons with SRS", "Tell the AI what 3 family members are doing right now"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 3 'Geliyorum' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.dative-e",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Dative case -(y)A (to/towards)",
+    "description": "Marks destination and indirect object: eve gidiyorum, sana veriyorum. Buffer y after vowels (Ankara'ya); many verbs govern it (bakmak, binmek, başlamak).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Markete gidiyorum.", "en": "I'm going to the market.", "audio": true },
+      { "tr": "Otobüse biniyoruz.", "en": "We're getting on the bus.", "audio": true },
+      { "tr": "Bana bir çay verir misiniz?", "en": "Could you give me a tea?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.present-continuous-iyor", "tr.a1.grammar.vowel-harmony-2way"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1"],
+    "tasks": ["Plan a day: tell the AI 5 places you are going to with -e/-a"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 3 'Geliyorum' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.ablative-den",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Ablative case -den / -dan / -ten / -tan (from)",
+    "description": "Marks origin and source: Suriye'den geliyorum, evden çıkıyorum; also 'than' in comparisons (later) and fixed verbs (korkmak, hoşlanmak).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Halep'ten geliyorum.", "en": "I come from Aleppo.", "audio": true },
+      { "tr": "Saat dokuzdan beşe kadar çalışıyorum.", "en": "I work from nine to five.", "audio": true },
+      { "tr": "Marketten ekmek alıyorum.", "en": "I'm buying bread from the market.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.dative-e", "tr.a1.grammar.consonant-assimilation"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1"],
+    "tasks": ["Answer 'Nerelisin? Nereden geliyorsun?' in 3 different ways to the AI"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.accusative-i",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Accusative case -(y)I (definite object)",
+    "description": "A specific, definite direct object takes -(y)I (Kitabı okuyorum = I'm reading the book); an indefinite one stays bare (Kitap okuyorum = I'm reading a book / doing book-reading).",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Bu filmi seviyorum.", "en": "I love this film.", "audio": true },
+      { "tr": "Su içiyorum.", "en": "I'm drinking water (indefinite).", "audio": true },
+      { "tr": "Seni anlamıyorum.", "en": "I don't understand you.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.present-continuous-iyor", "tr.a1.grammar.consonant-softening"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy A1"],
+    "tasks": ["Definite-or-not drill: 20 sentence pairs, choose bare vs -I, AI explains each error"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.instrumental-ile",
+    "level": "A1",
+    "type": "grammar",
+    "title": "ile / -(y)lA (with, by)",
+    "description": "Means 'with' (company/instrument) and 'by' (transport): annemle, otobüsle, kalemle; also 'and' between nouns (Ali ile Ayşe).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "İşe metroyla gidiyorum.", "en": "I go to work by metro.", "audio": true },
+      { "tr": "Arkadaşımla kahve içiyorum.", "en": "I'm having coffee with my friend.", "audio": true },
+      { "tr": "Kartla ödeyebilir miyim?", "en": "Can I pay by card?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.dative-e"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1"],
+    "tasks": ["Describe how 4 people commute using -la/-le and transport vocab"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.infinitive-istemek",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Infinitive -mAk and 'want to' (istemek)",
+    "description": "Dictionary form is verb + -mek/-mak; 'want to do' = infinitive + istiyorum. Also noun + istiyorum for 'I want X' (polite alternative: … alabilir miyim?).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Türkçe konuşmak istiyorum.", "en": "I want to speak Turkish.", "audio": true },
+      { "tr": "Ne yemek istersin?", "en": "What would you like to eat?", "audio": true },
+      { "tr": "Bir bilet istiyorum.", "en": "I want a ticket.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.present-continuous-iyor"],
+    "can_do_refs": ["CEFR CV 2020 Written production A1: '… likes and dislikes …'"],
+    "tasks": ["Weekend wish-list: say 5 things you want to do; AI asks one follow-up each"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.imperative-requests",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Imperative and polite requests (-(y)In, -(y)InIz, lütfen)",
+    "description": "Bare stem = informal command (gel!); -(y)In / -(y)InIz = polite (gelin, buyurun, oturunuz). Notices use -mAyIn / -mAyInIz (sigara içmeyiniz).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Buyurun.", "en": "Here you are / Please, go ahead.", "audio": true },
+      { "tr": "Lütfen tekrar edin.", "en": "Please repeat.", "audio": true },
+      { "tr": "Durakta inin.", "en": "Get off at the stop.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-4way"],
+    "can_do_refs": ["CEFR CV 2020 Understanding instructions A1: 'Can understand instructions addressed carefully and slowly to them'"],
+    "tasks": ["Follow 6 spoken instructions from the AI by tapping the right picture", "Read 5 public signs (Çekiniz, İtiniz, Sigara içilmez) and match meanings"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.clock-time",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Telling the time (saat kaç? / saat kaçta?)",
+    "description": "Saat kaç? → Saat üç (buçuk). Past/to the hour uses case: üçü çeyrek geçiyor / dörde çeyrek var; 'at' a time uses locative: saat üçte.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Saat kaç? — Saat iki buçuk.", "en": "What time is it? — Half past two.", "audio": true },
+      { "tr": "Ders saat onda başlıyor.", "en": "The lesson starts at ten.", "audio": true },
+      { "tr": "Beşe on var.", "en": "It's ten to five.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.numbers", "tr.a1.grammar.locative-de", "tr.a1.grammar.dative-e", "tr.a1.grammar.accusative-i"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can handle numbers, quantities, cost and time'"],
+    "tasks": ["Clock-face drill: say 15 random times aloud; speech recognition checks", "Book a doctor slot with the AI receptionist ('Saat kaçta müsait?')"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.past-di",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Simple past -DI (witnessed past)",
+    "description": "Completed, witnessed past: geldim, gittin, aldı; negative -mAdI (gelmedim); question geldin mi? Also past of 'to be': evdeydim (I was at home).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Dün markete gittim.", "en": "I went to the market yesterday.", "audio": true },
+      { "tr": "Kahvaltı yaptın mı?", "en": "Did you have breakfast?", "audio": true },
+      { "tr": "Hafta sonu evdeydim.", "en": "I was at home at the weekend.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.present-continuous-iyor", "tr.a1.grammar.consonant-assimilation"],
+    "can_do_refs": ["CEFR CV 2020 Sustained monologue: describing experience A1: 'Can describe themselves, what they do and where they live'"],
+    "tasks": ["Yesterday diary: write 5 sentences about yesterday; AI corrects suffixes only", "Answer the AI's 'Dün ne yaptın?' with 3 sentences"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 5 'Geldim' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.future-ecek",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Future -(y)AcAk",
+    "description": "Plans and predictions: geleceğim, gidecek; k softens to ğ before vowel endings (geleceğim) and a/e stems shift in speech (gideceğim); negative -mAyAcAk; question gelecek misin?",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Yarın Ankara'ya gideceğim.", "en": "I will go to Ankara tomorrow.", "audio": true },
+      { "tr": "Akşam ne yapacaksın?", "en": "What will you do this evening?", "audio": true },
+      { "tr": "Bu hafta gelmeyecek.", "en": "He won't come this week.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.past-di", "tr.a1.grammar.consonant-softening"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1"],
+    "tasks": ["Tell the AI your plans for next weekend in 4 sentences; it asks Ne zaman? / Kiminle?"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 6 'Geleceğim' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.grammar.adjectives-quantity",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Adjectives, çok/biraz/hiç, and 'bir' as article",
+    "description": "Adjectives precede nouns (büyük ev); bir between adjective and noun = 'a' (güzel bir gün); çok = very/many, biraz = a little, hiç = (not) at all with negatives.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Çok güzel bir şehir.", "en": "A very beautiful city.", "audio": true },
+      { "tr": "Biraz Türkçe biliyorum.", "en": "I know a little Turkish.", "audio": true },
+      { "tr": "Hiç para yok.", "en": "There's no money at all.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.var-yok"],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range A1: 'Has a basic vocabulary repertoire of words and phrases related to particular concrete situations'"],
+    "tasks": ["Describe your neighbourhood with 5 adjective+noun phrases"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.arabic-loanwords",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Arabic loanwords you already know (and false friends)",
+    "description": "High-frequency A1 Turkish words of Arabic origin give an Arabic speaker a head start; meanings mostly match but watch false friends like hayır and muhabbet.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kitap masada.", "en": "The book is on the table. (كتاب، ماصة via Italian)", "audio": true },
+      { "tr": "Hayır, teşekkürler.", "en": "No, thanks. (hayır ≠ خير)", "audio": true }
+    ],
+    "items": [
+      { "tr": "kitap", "en": "book (كتاب)" },
+      { "tr": "kalem", "en": "pen (قلم)" },
+      { "tr": "saat", "en": "hour, clock, watch (ساعة)" },
+      { "tr": "dakika", "en": "minute (دقيقة)" },
+      { "tr": "hesap", "en": "bill, account (حساب)" },
+      { "tr": "lazım", "en": "necessary (لازم)" },
+      { "tr": "tamam", "en": "OK (تمام)" },
+      { "tr": "sabah", "en": "morning (صباح)" },
+      { "tr": "hava", "en": "weather, air (هواء)" },
+      { "tr": "kahve", "en": "coffee (قهوة)" },
+      { "tr": "aile", "en": "family (عائلة)" },
+      { "tr": "ders", "en": "lesson (درس)" },
+      { "tr": "insan", "en": "person, human (إنسان)" },
+      { "tr": "hayat", "en": "life (حياة)" },
+      { "tr": "cuma", "en": "Friday (جمعة)" },
+      { "tr": "merhaba", "en": "hello (مرحبا)" },
+      { "tr": "tabii", "en": "of course (طبيعي)" },
+      { "tr": "hayır", "en": "no — FALSE FRIEND (Arabic خير = good)" },
+      { "tr": "muhabbet", "en": "chat, friendly conversation — FALSE FRIEND (Arabic محبة = love)" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range A1"],
+    "tasks": ["Guess-the-meaning warm-up: hear the Turkish word, type the Arabic cognate, then learn the Turkish stress and vowels"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.numbers",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Numbers 0–1,000,000 and prices",
+    "description": "Cardinal numbers combine additively (yirmi beş = 25, bin dokuz yüz = 1900); 'bir' is dropped before yüz and bin. Prices: 'Kaç lira?'",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kırk beş lira.", "en": "Forty-five lira.", "audio": true },
+      { "tr": "Telefon numaram sıfır beş yüz otuz iki…", "en": "My phone number is 0532…", "audio": true }
+    ],
+    "items": [
+      { "tr": "sıfır", "en": "zero" }, { "tr": "bir", "en": "one" }, { "tr": "iki", "en": "two" },
+      { "tr": "üç", "en": "three" }, { "tr": "dört", "en": "four" }, { "tr": "beş", "en": "five" },
+      { "tr": "altı", "en": "six" }, { "tr": "yedi", "en": "seven" }, { "tr": "sekiz", "en": "eight" },
+      { "tr": "dokuz", "en": "nine" }, { "tr": "on", "en": "ten" }, { "tr": "yirmi", "en": "twenty" },
+      { "tr": "otuz", "en": "thirty" }, { "tr": "kırk", "en": "forty" }, { "tr": "elli", "en": "fifty" },
+      { "tr": "yüz", "en": "hundred" }, { "tr": "bin", "en": "thousand" }, { "tr": "milyon", "en": "million" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.eight-vowels"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can handle numbers, quantities, cost and time'"],
+    "tasks": ["Price dictation: hear 15 prices, type the number", "Say your phone number in Turkish (pairs of digits as Turks do)"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.family-people",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Family and people",
+    "description": "Core kinship terms incl. Turkish-specific older-sibling words (abla, ağabey/abi), also used as friendly address forms.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu benim ablam.", "en": "This is my older sister.", "audio": true },
+      { "tr": "Abi, bir çay lütfen.", "en": "Bro (to a waiter), a tea please.", "audio": true }
+    ],
+    "items": [
+      { "tr": "anne", "en": "mother" }, { "tr": "baba", "en": "father" }, { "tr": "kardeş", "en": "sibling" },
+      { "tr": "abla", "en": "older sister" }, { "tr": "ağabey / abi", "en": "older brother" }, { "tr": "eş", "en": "spouse" },
+      { "tr": "çocuk", "en": "child" }, { "tr": "oğul", "en": "son" }, { "tr": "kız", "en": "daughter, girl" },
+      { "tr": "dede", "en": "grandfather" }, { "tr": "anneanne / babaanne", "en": "grandmother (maternal/paternal)" },
+      { "tr": "amca", "en": "paternal uncle (عم)" }, { "tr": "teyze", "en": "maternal aunt" },
+      { "tr": "arkadaş", "en": "friend" }, { "tr": "komşu", "en": "neighbour" }, { "tr": "aile", "en": "family" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Written production A1: '… family, pets'"],
+    "tasks": ["Build your family tree in the app with Turkish labels"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 4 'Ailem ve Çevrem' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.food-drink",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Food and drink",
+    "description": "Everyday food items for breakfast, café and market; many overlap with Levantine cuisine words.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kahvaltıda peynir ve zeytin yiyorum.", "en": "I eat cheese and olives at breakfast.", "audio": true },
+      { "tr": "Bir su lütfen.", "en": "A water, please.", "audio": true }
+    ],
+    "items": [
+      { "tr": "su", "en": "water" }, { "tr": "çay", "en": "tea" }, { "tr": "kahve", "en": "coffee" },
+      { "tr": "ekmek", "en": "bread" }, { "tr": "simit", "en": "sesame bread ring" }, { "tr": "peynir", "en": "cheese" },
+      { "tr": "zeytin", "en": "olive (زيتون)" }, { "tr": "yumurta", "en": "egg" }, { "tr": "süt", "en": "milk" },
+      { "tr": "et", "en": "meat" }, { "tr": "tavuk", "en": "chicken" }, { "tr": "balık", "en": "fish" },
+      { "tr": "pilav", "en": "rice dish" }, { "tr": "çorba", "en": "soup (شوربة)" }, { "tr": "meyve", "en": "fruit" },
+      { "tr": "sebze", "en": "vegetable (سبزي via Persian)" }, { "tr": "şeker", "en": "sugar" }, { "tr": "kahvaltı", "en": "breakfast" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range A1"],
+    "tasks": ["Photo-label your own breakfast in Turkish"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.time-days-months",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Days, months, time expressions",
+    "description": "Days of the week, months, parts of the day and time adverbs needed for schedules and dates.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Cumartesi günü çalışıyorum.", "en": "I work on Saturday.", "audio": true },
+      { "tr": "Doğum günüm on iki mayıs.", "en": "My birthday is May 12th.", "audio": true }
+    ],
+    "items": [
+      { "tr": "pazartesi", "en": "Monday" }, { "tr": "salı", "en": "Tuesday" }, { "tr": "çarşamba", "en": "Wednesday" },
+      { "tr": "perşembe", "en": "Thursday" }, { "tr": "cuma", "en": "Friday" }, { "tr": "cumartesi", "en": "Saturday" },
+      { "tr": "pazar", "en": "Sunday" }, { "tr": "bugün", "en": "today" }, { "tr": "yarın", "en": "tomorrow" },
+      { "tr": "dün", "en": "yesterday" }, { "tr": "şimdi", "en": "now" }, { "tr": "sabah", "en": "morning" },
+      { "tr": "öğle", "en": "noon" }, { "tr": "akşam", "en": "evening" }, { "tr": "gece", "en": "night" },
+      { "tr": "hafta", "en": "week" }, { "tr": "ay", "en": "month, moon" }, { "tr": "yıl / sene", "en": "year (sene from سنة)" }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.numbers"],
+    "can_do_refs": ["CEFR CV 2020 Filling forms A1: '… date of birth or arrival in the country'"],
+    "tasks": ["Fill in your weekly schedule in Turkish (day + activity)"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.city-places",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "City places and directions",
+    "description": "Places in the neighbourhood and direction words for asking and following simple directions.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Eczane sağda.", "en": "The pharmacy is on the right.", "audio": true },
+      { "tr": "Düz gidin, sonra sola dönün.", "en": "Go straight, then turn left.", "audio": true }
+    ],
+    "items": [
+      { "tr": "ev", "en": "house, home" }, { "tr": "market", "en": "grocery store" }, { "tr": "bakkal", "en": "corner shop (بقال)" },
+      { "tr": "eczane", "en": "pharmacy" }, { "tr": "hastane", "en": "hospital" }, { "tr": "banka", "en": "bank" },
+      { "tr": "cami", "en": "mosque (جامع)" }, { "tr": "okul", "en": "school" }, { "tr": "park", "en": "park" },
+      { "tr": "durak", "en": "stop (bus)" }, { "tr": "cadde", "en": "avenue (جادة)" }, { "tr": "sokak", "en": "street" },
+      { "tr": "sağ", "en": "right" }, { "tr": "sol", "en": "left" }, { "tr": "düz", "en": "straight" },
+      { "tr": "yakın", "en": "near" }, { "tr": "uzak", "en": "far" }, { "tr": "karşı", "en": "opposite" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Understanding instructions A1: 'Can follow short, simple directions (e.g. to go from X to Y)'"],
+    "tasks": ["Map task: follow the AI's spoken directions on a mini-map and tap the destination"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 2 'Buradayım' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.countries-jobs",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Countries, nationalities, languages, jobs",
+    "description": "Nationality adjectives with -lI (Suriyeli, Mısırlı) or special forms (Türk, Arap), language names with -cA (Türkçe, Arapça), and common jobs.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Mısırlıyım ama Türkiye'de yaşıyorum.", "en": "I'm Egyptian but I live in Türkiye.", "audio": true },
+      { "tr": "Arapça ve İngilizce biliyorum.", "en": "I know Arabic and English.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Türkiye / Türk", "en": "Türkiye / Turkish (person)" }, { "tr": "Türkçe", "en": "Turkish (language)" },
+      { "tr": "Arap / Arapça", "en": "Arab / Arabic (language)" }, { "tr": "İngilizce", "en": "English (language)" },
+      { "tr": "Suriyeli", "en": "Syrian" }, { "tr": "Mısırlı", "en": "Egyptian" }, { "tr": "Iraklı", "en": "Iraqi" },
+      { "tr": "Ürdünlü", "en": "Jordanian" }, { "tr": "Suudi", "en": "Saudi" }, { "tr": "öğretmen", "en": "teacher" },
+      { "tr": "doktor", "en": "doctor" }, { "tr": "mühendis", "en": "engineer (مهندس)" }, { "tr": "tasarımcı", "en": "designer" },
+      { "tr": "öğrenci", "en": "student" }, { "tr": "memur", "en": "civil servant (مأمور)" }, { "tr": "işçi", "en": "worker" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production A1"],
+    "tasks": ["Make 6 profile cards (name, country, language, job) and read them aloud"],
+    "sources": ["Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 1 'Merhaba' (as cited in Esen 2025, ÇOMÜ thesis)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.home-rooms",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Home, rooms, furniture",
+    "description": "Words for describing one's flat (common in renting contexts: 2+1 = two rooms + living room).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Evim iki artı bir.", "en": "My flat is a 2+1 (two bedrooms + living room).", "audio": true },
+      { "tr": "Mutfak küçük ama salon büyük.", "en": "The kitchen is small but the living room is big.", "audio": true }
+    ],
+    "items": [
+      { "tr": "oda", "en": "room" }, { "tr": "salon", "en": "living room" }, { "tr": "mutfak", "en": "kitchen" },
+      { "tr": "banyo", "en": "bathroom" }, { "tr": "tuvalet", "en": "toilet" }, { "tr": "yatak odası", "en": "bedroom" },
+      { "tr": "kapı", "en": "door" }, { "tr": "pencere", "en": "window" }, { "tr": "masa", "en": "table" },
+      { "tr": "sandalye", "en": "chair" }, { "tr": "yatak", "en": "bed" }, { "tr": "dolap", "en": "cupboard, wardrobe" },
+      { "tr": "kat", "en": "floor (storey)" }, { "tr": "kira", "en": "rent (كراء)" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Sustained monologue A1: '… where they live'"],
+    "tasks": ["Describe your flat in 4 sentences using var/yok and location words"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.daily-verbs",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "High-frequency daily verbs",
+    "description": "The 20 verbs needed for daily routine and survival, in infinitive form; drilled with -iyor, -di and -ecek.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Sabah yedide kalkıyorum.", "en": "I get up at seven in the morning.", "audio": true },
+      { "tr": "Akşam yemek yapıyorum.", "en": "In the evening I cook.", "audio": true }
+    ],
+    "items": [
+      { "tr": "gelmek", "en": "to come" }, { "tr": "gitmek", "en": "to go" }, { "tr": "olmak", "en": "to be, become" },
+      { "tr": "yapmak", "en": "to do, make" }, { "tr": "etmek", "en": "to do (with nouns)" }, { "tr": "almak", "en": "to take, buy" },
+      { "tr": "vermek", "en": "to give" }, { "tr": "yemek", "en": "to eat" }, { "tr": "içmek", "en": "to drink" },
+      { "tr": "konuşmak", "en": "to speak" }, { "tr": "anlamak", "en": "to understand" }, { "tr": "bilmek", "en": "to know" },
+      { "tr": "istemek", "en": "to want" }, { "tr": "çalışmak", "en": "to work, study" }, { "tr": "uyumak", "en": "to sleep" },
+      { "tr": "kalkmak", "en": "to get up" }, { "tr": "okumak", "en": "to read" }, { "tr": "yazmak", "en": "to write" },
+      { "tr": "beklemek", "en": "to wait" }, { "tr": "sevmek", "en": "to love, like" }
+    ],
+    "prerequisites": ["tr.a1.grammar.vowel-harmony-2way"],
+    "can_do_refs": ["CEFR CV 2020 Sustained monologue A1: '… what they do'"],
+    "tasks": ["Narrate your morning routine in 6 sentences to the AI"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.shopping-clothes-colors",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Shopping, clothes, colours, basic adjectives",
+    "description": "Items, colours and size/price adjectives for market and shop transactions.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu mavi gömlek ne kadar?", "en": "How much is this blue shirt?", "audio": true },
+      { "tr": "Biraz pahalı.", "en": "It's a bit expensive.", "audio": true }
+    ],
+    "items": [
+      { "tr": "gömlek", "en": "shirt" }, { "tr": "pantolon", "en": "trousers" }, { "tr": "ayakkabı", "en": "shoes" },
+      { "tr": "ceket", "en": "jacket" }, { "tr": "beyaz", "en": "white" }, { "tr": "siyah", "en": "black" },
+      { "tr": "kırmızı", "en": "red" }, { "tr": "mavi", "en": "blue" }, { "tr": "yeşil", "en": "green" },
+      { "tr": "büyük", "en": "big" }, { "tr": "küçük", "en": "small" }, { "tr": "ucuz", "en": "cheap" },
+      { "tr": "pahalı", "en": "expensive" }, { "tr": "yeni", "en": "new" }, { "tr": "eski", "en": "old (things)" },
+      { "tr": "beden", "en": "size (clothes)" }, { "tr": "kilo", "en": "kilo" }, { "tr": "para", "en": "money" }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.numbers"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1"],
+    "tasks": ["Sort 18 picture cards into colour/size/price adjectives under a timer"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.transport",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Transport",
+    "description": "Public transport words used with -e binmek / -den inmek and -le gitmek; includes the city card (İstanbulkart/Ankarakart).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Metroya biniyorum, Kadıköy'de iniyorum.", "en": "I get on the metro and get off at Kadıköy.", "audio": true },
+      { "tr": "Bu otobüs Taksim'e gidiyor mu?", "en": "Does this bus go to Taksim?", "audio": true }
+    ],
+    "items": [
+      { "tr": "otobüs", "en": "bus" }, { "tr": "metro", "en": "metro" }, { "tr": "tramvay", "en": "tram" },
+      { "tr": "vapur", "en": "ferry" }, { "tr": "taksi", "en": "taxi" }, { "tr": "dolmuş", "en": "shared minibus" },
+      { "tr": "tren", "en": "train" }, { "tr": "uçak", "en": "plane" }, { "tr": "bilet", "en": "ticket" },
+      { "tr": "durak", "en": "stop" }, { "tr": "istasyon", "en": "station" }, { "tr": "binmek", "en": "to get on" },
+      { "tr": "inmek", "en": "to get off" }, { "tr": "aktarma", "en": "transfer" }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.city-places"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1"],
+    "tasks": ["Plan a route aloud: 'Önce … biniyorum, sonra … iniyorum'"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.vocab_set.body-health",
+    "level": "A1",
+    "type": "vocab_set",
+    "title": "Body and basic health",
+    "description": "Body parts and symptoms for the pharmacy or doctor ('Başım ağrıyor').",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Başım ağrıyor.", "en": "I have a headache.", "audio": true },
+      { "tr": "Ateşim var.", "en": "I have a fever.", "audio": true }
+    ],
+    "items": [
+      { "tr": "baş", "en": "head" }, { "tr": "göz", "en": "eye" }, { "tr": "kulak", "en": "ear" },
+      { "tr": "boğaz", "en": "throat" }, { "tr": "diş", "en": "tooth" }, { "tr": "mide", "en": "stomach (معدة)" },
+      { "tr": "kalp", "en": "heart (قلب)" }, { "tr": "el", "en": "hand" }, { "tr": "ayak", "en": "foot" },
+      { "tr": "sırt", "en": "back" }, { "tr": "ağrı", "en": "pain" }, { "tr": "ateş", "en": "fever" },
+      { "tr": "öksürük", "en": "cough" }, { "tr": "ilaç", "en": "medicine" }, { "tr": "hasta", "en": "ill, patient" }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: '… areas of immediate need'"],
+    "tasks": ["Point-and-say on a body diagram, then match 5 symptoms to remedies"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.greetings-politeness",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Greetings, thanks, apologies",
+    "description": "Everyday greetings and polite formulas, with time-of-day variants and formal/informal pairs.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Günaydın! Nasılsınız?", "en": "Good morning! How are you?", "audio": true },
+      { "tr": "İyiyim, teşekkürler. Siz?", "en": "I'm fine, thanks. And you?", "audio": true }
+    ],
+    "items": [
+      { "tr": "Merhaba.", "en": "Hello." }, { "tr": "Selam.", "en": "Hi." }, { "tr": "Günaydın.", "en": "Good morning." },
+      { "tr": "İyi günler.", "en": "Have a good day." }, { "tr": "İyi akşamlar.", "en": "Good evening." },
+      { "tr": "İyi geceler.", "en": "Good night." }, { "tr": "Nasılsın? / Nasılsınız?", "en": "How are you? (inf./pol.)" },
+      { "tr": "İyiyim, sağ ol.", "en": "I'm fine, thanks." }, { "tr": "Teşekkür ederim.", "en": "Thank you." },
+      { "tr": "Rica ederim.", "en": "You're welcome." }, { "tr": "Özür dilerim.", "en": "I'm sorry." },
+      { "tr": "Pardon.", "en": "Excuse me / sorry." }, { "tr": "Görüşürüz.", "en": "See you." },
+      { "tr": "Hoşça kal. / Güle güle.", "en": "Goodbye (said by leaver / by stayer)." }
+    ],
+    "prerequisites": ["tr.a1.pronunciation.alphabet-letters"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness A1: 'Can establish basic social contact by using the simplest everyday polite forms of: greetings and farewells; introductions; saying please, thank you, sorry'"],
+    "tasks": ["Audio SRS deck; then greet the AI at 3 different times of day choosing the correct formula"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "Yedi İklim Türkçe A1 (Yunus Emre Enstitüsü) — unit 1 'Merhaba' (as cited in Esen 2025, ÇOMÜ thesis)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.introductions",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Introducing yourself",
+    "description": "Name, origin, residence, job, languages and 'nice to meet you' formulas.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Benim adım Mahmut. Memnun oldum.", "en": "My name is Mahmut. Nice to meet you.", "audio": true },
+      { "tr": "Ben de memnun oldum.", "en": "Nice to meet you too.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Adın ne? / Adınız ne?", "en": "What's your name?" }, { "tr": "Benim adım …", "en": "My name is …" },
+      { "tr": "Memnun oldum.", "en": "Pleased to meet you." }, { "tr": "Nerelisiniz?", "en": "Where are you from?" },
+      { "tr": "… liyim.", "en": "I'm from … (e.g. Suriyeliyim)" }, { "tr": "Nerede oturuyorsunuz?", "en": "Where do you live?" },
+      { "tr": "…'da oturuyorum.", "en": "I live in …" }, { "tr": "Ne iş yapıyorsunuz?", "en": "What do you do (job)?" },
+      { "tr": "Kaç yaşındasın?", "en": "How old are you?" }, { "tr": "Biraz Türkçe konuşuyorum.", "en": "I speak a little Turkish." },
+      { "tr": "Evli misiniz?", "en": "Are you married?" }, { "tr": "Telefon numaranız ne?", "en": "What's your phone number?" }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.greetings-politeness", "tr.a1.grammar.copula-present"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1", "CEFR self-assessment A1: 'I can use simple phrases and sentences to describe where I live and people I know'"],
+    "tasks": ["Meet three AI characters at a neighbour's tea and introduce yourself to each"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.cafe-restaurant",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "At the café / restaurant",
+    "description": "Ordering, asking for the bill and polite exchanges with waiters.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "İki çay, bir simit lütfen.", "en": "Two teas and one simit, please.", "audio": true },
+      { "tr": "Hesap lütfen.", "en": "The bill, please.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Menü alabilir miyim?", "en": "Can I have the menu?" }, { "tr": "Ne tavsiye edersiniz?", "en": "What do you recommend?" },
+      { "tr": "… alabilir miyim?", "en": "Can I have …?" }, { "tr": "Bir çay daha lütfen.", "en": "One more tea, please." },
+      { "tr": "Şekersiz olsun.", "en": "Without sugar, please." }, { "tr": "Paket yapar mısınız?", "en": "Can you make it takeaway?" },
+      { "tr": "Hesap lütfen.", "en": "The bill, please." }, { "tr": "Kartla ödeyebilir miyim?", "en": "Can I pay by card?" },
+      { "tr": "Afiyet olsun.", "en": "Enjoy your meal." }, { "tr": "Elinize sağlık.", "en": "Bless your hands (compliment to the cook)." },
+      { "tr": "Çok lezzetli.", "en": "Very tasty." }, { "tr": "Tuvalet nerede?", "en": "Where is the toilet?" }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.greetings-politeness", "tr.a1.vocab_set.food-drink"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can ask people for things and give people things'"],
+    "tasks": ["Order a çay and simit in a role-play with the AI waiter, then ask for the bill"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.shopping-market",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Shopping and the pazar",
+    "description": "Asking price and quantity, sizes and gentle bargaining at the weekly market.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Domatesin kilosu ne kadar?", "en": "How much is a kilo of tomatoes?", "audio": true },
+      { "tr": "Yarım kilo lütfen.", "en": "Half a kilo, please.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Ne kadar? / Kaç lira?", "en": "How much?" }, { "tr": "Bir kilo … verir misiniz?", "en": "Could you give me a kilo of …?" },
+      { "tr": "Yarım kilo.", "en": "Half a kilo." }, { "tr": "Başka bir şey?", "en": "Anything else?" },
+      { "tr": "Bu kadar, teşekkürler.", "en": "That's all, thanks." }, { "tr": "Biraz indirim olur mu?", "en": "Any small discount?" },
+      { "tr": "Denemek istiyorum.", "en": "I'd like to try it on." }, { "tr": "Daha büyük var mı?", "en": "Is there a bigger one?" },
+      { "tr": "Poşet istemiyorum.", "en": "I don't need a bag." }, { "tr": "Fiş alabilir miyim?", "en": "Can I have a receipt?" },
+      { "tr": "Bozuk para yok.", "en": "I have no change." }, { "tr": "Kolay gelsin.", "en": "May it be easy (to someone working)." }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.shopping-clothes-colors", "tr.a1.vocab_set.numbers"],
+    "can_do_refs": ["CEFR CV 2020 Transactions to obtain goods and services A1: 'Can handle numbers, quantities, cost and time'"],
+    "tasks": ["Buy 4 items at a simulated pazar with an AI seller who quotes prices; total must be correct"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.directions-transport",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Asking the way and using transport",
+    "description": "Questions and answers for finding places and riding public transport.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Affedersiniz, metro nerede?", "en": "Excuse me, where is the metro?", "audio": true },
+      { "tr": "Buraya yakın mı?", "en": "Is it near here?", "audio": true }
+    ],
+    "items": [
+      { "tr": "Affedersiniz…", "en": "Excuse me…" }, { "tr": "… nerede?", "en": "Where is …?" },
+      { "tr": "… nasıl gidebilirim?", "en": "How can I get to …?" }, { "tr": "Yürüyerek kaç dakika?", "en": "How many minutes on foot?" },
+      { "tr": "Düz gidin.", "en": "Go straight." }, { "tr": "Sağa / sola dönün.", "en": "Turn right / left." },
+      { "tr": "İkinci sokak.", "en": "The second street." }, { "tr": "Bu otobüs … gidiyor mu?", "en": "Does this bus go to …?" },
+      { "tr": "Hangi durakta inmeliyim?", "en": "Which stop should I get off at?" }, { "tr": "Müsait bir yerde!", "en": "At a convenient spot! (to stop a dolmuş)" },
+      { "tr": "Bu adrese lütfen.", "en": "To this address, please (taxi)." }, { "tr": "Kayboldum.", "en": "I'm lost." }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.city-places", "tr.a1.vocab_set.transport"],
+    "can_do_refs": ["CEFR CV 2020 Understanding instructions A1: 'Can follow short, simple directions'"],
+    "tasks": ["Ask the AI passer-by for directions to the pharmacy and trace the route on the map"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.communication-repair",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Communication repair (when you don't understand)",
+    "description": "The phrases that keep an A1 conversation alive: asking for repetition, slower speech, spelling and meaning. CEFR A1 interaction 'is totally dependent on repetition at a slower rate, rephrasing and repair'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Anlamadım, tekrar eder misiniz?", "en": "I didn't understand, could you repeat?", "audio": true },
+      { "tr": "Daha yavaş konuşur musunuz?", "en": "Could you speak more slowly?", "audio": true }
+    ],
+    "items": [
+      { "tr": "Anlamadım.", "en": "I didn't understand." }, { "tr": "Tekrar eder misiniz?", "en": "Could you repeat?" },
+      { "tr": "Daha yavaş lütfen.", "en": "Slower, please." }, { "tr": "… ne demek?", "en": "What does … mean?" },
+      { "tr": "Türkçesi ne?", "en": "What is it in Turkish?" }, { "tr": "Nasıl yazılıyor?", "en": "How is it spelled?" },
+      { "tr": "İngilizce biliyor musunuz?", "en": "Do you know English?" }, { "tr": "Arapça biliyor musunuz?", "en": "Do you know Arabic?" },
+      { "tr": "Bir dakika, lütfen.", "en": "One moment, please." }, { "tr": "Yazar mısınız?", "en": "Could you write it down?" },
+      { "tr": "Bilmiyorum.", "en": "I don't know." }, { "tr": "Türkçem iyi değil.", "en": "My Turkish isn't good." }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.greetings-politeness"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: 'communication is totally dependent on repetition at a slower rate, rephrasing and repair'"],
+    "tasks": ["AI speaks too fast on purpose 5 times; you must use a different repair phrase each time"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.phrase_set.pharmacy-emergency",
+    "level": "A1",
+    "type": "phrase_set",
+    "title": "Pharmacy, doctor, emergencies",
+    "description": "Immediate-need phrases for health and emergencies, including the single emergency number 112.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Baş ağrısı için bir ilaç istiyorum.", "en": "I'd like a medicine for a headache.", "audio": true },
+      { "tr": "Yardım edin!", "en": "Help!", "audio": true }
+    ],
+    "items": [
+      { "tr": "Hastayım.", "en": "I'm ill." }, { "tr": "… ağrıyor.", "en": "My … hurts." },
+      { "tr": "Reçetesiz alabilir miyim?", "en": "Can I get it without a prescription?" }, { "tr": "Günde kaç kere?", "en": "How many times a day?" },
+      { "tr": "Randevu almak istiyorum.", "en": "I want to make an appointment." }, { "tr": "Nöbetçi eczane nerede?", "en": "Where is the on-duty pharmacy?" },
+      { "tr": "Yardım edin!", "en": "Help!" }, { "tr": "Ambulans çağırın!", "en": "Call an ambulance!" },
+      { "tr": "112'yi arayın.", "en": "Call 112." }, { "tr": "Alerjim var.", "en": "I have an allergy." },
+      { "tr": "Geçmiş olsun.", "en": "Get well soon." }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.body-health"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: '… in areas of immediate need'"],
+    "tasks": ["Pharmacy role-play with the AI pharmacist: describe 2 symptoms and understand the dosage"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.culture.courtesy-formulas",
+    "level": "A1",
+    "type": "culture",
+    "title": "Situational courtesy formulas",
+    "description": "Turkish uses fixed formulas for specific situations (someone working, eating, ill, back from a trip). Several mirror Arabic etiquette (e.g. Allah'a emanet ~ في أمان الله), which makes them easy to adopt.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kolay gelsin!", "en": "May your work be easy! (to anyone working)", "audio": true },
+      { "tr": "Sıhhatler olsun.", "en": "To your health (after a haircut/bath)", "audio": true },
+      { "tr": "Hayırlı olsun.", "en": "May it be blessed (new home/job) — compare خير", "audio": true }
+    ],
+    "items": [
+      { "tr": "Kolay gelsin.", "en": "May it be easy (to someone working)." },
+      { "tr": "Afiyet olsun.", "en": "Enjoy your meal (عافية)." },
+      { "tr": "Elinize sağlık.", "en": "Health to your hands (thanks for food/work)." },
+      { "tr": "Geçmiş olsun.", "en": "Get well soon / sorry that happened." },
+      { "tr": "Hayırlı olsun.", "en": "Congratulations (new thing)." },
+      { "tr": "Güle güle kullanın.", "en": "Enjoy using it (new purchase)." },
+      { "tr": "Başınız sağ olsun.", "en": "My condolences." },
+      { "tr": "Hoş geldiniz. — Hoş bulduk.", "en": "Welcome. — (reply) Glad to be here." },
+      { "tr": "İnşallah / Maşallah", "en": "God willing / admiration formula (إن شاء الله / ما شاء الله)" },
+      { "tr": "Allah'a emanet ol.", "en": "Go with God (في أمان الله)." }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.greetings-politeness"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness A1: 'simplest everyday polite forms'"],
+    "tasks": ["Situation quiz: 10 short scenes (neighbour cooking, friend ill, new phone) — say the right formula aloud"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.a1.can_do.listening-slow-speech",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Listening: follow slow, clear speech on familiar topics",
+    "description": "Understand very slow, carefully articulated Turkish with pauses — numbers, prices, times, names and short instructions.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Toplam otuz yedi lira.", "en": "The total is thirty-seven lira.", "audio": true },
+      { "tr": "Otobüs saat on bir buçukta kalkıyor.", "en": "The bus leaves at half past eleven.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.vocab_set.numbers", "tr.a1.grammar.clock-time", "tr.a1.phrase_set.communication-repair"],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension A1: 'Can follow language which is very slow and carefully articulated, with long pauses for them to assimilate meaning'", "Understanding announcements and instructions A1"],
+    "tasks": ["Listen to 5 slowed shop/announcement clips and fill in price, time, platform", "Dictation of 5 short sentences at 0.75× speed"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.a1.can_do.reading-short-texts",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Reading: signs, menus, notices and short messages",
+    "description": "Understand very short, simple texts a phrase at a time: shop signs, menus, timetables, simple postcards and text messages.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Açık / Kapalı — İtiniz / Çekiniz", "en": "Open / Closed — Push / Pull", "audio": false },
+      { "tr": "Yarın saat 3'te kafede buluşalım mı?", "en": "Shall we meet at the café tomorrow at 3?", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.imperative-requests", "tr.a1.vocab_set.food-drink", "tr.a1.vocab_set.time-days-months"],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension A1: 'Can understand very short, simple texts a single phrase at a time, picking up familiar names, words and basic phrases and rereading as required'", "Reading for orientation A1: 'Can recognise familiar names, words and very basic phrases on simple notices'"],
+    "tasks": ["Read a real-style café menu and answer 5 questions (price, vegetarian, drinks)", "Read 3 WhatsApp messages from a neighbour and pick the right reply"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.a1.can_do.spoken-interaction",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Speaking (interaction): simple Q&A on familiar topics",
+    "description": "Ask and answer simple questions about self, family, home and daily needs, relying on a patient partner and repair phrases.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Kardeşin var mı? — Evet, iki kardeşim var.", "en": "Do you have siblings? — Yes, I have two.", "audio": true },
+      { "tr": "Ne iş yapıyorsun? — Tasarımcıyım.", "en": "What's your job? — I'm a designer.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.introductions", "tr.a1.grammar.question-words", "tr.a1.grammar.present-continuous-iyor", "tr.a1.phrase_set.communication-repair"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction A1: 'Can ask and answer simple questions, initiate and respond to simple statements in areas of immediate need or on very familiar topics'", "Conversation A1: 'Can ask how people are and react to news'"],
+    "tasks": ["5-minute AI conversation 'new neighbour' at slow speed; must ask ≥4 questions", "Weekly voice-note exchange with the AI tutor about your week"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.a1.can_do.transactions",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Speaking (transactions): buy things and get services",
+    "description": "Ask for things, handle quantities, prices and times in shops, cafés, transport and the pharmacy.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "İki ekmek ve bir litre süt, lütfen. Ne kadar?", "en": "Two breads and a litre of milk, please. How much?", "audio": true },
+      { "tr": "Ankara'ya bir bilet, saat beşte.", "en": "One ticket to Ankara, at five.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.phrase_set.cafe-restaurant", "tr.a1.phrase_set.shopping-market", "tr.a1.phrase_set.directions-transport", "tr.a1.grammar.dative-e"],
+    "can_do_refs": ["CEFR CV 2020 Obtaining goods and services A1: 'Can ask people for things and give people things'; 'Can handle numbers, quantities, cost and time'"],
+    "tasks": ["Order a çay and simit in a role-play with the AI waiter", "Buy a bus ticket and ask which stop to get off at, with the AI ticket clerk", "Optional real-world: say one ordering phrase at a local bakkal (only when comfortable)"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.a1.can_do.spoken-production",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Speaking (production): describe yourself and where you live",
+    "description": "Produce simple, mainly isolated phrases about yourself, people you know, your home and your routine.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Ben Mahmut. Suriyeliyim, İstanbul'da oturuyorum. Tasarımcıyım.", "en": "I'm Mahmut. I'm Syrian, I live in Istanbul. I'm a designer.", "audio": true }
+    ],
+    "prerequisites": ["tr.a1.grammar.copula-present", "tr.a1.grammar.locative-de", "tr.a1.grammar.possessive-suffixes", "tr.a1.vocab_set.daily-verbs"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production A1: 'Can produce simple, mainly isolated phrases about people and places'", "Sustained monologue A1: 'Can describe themselves, what they do and where they live'"],
+    "tasks": ["Record a 60-second self-introduction; AI gives feedback on suffixes and pronunciation", "Describe a photo of your street in 5 sentences"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.a1.can_do.writing-forms-messages",
+    "level": "A1",
+    "type": "can_do",
+    "title": "Writing: forms and short personal messages",
+    "description": "Fill in personal details on forms and write short, simple messages and postcards about yourself and your plans.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Merhaba Ayşe, yarın gelemiyorum. Cuma günü görüşelim mi?", "en": "Hi Ayşe, I can't come tomorrow. Shall we meet on Friday?", "audio": false },
+      { "tr": "Adı: … Soyadı: … Uyruğu: … Doğum tarihi: …", "en": "Name / Surname / Nationality / Date of birth", "audio": false }
+    ],
+    "prerequisites": ["tr.a1.grammar.possessive-suffixes", "tr.a1.grammar.past-di", "tr.a1.grammar.future-ecek", "tr.a1.vocab_set.time-days-months"],
+    "can_do_refs": ["CEFR CV 2020 Overall written production A1: 'Can give information in writing about matters of personal relevance (e.g. likes and dislikes, family, pets) using simple words and basic expressions'", "Filling forms A1: 'Can fill in numbers and dates, own name, nationality, address, age, date of birth or arrival in the country'", "Overall written interaction A1: 'Can ask for or pass on personal details in written form'"],
+    "tasks": ["Fill in a simulated residence-permit (ikamet) style form in Turkish", "Write a 40-word message to a landlord about a broken item; AI corrects only grammar errors", "Weekly 5-sentence diary (past + future) reviewed by the AI"],
+    "sources": ["Council of Europe (2020) CEFR Companion Volume — https://rm.coe.int/16809ea0d4"]
+  }
+]

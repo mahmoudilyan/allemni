@@ -1,0 +1,126 @@
+{
+  "greeting": "{part, select, morning {Good morning, {name}} afternoon {Good afternoon, {name}} other {Good evening, {name}}}",
+  "start": "Start session",
+  "header": "{weekday} · {count, plural, one {<n>#</n> plan today} other {<n>#</n> plans today}} · about <n>{minutes, number}</n> min",
+  "headerNone": "{weekday} · nothing scheduled today",
+  "headerDone": "{weekday} · all done for today",
+  "heavy": "About <n>{minutes, number}</n> min today is a lot. You can move a plan to another day.",
+  "heavyAction": "Change days",
+  "rhythm": {
+    "title": "This week’s rhythm",
+    "change": "Change days",
+    "on": "on",
+    "off": "off"
+  },
+  "list": {
+    "title": "Today",
+    "sub": "Start with the first; the others wait for you.",
+    "none": "Nothing scheduled today. Any plan below can still be started."
+  },
+  "card": {
+    "start": "Start",
+    "byline": "with <g>{guru}</g> · <n>{minutes, number}</n> min · next: <t>{next}</t>",
+    "bylineShort": "with <g>{guru}</g> · <n>{minutes, number}</n> min",
+    "steps": "Today’s steps",
+    "done": "Done today",
+    "finished": "You’ve finished this plan.",
+    "nothing": "All done for now. New topics unlock when reviews come due.",
+    "empty": "Couldn’t build this plan’s session."
+  },
+  "chip": {
+    "kind": {
+      "reviews": "Review",
+      "new": "New topic",
+      "practice": "Practice",
+      "talk": "Talk",
+      "task": "Task"
+    },
+    "reviews": "Review · <n>{count, number}</n> due",
+    "practice": "Practice · {count, plural, one {<n>#</n> topic} other {<n>#</n> topics}}",
+    "titled": "{kind} · <t>{title}</t>"
+  },
+  "notToday": {
+    "title": "Not today",
+    "line": "{days} · {count, plural, one {<n>#</n> card waiting} other {<n>#</n> cards waiting}}",
+    "tomorrow": "Tomorrow",
+    "start": "Start {plan}",
+    "extra": "Want to do extra? Any plan can be started on any day."
+  },
+  "weekly": {
+    "title": "This week’s review is ready",
+    "body": "See your pace and your Gurus’ suggestions.",
+    "open": "Open weekly review"
+  },
+  "empty": {
+    "noPlan": {
+      "title": "Create your first plan",
+      "body": "Pick a language and where you are now. Your daily session is built from your plan.",
+      "action": "New plan"
+    }
+  },
+  "setup": {
+    "title": "Setting up your plan",
+    "intro": "Real clips and example sentences are being added to every lesson. You can study meanwhile.",
+    "retry": "Try again",
+    "finished": "Your lessons now include real clips",
+    "finishedPlain": "Your plan is set up",
+    "waiting": "Waiting to start",
+    "status": {
+      "pending": "Waiting",
+      "running": "In progress",
+      "done": "Done",
+      "failed": "Failed",
+      "skipped": "Skipped"
+    },
+    "ytdlp": {
+      "title": "YouTube tool",
+      "running": "Downloading yt-dlp, which reads YouTube captions",
+      "done": "Ready",
+      "failed": "Couldn’t get the YouTube tool ({reason})"
+    },
+    "channels": {
+      "title": "Suggested channels",
+      "runningStart": "Indexing the suggested channels",
+      "running": "Indexing {total, plural, one {# channel} other {# channels}} · {done, number} of {total, number} ready",
+      "done": "{done, plural, one {# channel ready} other {# channels ready}}",
+      "failed": "Couldn’t index the channels ({reason})"
+    },
+    "tatoeba": {
+      "title": "Example sentences",
+      "running": "Downloading Tatoeba sentences",
+      "done": "Tatoeba sentences ready",
+      "failed": "Couldn’t get Tatoeba sentences ({reason})"
+    },
+    "match": {
+      "title": "Clips for your lessons",
+      "runningStart": "Matching clips to your lessons",
+      "running": "Matching clips to {total, plural, one {# lesson} other {# lessons}}",
+      "done": "{done, plural, =0 {No clips matched yet} one {Matched clips to # lesson} other {Matched clips to # lessons}}",
+      "failed": "Couldn’t match clips ({reason})"
+    },
+    "skipped": {
+      "off": "Off for this plan",
+      "no_channels_for_language": "No suggested channels for this language yet",
+      "no_sentences_for_language": "No example sentences for this language yet",
+      "other": "Skipped"
+    },
+    "reason": {
+      "network": "network",
+      "checksum": "the download didn’t match",
+      "cancelled": "cancelled",
+      "yt_dlp_missing": "no YouTube tool",
+      "no_captions": "no captions found",
+      "interrupted": "interrupted",
+      "other": "something went wrong"
+    }
+  },
+  "phrase": {
+    "title": "Phrase of the day"
+  },
+  "draft": {
+    "title": "<bdi>{guru}</bdi> is writing your <bdi>{plan}</bdi> plan",
+    "ready": "Your <bdi>{plan}</bdi> plan is ready to review",
+    "failed": "Writing your <bdi>{plan}</bdi> plan stopped",
+    "open": "Open"
+  }
+}

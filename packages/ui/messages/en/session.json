@@ -1,0 +1,205 @@
+{
+  "title": "Today’s session",
+  "stepOf": "Step {n} of {total}",
+  "progressLabel": "Session progress",
+  "review": {
+    "title": "Review",
+    "cardOf": "Card {n} of {total}",
+    "show": "Show answer",
+    "spaceKey": "Space",
+    "didntKnow": "I didn’t know it",
+    "knew": "I knew it",
+    "sayIt": "Say it",
+    "sayMatch": "Matches",
+    "sayMiss": "Not quite. You said: <said>{transcript}</said>",
+    "saveError": "Couldn’t save your answer. Try again.",
+    "hard": "Hard to recall",
+    "easy": "Easy",
+    "ratings": "How well did you know it?",
+    "produceHint": "Type it from memory",
+    "answerLabel": "Your answer",
+    "check": "Check",
+    "dontKnow": "I don’t know",
+    "correct": "Correct",
+    "incorrect": "Not quite. The answer:",
+    "typed": "You wrote: <said>{answer}</said>",
+    "continue": "Continue",
+    "repeat": "Once more: you missed this one earlier"
+  },
+  "new": {
+    "eyebrow": "New topic · step {n} of {total}",
+    "fallback": "Shown in {language} for now.",
+    "examples": "Examples",
+    "items": "Words and phrases",
+    "gotIt": "Got it, continue",
+    "saveError": "Couldn’t save your progress. Try again.",
+    "back": "Back",
+    "voiceSource": "{voice} voice",
+    "guess": {
+      "title": "Quick guess",
+      "prompt": "Before you read: what do you think this means?",
+      "skip": "Skip the guess",
+      "right": "Good guess. Read on to see why.",
+      "wrong": "Not quite. It means:"
+    },
+    "check": {
+      "title": "Quick check",
+      "hint": "Recall one word from this topic before you move on.",
+      "start": "Check myself",
+      "prompt": "Which one means this?",
+      "skip": "Skip the check",
+      "right": "Yes, that’s it.",
+      "wrong": "Not quite. The answer:"
+    }
+  },
+  "practice": {
+    "title": "Practice",
+    "topics": "Topics",
+    "exerciseOf": "Exercise {n} of {total}",
+    "choose": {
+      "instruction": "Choose the right answer"
+    },
+    "cloze": {
+      "instruction": "Fill in the missing word",
+      "label": "Missing word"
+    },
+    "translate": {
+      "instruction": "Translate into {language}",
+      "label": "Your translation"
+    },
+    "reorder": {
+      "instruction": "Put the words in order",
+      "answer": "Your answer",
+      "words": "Words",
+      "hint": "Select the words below to build the sentence.",
+      "clear": "Clear"
+    },
+    "check": "Check",
+    "next": "Next",
+    "finish": "Continue",
+    "emptyAnswer": "Type an answer first.",
+    "result": {
+      "correct": "Correct",
+      "partial": "Almost",
+      "incorrect": "Not quite",
+      "ungraded": "Couldn’t check this one. It won’t count against you."
+    },
+    "correctAnswer": "Correct answer",
+    "saveError": "Couldn’t check your answer. Try again.",
+    "none": "Nothing to practice for these topics yet.",
+    "loadError": "Couldn’t load the exercises. Try again, or skip practice for today.",
+    "skip": "Skip practice"
+  },
+  "talk": {
+    "title": "Conversation",
+    "topics": "Topics",
+    "moreTopics": "+{count, number} more",
+    "transcript": "Transcript",
+    "tutor": "{guru}:",
+    "you": "You:",
+    "message": "Your message",
+    "hint": "Write in {language}. If you get stuck, ask in your own language.",
+    "send": "Send",
+    "emptyMessage": "Write a message first.",
+    "sendError": "Couldn’t send your message. Try again.",
+    "saved": "Saved for review: <from>{utterance}</from> → <to>{correction}</to>",
+    "ended": "That’s the end of today’s conversation.",
+    "finish": "Finish conversation",
+    "skip": "Skip conversation",
+    "openSettings": "Open AI settings",
+    "loadError": "Couldn’t start the conversation. Try again, or skip it for today.",
+    "notice": {
+      "not_configured": "Conversation needs AI. Set it up in Settings.",
+      "auth_failed": "Couldn’t sign in to the AI service. Check your AI settings.",
+      "budget_exceeded": "Today’s AI budget is used up. You can raise it in Settings, or talk again tomorrow.",
+      "unavailable": "The AI service isn’t reachable right now. Try again later, or check your AI settings."
+    },
+    "turns": "Turn {n} of {total}"
+  },
+  "task": {
+    "title": "Task of the day",
+    "noTask": "Use this topic in real life today, then tell us how it went.",
+    "proof": "Telling us you did it marks the task as done, but it doesn’t prove the skill.",
+    "proofWithQuestions": "Telling us you did it marks the task as done, but it doesn’t prove the skill. Answering the questions does.",
+    "report": "How did it go?",
+    "reportHint": "Optional. A sentence or two is enough.",
+    "questions": "Questions",
+    "submit": "Mark as done",
+    "verified": "Your answers show you can do this.",
+    "done": "Task marked as done.",
+    "unproven": "Task marked as done. Your answers don’t prove the skill yet.",
+    "continue": "Continue",
+    "saveError": "Couldn’t save your report. Try again.",
+    "loadError": "Couldn’t load the task. Try again, or skip it for today.",
+    "skip": "Skip the task"
+  },
+  "done": {
+    "title": "Today’s session is done",
+    "reviewed": "Cards reviewed",
+    "introduced": "New topics",
+    "short": "Today’s session was short because the app only knows your starting point so far.",
+    "home": "Back to Today"
+  },
+  "clips": {
+    "title": "Heard in real videos",
+    "subtitle": "Short clips where native speakers say it",
+    "note": "Clips play inside the app, starting at the line and stopping after it.",
+    "none": "No clips for this phrase yet",
+    "play": "Play clip",
+    "replay": "Replay",
+    "offline": "Clips need an internet connection",
+    "auto": "Automatic captions",
+    "empty": {
+      "body": "See native speakers say this. Add Turkish channels made for learners, and short clips of each new phrase show up here.",
+      "phone": "See native speakers say this. Add Turkish YouTube channels in the Library on your Mac, and clips show up here.",
+      "add": "Add suggested channels",
+      "own": "Choose your own"
+    },
+    "indexing": {
+      "body": "Indexing {count, plural, one {# channel} other {# channels}}…",
+      "hint": "Captions come in one channel at a time. Clips show up here when the first one is ready."
+    },
+    "ytDlp": {
+      "body": "Install yt-dlp to see real clips:",
+      "check": "Check again"
+    },
+    "failed": {
+      "body": "Couldn’t get captions from {count, plural, one {# channel} other {# channels}}.",
+      "hint": "Check your internet connection, then try again.",
+      "retry": "Try again"
+    },
+    "addFailed": "Couldn’t add the channels. Try again.",
+    "yourTurn": "Your turn"
+  },
+  "shadow": {
+    "title": "Your turn: say it",
+    "hint": "Repeat the line and we’ll compare.",
+    "sayIt": "Say it",
+    "match": "Nice, that matches",
+    "close": "Close — listen again for the highlighted words",
+    "retry": "Try again",
+    "missed": "{word}, missed"
+  },
+  "more": {
+    "title": "More examples",
+    "source": "Tatoeba",
+    "sourceLabel": "Tatoeba sentence {id}, CC BY 2.0 FR"
+  },
+  "lookup": {
+    "loading": "Looking it up…",
+    "empty": "Not in the dictionary yet",
+    "rank": "Top {rank, number} word",
+    "failed": "Couldn’t look this word up. Try again."
+  },
+  "blank": {
+    "toggle": "Blank breaks",
+    "hint": "Every {minutes} minutes of practice, rest {seconds} seconds with your eyes closed, between cards or steps.",
+    "why": "Why it works",
+    "science": "In NIH studies of learning a typing sequence, the brain replayed the just-practised sequence about {speed}× faster than real time during short quiet rests, and that replay predicted how well the skill stuck. Those studies measured a motor skill; short quiet rests may help other practice too. Keep your phone away so the rest stays quiet.",
+    "title": "Blank break",
+    "rest": "Close your eyes, or rest them on a blank surface. Let your mind idle.",
+    "noPhone": "Don’t reach for your phone. A soft chime calls you back.",
+    "skip": "Skip break",
+    "saveError": "Couldn’t save. Try again."
+  }
+}

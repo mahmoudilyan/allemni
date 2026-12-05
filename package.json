@@ -1,0 +1,24 @@
+{
+  "name": "allemni",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "pnpm -r test && node --test scripts/*.test.mjs",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint . && node scripts/check-css-tokens.mjs",
+    "check:locales": "pnpm --filter @allemni/ui check:locales",
+    "e2e": "pnpm --filter @allemni/desktop e2e",
+    "demo": "pnpm --filter @allemni/core demo",
+    "shots": "node scripts/shots.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "9",
+    "eslint": "9",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.72.2"
+  }
+}

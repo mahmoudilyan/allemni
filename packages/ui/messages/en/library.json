@@ -1,0 +1,182 @@
+{
+  "subtitle": "Your books, articles and videos. Your Gurus read them, quote them and build exercises from them.",
+  "sources": "Add materials",
+  "source": {
+    "files": {
+      "title": "Files",
+      "body": "PDF, text, subtitles"
+    },
+    "web": {
+      "title": "Web page",
+      "body": "Articles and news"
+    },
+    "youtube": {
+      "title": "YouTube",
+      "body": "Videos and channels"
+    },
+    "free": {
+      "title": "Free sources",
+      "body": "Tatoeba, Wiktionary"
+    }
+  },
+  "addFailed": "Couldn’t add that. Try again.",
+  "table": {
+    "label": "Your materials",
+    "name": "Name",
+    "plan": "Plan",
+    "items": "Indexed",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "status": {
+    "queued": "Waiting",
+    "indexing": "Indexing",
+    "ready": "Ready",
+    "failed": "Failed"
+  },
+  "items": {
+    "file": "{count, plural, one {# passage} other {# passages}}",
+    "web": "{count, plural, one {# passage} other {# passages}}",
+    "youtube": "{count, plural, one {# caption line} other {# caption lines}}",
+    "tatoeba": "{count, plural, one {# sentence} other {# sentences}}",
+    "frequency": "{count, plural, one {# word} other {# words}}",
+    "wiktionary": "{count, plural, one {# entry} other {# entries}}",
+    "common_voice": "{count, plural, one {# clip} other {# clips}}"
+  },
+  "captions": "{withCaptions} of {listed} videos had Turkish captions",
+  "error": {
+    "no_captions": "None of these videos has Turkish captions.",
+    "yt_dlp_failed": "yt-dlp couldn’t read this link.",
+    "import_failed": "Couldn’t read the captions.",
+    "unsupported_file": "This kind of file can’t be added.",
+    "too_large": "Too large to add.",
+    "empty": "No text found in it.",
+    "unreadable": "Couldn’t read this.",
+    "no_article": "No article text found on this page.",
+    "unreachable": "This address couldn’t be reached.",
+    "blocked_host": "Addresses on your own network can’t be added.",
+    "bad_url": "This address isn’t valid.",
+    "too_many_redirects": "The page redirected too many times.",
+    "network": "The download stopped. Check your connection and try again.",
+    "cancelled": "Cancelled.",
+    "interrupted": "Allemni closed before it finished.",
+    "bad_data": "The download was damaged.",
+    "not_allowed": "That download address isn’t allowed.",
+    "other": "Something went wrong."
+  },
+  "remove": {
+    "label": "Remove {title}",
+    "title": "Remove this source?",
+    "body": "Its passages, clips and sentences leave search, lessons and your Gurus right away. The original file or page is not touched.",
+    "confirm": "Remove",
+    "cancel": "Cancel",
+    "failed": "Couldn’t remove it. Try again."
+  },
+  "empty": {
+    "title": "Nothing added yet",
+    "body": "Add a file, a web page or a YouTube channel above. Until then, your Gurus teach from your roadmap.",
+    "phone": "Add materials from Allemni on your Mac. Until then, your Gurus teach from your roadmap."
+  },
+  "loadError": "Couldn’t load your materials. Try again later.",
+  "add": {
+    "web": {
+      "title": "Add a web page",
+      "label": "Page address",
+      "hint": "An article or a news story. Allemni keeps its text, not the page.",
+      "invalid": "Enter an address that starts with https://"
+    },
+    "youtube": {
+      "title": "Add from YouTube",
+      "label": "Channel, playlist or video link",
+      "invalid": "Enter a youtube.com or youtu.be link",
+      "auto": "Also use auto-generated captions",
+      "autoHint": "More clips, but automatic captions make more mistakes.",
+      "personal": "Captions are fetched on this Mac for your own study. The videos are never downloaded.",
+      "ytDlp": "Install yt-dlp first:"
+    },
+    "submit": "Add",
+    "cancel": "Cancel",
+    "suggested": {
+      "title": "Suggested channels",
+      "add": "Add",
+      "addLabel": "Add {title}",
+      "retry": "Try again",
+      "retryLabel": "Try again: {title}",
+      "added": "Added"
+    }
+  },
+  "free": {
+    "title": "Free sources",
+    "intro": "Open data you can install on this Mac. Nothing downloads until you choose it.",
+    "size": "{size} download",
+    "large": "Large download ({size})",
+    "install": "Install",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "installed": "Installed",
+    "progress": "Installing {title}",
+    "failed": "Couldn’t do that. Try again.",
+    "cv": {
+      "title": "Common Voice",
+      "body": "Choose the folder you downloaded from Mozilla Common Voice",
+      "link": "Get it from Mozilla",
+      "choose": "Choose folder",
+      "license": "CC0"
+    }
+  },
+  "search": {
+    "title": "Search your library",
+    "label": "Search your materials",
+    "placeholder": "A word or phrase, like ev",
+    "mode": {
+      "hybrid": "Smart search",
+      "text": "Keyword search"
+    },
+    "empty": "Nothing matches “{query}” yet.",
+    "error": "Search didn’t work. Try again.",
+    "model": {
+      "offer": "Turn on smart search ({size} download)",
+      "downloading": "Downloading smart search",
+      "cancel": "Cancel",
+      "failed": "The smart search download stopped.",
+      "retry": "Try again"
+    }
+  },
+  "memory": {
+    "title": "What your Gurus know about you",
+    "guruTitle": "What I know about you",
+    "subtitle": "Three notebooks, all on your Mac",
+    "search": {
+      "label": "Search what your Gurus remember",
+      "placeholder": "Notes, recaps and talks",
+      "results": "Memory matches",
+      "empty": "Nothing about “{query}” yet.",
+      "kind": {
+        "note": "Note · {date}",
+        "summary": "Recap · {date}",
+        "talk": "Talk · {date}"
+      }
+    },
+    "diary": {
+      "title": "Diary",
+      "body": "Everything that happened, as it happened.",
+      "due": "{count, plural, one {# card due today} other {# cards due today}}",
+      "new": "{count, plural, one {# new topic today} other {# new topics today}}",
+      "empty": "Nothing due today."
+    },
+    "recaps": {
+      "title": "Recaps",
+      "body": "Written after each session and talk.",
+      "bodyGuru": "Written by <bdi>{guru}</bdi> after each session.",
+      "empty": "The first recap appears after your first session."
+    },
+    "aboutMe": {
+      "title": "About me",
+      "body": "Notes you can edit. Your Gurus read them first.",
+      "bodyGuru": "Notes you can edit. <bdi>{guru}</bdi> reads them first.",
+      "empty": "No notes yet. Your Gurus add them as they learn how you study.",
+      "edit": "Edit notes"
+    },
+    "loadError": "Couldn’t load this. Try again later."
+  }
+}

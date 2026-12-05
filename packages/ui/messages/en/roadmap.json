@@ -1,0 +1,72 @@
+{
+  "intro": "Everything up to {level}, in the order you’ll learn it.",
+  "legend": "Status key",
+  "levelSummary": "{mastered} of {total} mastered",
+  "levelMeter": "Level {level} progress",
+  "stageMeter": "{stage} stage progress",
+  "unitSummary": "{done} of {total} mastered",
+  "unit": {
+    "sounds": "Sounds",
+    "grammar": "Grammar",
+    "words": "Words",
+    "phrases": "Phrases",
+    "tasks": "Real-life tasks",
+    "culture": "Culture",
+    "skills": "Skills",
+    "other": "More topics",
+    "ideas": "Ideas",
+    "howto": "How-tos",
+    "facts": "Facts",
+    "builds": "Builds"
+  },
+  "learnNow": "Learn now",
+  "draftNote": "Content is a first draft. Native-speaker review is in progress.",
+  "quickCheck": {
+    "open": "I know this",
+    "title": "Check what you know",
+    "intro": "Answer every question right and this topic moves to review.",
+    "progress": "{current} of {total}",
+    "assumed": "Every answer was right. This topic is marked to review and comes back in short reviews.",
+    "score": "You got {correct} of {total} right.",
+    "stays": "This topic stays on your roadmap, so you’ll learn it in a session.",
+    "empty": "There’s nothing to check for this topic yet.",
+    "loadError": "Couldn’t load the check. Try again.",
+    "saveError": "Couldn’t save your answers. Try again.",
+    "done": "Done",
+    "close": "Close"
+  },
+  "media": {
+    "open": "See it in real videos",
+    "none": "No clips for this topic yet.",
+    "loadError": "Couldn’t load the clips. Try again.",
+    "retry": "Try again"
+  },
+  "unitHeading": "{level} · {unit}",
+  "generatedNote": "Written by <bdi>{guru}</bdi> with AI and checked by a critic. {count, plural, =0 {Every topic cites a source.} one {# topic cites no source, so treat it as unverified.} other {# topics cite no source, so treat them as unverified.}}",
+  "ladder": {
+    "levels": "Levels",
+    "stages": "Stages",
+    "changeTarget": "Change target level",
+    "changeDepth": "Change depth",
+    "now": "You are here",
+    "done": "Done",
+    "unwritten": "Written when you get close",
+    "write": "Write {level} now",
+    "writing": "<bdi>{guru}</bdi> is writing {level}…",
+    "stopped": "Writing {level} stopped: {reason}",
+    "refused": {
+      "not_configured": "Writing needs AI. Set it up in Settings → AI for Gurus.",
+      "over_budget": "That’s more than what’s left of today’s AI budget.",
+      "busy": "This level is already being written.",
+      "all_written": "Every level of this plan is written.",
+      "other": "Couldn’t start writing. Try again."
+    }
+  },
+  "days": {
+    "title": "Days",
+    "label": "Days for this plan",
+    "hint": "Only these days show it on Today.",
+    "phone": "Change the days on your Mac.",
+    "failed": "Couldn’t save the days. Try again."
+  }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "blank_breaks" boolean DEFAULT false NOT NULL;

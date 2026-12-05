@@ -1,0 +1,2720 @@
+[
+  {
+    "id": "tr.b2.grammar.unreal-conditional-past",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Unreal past conditional (-sAydI ... -(I)rdI)",
+    "description": "Express counterfactuals about the past and wishes with keşke using -sAydI in the condition and the past aorist -(I)rdI or -AcAktI in the result.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Vaktim olsaydı sana yardım ederdim.",
+        "en": "If I had had time, I would have helped you.",
+        "audio": true
+      },
+      {
+        "tr": "Keşke daha erken kalksaydım.",
+        "en": "I wish I had got up earlier.",
+        "audio": true
+      },
+      {
+        "tr": "Bilseydim söylerdim.",
+        "en": "Had I known, I would have said.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Spoken production: can speculate about causes, consequences, hypothetical situations"
+    ],
+    "tasks": [
+      "Tell the AI three things you would have done differently in your first month in Türkiye using -sAydI ... -(I)rdI."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.past-modal-regret",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Past modals: -mAlIydI, -AbilirdI, -mAsI gerekirdi",
+    "description": "Criticise, regret or point out missed options in the past with -mAlIydI (should have), -AbilirdI (could have) and -mAsI gerekirdi (ought to have).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Daha dikkatli olmalıydın.",
+        "en": "You should have been more careful.",
+        "audio": true
+      },
+      {
+        "tr": "Bana önceden söyleyebilirdin.",
+        "en": "You could have told me beforehand.",
+        "audio": true
+      },
+      {
+        "tr": "Faturayı geçen hafta ödemen gerekirdi.",
+        "en": "You ought to have paid the bill last week.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.unreal-conditional-past"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Give polite feedback to an AI colleague who missed a deadline using each of the three forms once."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.inference-mis-olmali",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Inference and probability: -mIş olmalı, -(I)yor olmalı, -AcAk gibi",
+    "description": "Draw conclusions from evidence (must have / must be ...ing) and express probability with olabilir, galiba, herhalde.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Kapı açık, biri gelmiş olmalı.",
+        "en": "The door is open; someone must have come.",
+        "audio": true
+      },
+      {
+        "tr": "Telefonu açmıyor, toplantıda oluyor olmalı.",
+        "en": "He isn't answering; he must be in a meeting.",
+        "audio": true
+      },
+      {
+        "tr": "Hava kararıyor, yağmur yağacak gibi.",
+        "en": "It's getting dark; it looks like it's going to rain.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Identifying cues and inferring: can use a variety of strategies to achieve comprehension"
+    ],
+    "tasks": [
+      "Look at three photo descriptions and say what must have happened using -mIş olmalı."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.future-perfect",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Future perfect and future progressive (-mIş olacak, -(I)yor olacak)",
+    "description": "Talk about actions completed or in progress at a future reference point.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Yarın bu saatte Ankara'ya varmış olacağım.",
+        "en": "By this time tomorrow I will have arrived in Ankara.",
+        "audio": true
+      },
+      {
+        "tr": "Sen geldiğinde yemeği hazırlamış olacağız.",
+        "en": "When you arrive we will have prepared the meal.",
+        "audio": true
+      },
+      {
+        "tr": "Saat beşte hâlâ çalışıyor olacağım.",
+        "en": "At five I will still be working.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.inference-mis-olmali"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Describe where your project will be by the end of the year using -mIş olacak twice."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.concessive-clauses",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Concession: -DIğI halde, -mAsInA rağmen, -sA da / -sA bile",
+    "description": "Contrast an expectation with reality (although / despite / even if) at clause level.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Çok çalıştığı halde sınavı geçemedi.",
+        "en": "Although he studied a lot, he couldn't pass the exam.",
+        "audio": true
+      },
+      {
+        "tr": "Yağmur yağmasına rağmen maç oynandı.",
+        "en": "Despite the rain, the match was played.",
+        "audio": true
+      },
+      {
+        "tr": "Pahalı olsa da bu telefonu alacağım.",
+        "en": "Even if it's expensive, I'll buy this phone.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Coherence and cohesion: can use a variety of linking words efficiently to mark clearly the relationships between ideas"
+    ],
+    "tasks": [
+      "Rewrite five 'ama' sentences with -DIğI halde or -mAsInA rağmen."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.dikca",
+    "level": "B2",
+    "type": "grammar",
+    "title": "-DIkçA: the more ... / whenever / as long as",
+    "description": "Express proportional change, repeated time and 'as long as' with -DIkçA, including fixed forms like gittikçe and oldukça.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Türkçe konuştukça kendime güvenim artıyor.",
+        "en": "The more I speak Turkish, the more my confidence grows.",
+        "audio": true
+      },
+      {
+        "tr": "Vakit buldukça seni ararım.",
+        "en": "Whenever I find time I'll call you.",
+        "audio": true
+      },
+      {
+        "tr": "Hava gittikçe soğuyor.",
+        "en": "The weather is getting colder and colder.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Tell the AI three 'the more X, the more Y' facts about learning a language."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.madan-maksizin",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Without / before: -mAdAn, -mAksIzIn, -mAdAn önce",
+    "description": "Distinguish -mAdAn (without / before), the formal -mAksIzIn (without) and -mAdAn önce (before).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Kahvaltı etmeden evden çıktı.",
+        "en": "She left home without having breakfast.",
+        "audio": true
+      },
+      {
+        "tr": "Toplantı ara vermeksizin dört saat sürdü.",
+        "en": "The meeting lasted four hours without a break.",
+        "audio": true
+      },
+      {
+        "tr": "Yatmadan önce dişlerini fırçala.",
+        "en": "Brush your teeth before going to bed.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.dikca"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Describe your morning routine using -mAdAn önce and -mAdAn at least twice each."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.temporal-clauses-advanced",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Advanced time clauses: -(I)r -mAz, -DIğI an, -DIğI sürece, -(y)AlI",
+    "description": "Express 'as soon as', 'the moment', 'as long as' and 'since' with fused participle and converb forms.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Eve gelir gelmez uyudum.",
+        "en": "As soon as I got home I fell asleep.",
+        "audio": true
+      },
+      {
+        "tr": "Sağlıklı olduğun sürece her şey düzelir.",
+        "en": "As long as you are healthy, everything will be fine.",
+        "audio": true
+      },
+      {
+        "tr": "İstanbul'a geleli üç yıl oldu.",
+        "en": "It has been three years since I came to Istanbul.",
+        "audio": true
+      },
+      {
+        "tr": "Kapıyı açtığım an kedi kaçtı.",
+        "en": "The moment I opened the door the cat ran off.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.madan-maksizin"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Narrate a stressful moving day using -(I)r -mAz and -DIğI an."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.ken-extended",
+    "level": "B2",
+    "type": "grammar",
+    "title": "-(y)ken extended: -mIşken, -AcAkken, hazır ...-ken",
+    "description": "Use -ken with tense stems for 'while already', 'just as I was about to' and 'since I'm here anyway'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Tam çıkacakken telefon çaldı.",
+        "en": "Just as I was about to leave, the phone rang.",
+        "audio": true
+      },
+      {
+        "tr": "Hazır buradayken bir çay içelim.",
+        "en": "Since we're here anyway, let's have a tea.",
+        "audio": true
+      },
+      {
+        "tr": "Markete gitmişken ekmek de al.",
+        "en": "Since you've gone to the shop, get bread too.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.temporal-clauses-advanced"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Ask the AI flatmate for two favours using -mIşken / hazır ...-ken."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.preference-instead",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Preference and 'instead of': -mAktAnsA, -AcAğInA, -mAk yerine, -AcAk yerde",
+    "description": "Compare options and criticise choices (rather than / instead of doing).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Evde oturmaktansa dışarı çıkalım.",
+        "en": "Rather than sitting at home, let's go out.",
+        "audio": true
+      },
+      {
+        "tr": "Ders çalışacağına bütün gün telefonla oynuyor.",
+        "en": "Instead of studying he plays on his phone all day.",
+        "audio": true
+      },
+      {
+        "tr": "Taksi yerine metroya binelim.",
+        "en": "Let's take the metro instead of a taxi.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Formal discussion: can account for and sustain opinions by providing relevant explanations, arguments and comments"
+    ],
+    "tasks": [
+      "Argue for remote work over office work with the AI using -mAktAnsA twice."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.conditional-formal",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Formal and restrictive conditions: -DIğI takdirde, -mAsI halinde, yeter ki, -mAk şartıyla",
+    "description": "Recognise and use the conditional forms of contracts, notices and official letters.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Ödemeyi yapmadığınız takdirde hesabınız kapatılacaktır.",
+        "en": "Should you fail to pay, your account will be closed.",
+        "audio": true
+      },
+      {
+        "tr": "Yangın halinde asansörü kullanmayınız.",
+        "en": "In case of fire, do not use the lift.",
+        "audio": true
+      },
+      {
+        "tr": "Geri getirmek şartıyla kitabı alabilirsin.",
+        "en": "You can take the book on condition you bring it back.",
+        "audio": true
+      },
+      {
+        "tr": "Yeter ki sağlığın yerinde olsun.",
+        "en": "As long as you're healthy (that's all that matters).",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.unreal-conditional-past"
+    ],
+    "can_do_refs": [
+      "B2 Reading for information and argument; reading correspondence (formal)"
+    ],
+    "tasks": [
+      "Read a rental-contract clause and explain its conditions in simple Turkish to the AI."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.mak-uzere",
+    "level": "B2",
+    "type": "grammar",
+    "title": "-mAk üzere: about to / in order to / on condition",
+    "description": "Distinguish the three readings of -mAk üzere from context.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Film başlamak üzere.",
+        "en": "The film is about to start.",
+        "audio": true
+      },
+      {
+        "tr": "Toplantıya katılmak üzere Ankara'ya gitti.",
+        "en": "She went to Ankara to attend the meeting.",
+        "audio": true
+      },
+      {
+        "tr": "Yarın geri vermek üzere ödünç aldım.",
+        "en": "I borrowed it on condition of returning it tomorrow.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.conditional-formal"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Classify ten news-headline sentences with -mAk üzere by meaning."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.manner-casina",
+    "level": "B2",
+    "type": "grammar",
+    "title": "As if: -cAsInA, -mIşçAsInA, -mIş gibi (yapmak)",
+    "description": "Describe manner by comparison and pretence (as if, pretending to).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Her şeyi biliyormuşçasına konuşuyor.",
+        "en": "He talks as if he knew everything.",
+        "audio": true
+      },
+      {
+        "tr": "Hiçbir şey olmamış gibi davrandı.",
+        "en": "She acted as if nothing had happened.",
+        "audio": true
+      },
+      {
+        "tr": "Uyuyor gibi yaptı.",
+        "en": "He pretended to be asleep.",
+        "audio": true
+      },
+      {
+        "tr": "Koşarcasına içeri girdi.",
+        "en": "She came in almost running.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Describe a character from a Turkish series using -mIş gibi and -cAsInA."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.desire-asi",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Spontaneous desire: -(y)AsI gelmek / -(y)AsIm var",
+    "description": "Express sudden urges and (colloquially) lack of mood for something.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Canım dondurma yiyesi geldi.",
+        "en": "I suddenly feel like eating ice cream.",
+        "audio": true
+      },
+      {
+        "tr": "Bugün hiç çalışasım yok.",
+        "en": "I don't feel like working at all today.",
+        "audio": true
+      },
+      {
+        "tr": "Onu görünce gülesim geldi.",
+        "en": "When I saw him I felt like laughing.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Chat with the AI friend about what you feel like doing this weekend using -AsI gelmek."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.compound-verbs",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Descriptive compound verbs: -(y)Iver, -(y)Akalmak, -(y)Adurmak, -(y)Ayazmak, -(y)Agelmek",
+    "description": "Use the aspect-marking compound verbs: quickness/favour, frozen state, continuation, near-miss, long-standing habit.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Şu dosyaya bir bakıverir misin?",
+        "en": "Could you just take a quick look at this file?",
+        "audio": true
+      },
+      {
+        "tr": "Haberi duyunca donakaldım.",
+        "en": "When I heard the news I froze.",
+        "audio": true
+      },
+      {
+        "tr": "Siz başlayadurun, ben hemen geliyorum.",
+        "en": "You go ahead and start, I'm coming right away.",
+        "audio": true
+      },
+      {
+        "tr": "Merdivenden düşeyazdım.",
+        "en": "I nearly fell down the stairs.",
+        "audio": true
+      },
+      {
+        "tr": "Yüzyıllardır süregelen bir gelenek.",
+        "en": "A tradition that has continued for centuries.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Ask the AI coworker for three small favours using -(y)Iver."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.causative-passive-chains",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Double causative and causative-passive chains",
+    "description": "Build and decode chains like yap-tır-ıl, boya-t-tır, kes-tir to express having something done and official/impersonal action.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Saçımı kestirdim.",
+        "en": "I had my hair cut.",
+        "audio": true
+      },
+      {
+        "tr": "Duvarı ustaya boyattırdık.",
+        "en": "We had the wall painted by a craftsman.",
+        "audio": true
+      },
+      {
+        "tr": "Bu cami 1550'de yaptırıldı.",
+        "en": "This mosque was commissioned/built in 1550.",
+        "audio": true
+      },
+      {
+        "tr": "Evrakları noterde onaylatmanız gerekiyor.",
+        "en": "You need to have the documents certified at a notary.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Grammatical accuracy: good grammatical control"
+    ],
+    "tasks": [
+      "Explain to the AI landlord which repairs you had done and which still need doing."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.noun-clauses-advanced",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Complex noun clauses: -DIğI/-AcAğI, -mAsI, -(y)Ip -mAdIğI",
+    "description": "Embed statements, questions and requirements as objects/subjects (that, whether, the fact that) and choose between -DIk and -mA.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Onun bu kadar erken geleceğini bilmiyordum.",
+        "en": "I didn't know he would come so early.",
+        "audio": true
+      },
+      {
+        "tr": "Toplantının ertelenip ertelenmediğini sor.",
+        "en": "Ask whether the meeting has been postponed or not.",
+        "audio": true
+      },
+      {
+        "tr": "Türkçe öğrenmenin zor olduğunu düşünmüyorum.",
+        "en": "I don't think learning Turkish is hard.",
+        "audio": true
+      },
+      {
+        "tr": "Herkesin zamanında gelmesi önemli.",
+        "en": "It's important that everyone comes on time.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.causative-passive-chains"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Turn five direct questions into embedded 'I wonder whether ...' sentences (merak ediyorum)."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.reported-speech",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Reported speech: -DIğInI söylemek, diye, -mIş, dediğine göre",
+    "description": "Report statements, questions, commands and hearsay accurately, choosing between nominalized clauses, diye and the evidential -mIş.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Ahmet yarın gelemeyeceğini söyledi.",
+        "en": "Ahmet said he couldn't come tomorrow.",
+        "audio": true
+      },
+      {
+        "tr": "Doktor dinlenmem gerektiğini söyledi.",
+        "en": "The doctor said I needed to rest.",
+        "audio": true
+      },
+      {
+        "tr": "Annem 'Akşama geliyorum' diye aradı.",
+        "en": "My mother called saying 'I'm coming in the evening'.",
+        "audio": true
+      },
+      {
+        "tr": "Duyduğuma göre şirket taşınıyormuş.",
+        "en": "From what I've heard, the company is moving.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.noun-clauses-advanced"
+    ],
+    "can_do_refs": [
+      "B2 Mediation: relaying specific information in speech and writing"
+    ],
+    "tasks": [
+      "Listen to a 60-second voicemail and report it to the AI in indirect speech."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.relative-clauses-advanced",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Long relative clauses: -DIğI / -AcAğI with possessor, -mIş olan, -mAktA olan",
+    "description": "Build and parse pre-nominal relative clauses with their own subjects, perfect and progressive participles, as in newspaper prose.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Annesinin çalıştığı hastane şehrin dışında.",
+        "en": "The hospital where his mother works is outside the city.",
+        "audio": true
+      },
+      {
+        "tr": "Geçen yıl tanıştığım öğretmen emekli oldu.",
+        "en": "The teacher I met last year retired.",
+        "audio": true
+      },
+      {
+        "tr": "Bakanlık tarafından hazırlanmış olan rapor yayımlandı.",
+        "en": "The report prepared by the ministry was published.",
+        "audio": true
+      },
+      {
+        "tr": "Hâlen devam etmekte olan çalışmalar ...",
+        "en": "The ongoing studies ...",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.noun-clauses-advanced"
+    ],
+    "can_do_refs": [
+      "B2 Reading for information and argument: can understand articles and reports concerned with contemporary problems"
+    ],
+    "tasks": [
+      "Unpack three long news sentences into two or three short sentences each."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.formal-register-dir",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Written formal register: -mAktAdIr, generalising -DIr, -(y)ArAk, impersonal passive",
+    "description": "Recognise and produce the formal academic/news register (araştırmalar göstermektedir, -DIr as certainty/generalisation).",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Araştırmalar bu yöntemin etkili olduğunu göstermektedir.",
+        "en": "Research shows this method is effective.",
+        "audio": true
+      },
+      {
+        "tr": "Toplantı saat onda başlayacaktır.",
+        "en": "The meeting will begin at ten (formal).",
+        "audio": true
+      },
+      {
+        "tr": "Bu konuda henüz bir karar verilmemiştir.",
+        "en": "No decision has yet been made on this matter.",
+        "audio": true
+      },
+      {
+        "tr": "Sigara içmek sağlığa zararlıdır.",
+        "en": "Smoking is harmful to health.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.relative-clauses-advanced"
+    ],
+    "can_do_refs": [
+      "B2 Written production: can write clear, detailed texts ... synthesising information and arguments from a number of sources"
+    ],
+    "tasks": [
+      "Rewrite a chatty paragraph into a formal news-style paragraph using -mAktAdIr and passive."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.discourse-connectors",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Discourse connectors: oysa, halbuki, üstelik, ne var ki, dolayısıyla, aksine, kaldı ki",
+    "description": "Link arguments for contrast, addition, consequence and concession in extended speech and writing.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Fiyatlar arttı; üstelik maaşlar da düşük.",
+        "en": "Prices went up; moreover, salaries are low.",
+        "audio": true
+      },
+      {
+        "tr": "Herkes geldi, oysa sen gelmedin.",
+        "en": "Everyone came, whereas you didn't.",
+        "audio": true
+      },
+      {
+        "tr": "Plan iyiydi, ne var ki bütçe yetmedi.",
+        "en": "The plan was good; however, the budget wasn't enough.",
+        "audio": true
+      },
+      {
+        "tr": "Trafik çok yoğundu, dolayısıyla geç kaldık.",
+        "en": "Traffic was heavy, so we were late.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.concessive-clauses"
+    ],
+    "can_do_refs": [
+      "B2 Coherence and cohesion: can use a variety of linking expressions efficiently"
+    ],
+    "tasks": [
+      "Write a 120-word paragraph on city vs village life using at least five connectors."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.correlatives-perspective",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Correlatives and perspective markers: ister ... ister, ne ... ne, -DIğI kadarıyla, -A göre, -cA",
+    "description": "Present alternatives/negated pairs and mark the source or scope of a claim.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "İster gel ister gelme, ben gidiyorum.",
+        "en": "Whether you come or not, I'm going.",
+        "audio": true
+      },
+      {
+        "tr": "Ne çay ne kahve içer.",
+        "en": "He drinks neither tea nor coffee.",
+        "audio": true
+      },
+      {
+        "tr": "Bildiğim kadarıyla toplantı yarın.",
+        "en": "As far as I know, the meeting is tomorrow.",
+        "audio": true
+      },
+      {
+        "tr": "Uzmanlarca önerilen yöntem bu.",
+        "en": "This is the method recommended by experts.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.discourse-connectors"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "State three hedged claims about Turkish economy news using -DIğI kadarıyla / -A göre."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.grammar.idioms-proverbs-structure",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Idioms and proverbs in use (deyimler, atasözleri)",
+    "description": "Understand that idioms inflect inside sentences (göz atmak -> göz attım) and recognise common proverbs used in argument.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Rapora kısaca göz attım.",
+        "en": "I had a quick look at the report.",
+        "audio": true
+      },
+      {
+        "tr": "Damlaya damlaya göl olur.",
+        "en": "Many drops make a lake (little by little).",
+        "audio": true
+      },
+      {
+        "tr": "İşi yokuşa sürme!",
+        "en": "Don't make things difficult!",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Use two idioms naturally in a conversation with the AI about work stress."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.work-career",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Work, career and freelancing",
+    "description": "High-frequency vocabulary for jobs, contracts, applications and remote work.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Sözleşmeyi imzalamadan önce okudum.",
+        "en": "I read the contract before signing it.",
+        "audio": true
+      },
+      {
+        "tr": "Serbest çalışıyorum, müşterilerim yurt dışında.",
+        "en": "I work freelance; my clients are abroad.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "iş başvurusu",
+        "en": "job application"
+      },
+      {
+        "tr": "özgeçmiş",
+        "en": "CV"
+      },
+      {
+        "tr": "mülakat",
+        "en": "interview"
+      },
+      {
+        "tr": "sözleşme",
+        "en": "contract"
+      },
+      {
+        "tr": "maaş",
+        "en": "salary"
+      },
+      {
+        "tr": "zam",
+        "en": "pay rise"
+      },
+      {
+        "tr": "serbest çalışmak",
+        "en": "to freelance"
+      },
+      {
+        "tr": "uzaktan çalışma",
+        "en": "remote work"
+      },
+      {
+        "tr": "işten çıkarılmak",
+        "en": "to be laid off"
+      },
+      {
+        "tr": "terfi",
+        "en": "promotion"
+      },
+      {
+        "tr": "teklif",
+        "en": "offer / proposal"
+      },
+      {
+        "tr": "fatura kesmek",
+        "en": "to issue an invoice"
+      },
+      {
+        "tr": "vergi",
+        "en": "tax"
+      },
+      {
+        "tr": "sigorta",
+        "en": "insurance"
+      },
+      {
+        "tr": "tecrübe / deneyim",
+        "en": "experience (Ar. تجربة / native)"
+      },
+      {
+        "tr": "sorumluluk",
+        "en": "responsibility"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Present your career in 2 minutes to the AI recruiter using at least 8 set words."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.economy-finance",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Economy and personal finance",
+    "description": "Words for prices, inflation, banking and budgeting; many are shared Arabic loans (iktisat, kâr, zarar, faiz).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Enflasyon yüzünden fiyatlar sürekli artıyor.",
+        "en": "Prices keep rising because of inflation.",
+        "audio": true
+      },
+      {
+        "tr": "Bu ay biraz tasarruf etmem lazım.",
+        "en": "I need to save a bit this month.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "enflasyon",
+        "en": "inflation"
+      },
+      {
+        "tr": "faiz",
+        "en": "interest (Ar. فائض, meaning shifted)"
+      },
+      {
+        "tr": "kâr",
+        "en": "profit"
+      },
+      {
+        "tr": "zarar",
+        "en": "loss / damage (Ar. ضرر)"
+      },
+      {
+        "tr": "borç",
+        "en": "debt"
+      },
+      {
+        "tr": "kredi",
+        "en": "loan / credit"
+      },
+      {
+        "tr": "döviz kuru",
+        "en": "exchange rate"
+      },
+      {
+        "tr": "tasarruf",
+        "en": "saving (false friend: Ar. تصرف = behaviour)"
+      },
+      {
+        "tr": "bütçe",
+        "en": "budget"
+      },
+      {
+        "tr": "harcama",
+        "en": "spending"
+      },
+      {
+        "tr": "yatırım",
+        "en": "investment"
+      },
+      {
+        "tr": "ekonomi / iktisat",
+        "en": "economy (iktisat Ar. اقتصاد)"
+      },
+      {
+        "tr": "kira",
+        "en": "rent"
+      },
+      {
+        "tr": "taksit",
+        "en": "instalment (Ar. تقسيط)"
+      },
+      {
+        "tr": "piyasa",
+        "en": "market"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Explain your monthly budget to the AI using 'yüzünden' and five set words."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.media-news",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "News and media",
+    "description": "Vocabulary to follow TV news, headlines and online articles.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Haberlere göre seçim ekimde yapılacak.",
+        "en": "According to the news, the election will be held in October.",
+        "audio": true
+      },
+      {
+        "tr": "Bu iddia henüz doğrulanmadı.",
+        "en": "This claim has not yet been verified.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "haber",
+        "en": "news (Ar. خبر)"
+      },
+      {
+        "tr": "manşet",
+        "en": "headline"
+      },
+      {
+        "tr": "muhabir",
+        "en": "reporter"
+      },
+      {
+        "tr": "röportaj",
+        "en": "interview (press)"
+      },
+      {
+        "tr": "açıklama",
+        "en": "statement"
+      },
+      {
+        "tr": "iddia",
+        "en": "claim (Ar. ادعاء)"
+      },
+      {
+        "tr": "kaynak",
+        "en": "source"
+      },
+      {
+        "tr": "yayın",
+        "en": "broadcast / publication"
+      },
+      {
+        "tr": "gündem",
+        "en": "agenda / current affairs"
+      },
+      {
+        "tr": "köşe yazısı",
+        "en": "opinion column"
+      },
+      {
+        "tr": "sansür",
+        "en": "censorship"
+      },
+      {
+        "tr": "yalan haber",
+        "en": "fake news"
+      },
+      {
+        "tr": "doğrulamak",
+        "en": "to verify"
+      },
+      {
+        "tr": "seçim",
+        "en": "election"
+      },
+      {
+        "tr": "hükümet",
+        "en": "government (Ar. حكومة)"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Summarise one TRT Haber headline aloud in three sentences."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.environment-climate",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Environment and climate",
+    "description": "Topic vocabulary for discussing climate, pollution, earthquakes and sustainability.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Kuraklık su kaynaklarını tehdit ediyor.",
+        "en": "Drought threatens water resources.",
+        "audio": true
+      },
+      {
+        "tr": "Deprem bölgesinde binalar denetlenmeli.",
+        "en": "Buildings in the earthquake zone should be inspected.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "çevre",
+        "en": "environment"
+      },
+      {
+        "tr": "iklim değişikliği",
+        "en": "climate change"
+      },
+      {
+        "tr": "kirlilik",
+        "en": "pollution"
+      },
+      {
+        "tr": "kuraklık",
+        "en": "drought"
+      },
+      {
+        "tr": "sel",
+        "en": "flood"
+      },
+      {
+        "tr": "deprem",
+        "en": "earthquake"
+      },
+      {
+        "tr": "orman yangını",
+        "en": "forest fire"
+      },
+      {
+        "tr": "geri dönüşüm",
+        "en": "recycling"
+      },
+      {
+        "tr": "yenilenebilir enerji",
+        "en": "renewable energy"
+      },
+      {
+        "tr": "atık",
+        "en": "waste"
+      },
+      {
+        "tr": "sera gazı",
+        "en": "greenhouse gas"
+      },
+      {
+        "tr": "tabiat / doğa",
+        "en": "nature (tabiat Ar. طبيعة)"
+      },
+      {
+        "tr": "tehdit etmek",
+        "en": "to threaten"
+      },
+      {
+        "tr": "korumak",
+        "en": "to protect"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Debate with the AI whether Istanbul should limit cars, using six set words."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.society-law",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Society, law and public services",
+    "description": "Words for rights, bureaucracy, residence permits and courts; heavily Arabic-derived.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "İkamet izni başvurum kabul edildi.",
+        "en": "My residence-permit application was accepted.",
+        "audio": true
+      },
+      {
+        "tr": "Herkesin eşit haklara sahip olması gerekir.",
+        "en": "Everyone should have equal rights.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "hak",
+        "en": "right (Ar. حق)"
+      },
+      {
+        "tr": "kanun / yasa",
+        "en": "law (kanun Ar. قانون)"
+      },
+      {
+        "tr": "mahkeme",
+        "en": "court (Ar. محكمة)"
+      },
+      {
+        "tr": "dava",
+        "en": "lawsuit (Ar. دعوى)"
+      },
+      {
+        "tr": "adalet",
+        "en": "justice (Ar. عدالة)"
+      },
+      {
+        "tr": "vatandaş",
+        "en": "citizen"
+      },
+      {
+        "tr": "ikamet izni",
+        "en": "residence permit (Ar. إقامة)"
+      },
+      {
+        "tr": "başvuru",
+        "en": "application"
+      },
+      {
+        "tr": "belediye",
+        "en": "municipality"
+      },
+      {
+        "tr": "eşitlik",
+        "en": "equality"
+      },
+      {
+        "tr": "ayrımcılık",
+        "en": "discrimination"
+      },
+      {
+        "tr": "göç / göçmen",
+        "en": "migration / migrant"
+      },
+      {
+        "tr": "toplum",
+        "en": "society"
+      },
+      {
+        "tr": "kurum",
+        "en": "institution"
+      },
+      {
+        "tr": "şikâyet",
+        "en": "complaint (Ar. شكاية)"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Role-play renewing an ikamet izni appointment with the AI clerk."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.education-science",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Education, science and technology",
+    "description": "Abstract vocabulary for studying, research and digital life.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Yapay zekâ eğitimi hızla değiştiriyor.",
+        "en": "AI is rapidly changing education.",
+        "audio": true
+      },
+      {
+        "tr": "Bu araştırmanın sonuçları ilginç.",
+        "en": "The results of this research are interesting.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "araştırma",
+        "en": "research"
+      },
+      {
+        "tr": "bilim",
+        "en": "science"
+      },
+      {
+        "tr": "ilim",
+        "en": "knowledge / science (Ar. علم, formal)"
+      },
+      {
+        "tr": "deney",
+        "en": "experiment"
+      },
+      {
+        "tr": "sonuç",
+        "en": "result"
+      },
+      {
+        "tr": "yöntem",
+        "en": "method"
+      },
+      {
+        "tr": "yapay zekâ",
+        "en": "artificial intelligence"
+      },
+      {
+        "tr": "yazılım",
+        "en": "software"
+      },
+      {
+        "tr": "veri",
+        "en": "data"
+      },
+      {
+        "tr": "gizlilik",
+        "en": "privacy"
+      },
+      {
+        "tr": "uygulama",
+        "en": "app / application"
+      },
+      {
+        "tr": "mezun olmak",
+        "en": "to graduate"
+      },
+      {
+        "tr": "burs",
+        "en": "scholarship"
+      },
+      {
+        "tr": "tez",
+        "en": "thesis"
+      },
+      {
+        "tr": "gelişme",
+        "en": "development"
+      },
+      {
+        "tr": "tesir / etki",
+        "en": "influence (tesir Ar. تأثير)"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Explain to the AI how you would use AI at work, in 90 seconds."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.emotions-abstract",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Feelings, attitudes and abstract nouns",
+    "description": "Nuanced vocabulary for emotions, character and opinions needed for B2 narration and argument.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bu karar beni hayal kırıklığına uğrattı.",
+        "en": "This decision disappointed me.",
+        "audio": true
+      },
+      {
+        "tr": "Endişelenmene gerek yok.",
+        "en": "There's no need for you to worry.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "endişe",
+        "en": "worry / concern"
+      },
+      {
+        "tr": "kaygı",
+        "en": "anxiety"
+      },
+      {
+        "tr": "hayal kırıklığı",
+        "en": "disappointment"
+      },
+      {
+        "tr": "gurur",
+        "en": "pride"
+      },
+      {
+        "tr": "utanç",
+        "en": "shame"
+      },
+      {
+        "tr": "merak",
+        "en": "curiosity (Ar. مراق, meaning shifted)"
+      },
+      {
+        "tr": "sabır",
+        "en": "patience (Ar. صبر)"
+      },
+      {
+        "tr": "cesaret",
+        "en": "courage (Ar. جسارة)"
+      },
+      {
+        "tr": "şüphe",
+        "en": "doubt (Ar. شبهة)"
+      },
+      {
+        "tr": "ihtimal",
+        "en": "possibility (Ar. احتمال)"
+      },
+      {
+        "tr": "tutum",
+        "en": "attitude"
+      },
+      {
+        "tr": "önyargı",
+        "en": "prejudice"
+      },
+      {
+        "tr": "rahatlamak",
+        "en": "to relax / feel relieved"
+      },
+      {
+        "tr": "pişman olmak",
+        "en": "to regret"
+      },
+      {
+        "tr": "hakikat / gerçek",
+        "en": "truth (hakikat Ar. حقيقة)"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Describe a turning point in your life and how you felt, using five feeling words."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.health-wellbeing",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "Health system and wellbeing",
+    "description": "Vocabulary for doctor visits, prescriptions and describing symptoms and lifestyle.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Randevumu MHRS'den aldım.",
+        "en": "I booked my appointment through MHRS.",
+        "audio": true
+      },
+      {
+        "tr": "Reçeteli ilaçlar eczanede satılır.",
+        "en": "Prescription drugs are sold at the pharmacy.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "randevu",
+        "en": "appointment"
+      },
+      {
+        "tr": "muayene",
+        "en": "examination (Ar. معاينة)"
+      },
+      {
+        "tr": "reçete",
+        "en": "prescription"
+      },
+      {
+        "tr": "tedavi",
+        "en": "treatment (Ar. تداوي)"
+      },
+      {
+        "tr": "belirti",
+        "en": "symptom"
+      },
+      {
+        "tr": "yan etki",
+        "en": "side effect"
+      },
+      {
+        "tr": "sağlık sigortası",
+        "en": "health insurance"
+      },
+      {
+        "tr": "uzman",
+        "en": "specialist"
+      },
+      {
+        "tr": "acil servis",
+        "en": "emergency room"
+      },
+      {
+        "tr": "uykusuzluk",
+        "en": "insomnia"
+      },
+      {
+        "tr": "nefes almak",
+        "en": "to breathe"
+      },
+      {
+        "tr": "egzersiz",
+        "en": "exercise"
+      },
+      {
+        "tr": "beslenme",
+        "en": "nutrition"
+      },
+      {
+        "tr": "iyileşmek",
+        "en": "to recover"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Describe symptoms and history to an AI doctor and understand the advice."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.vocab_set.idioms-common",
+    "level": "B2",
+    "type": "vocab_set",
+    "title": "High-frequency idioms and proverbs",
+    "description": "Idioms and proverbs Turks use daily in speech and media.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Kafam karıştı.",
+        "en": "I'm confused.",
+        "audio": true
+      },
+      {
+        "tr": "Ağzından kaçırdı.",
+        "en": "He let it slip.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "göz atmak",
+        "en": "to glance over"
+      },
+      {
+        "tr": "kafası karışmak",
+        "en": "to be confused"
+      },
+      {
+        "tr": "ağzından kaçırmak",
+        "en": "to let slip"
+      },
+      {
+        "tr": "kulak vermek",
+        "en": "to listen carefully"
+      },
+      {
+        "tr": "eli açık",
+        "en": "generous"
+      },
+      {
+        "tr": "içi rahat etmek",
+        "en": "to feel at ease"
+      },
+      {
+        "tr": "yüzüstü bırakmak",
+        "en": "to let down"
+      },
+      {
+        "tr": "gözden düşmek",
+        "en": "to fall out of favour"
+      },
+      {
+        "tr": "işi yokuşa sürmek",
+        "en": "to make things difficult"
+      },
+      {
+        "tr": "sabrı taşmak",
+        "en": "to lose patience"
+      },
+      {
+        "tr": "Damlaya damlaya göl olur.",
+        "en": "Little by little a lake forms."
+      },
+      {
+        "tr": "Acele işe şeytan karışır.",
+        "en": "Haste makes waste."
+      },
+      {
+        "tr": "Bir elin nesi var, iki elin sesi var.",
+        "en": "Two hands make a sound (teamwork)."
+      },
+      {
+        "tr": "Sakla samanı, gelir zamanı.",
+        "en": "Keep the straw; its time will come."
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.idioms-proverbs-structure"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Match ten idioms to situations, then use three in a chat with the AI."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.opinion-argument",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Giving and supporting opinions",
+    "description": "Functional chunks to state, justify and nuance a viewpoint in discussions.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bana kalırsa bu karar yanlış.",
+        "en": "If you ask me, this decision is wrong.",
+        "audio": true
+      },
+      {
+        "tr": "Bir yandan haklısın, öte yandan ...",
+        "en": "On the one hand you're right; on the other hand ...",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Bana kalırsa ...",
+        "en": "If you ask me ..."
+      },
+      {
+        "tr": "Kanaatimce ...",
+        "en": "In my view (formal; Ar. قناعة)"
+      },
+      {
+        "tr": "Şöyle düşünüyorum: ...",
+        "en": "I think the following ..."
+      },
+      {
+        "tr": "Bunun birkaç nedeni var.",
+        "en": "There are several reasons for this."
+      },
+      {
+        "tr": "Her şeyden önce ...",
+        "en": "First of all ..."
+      },
+      {
+        "tr": "Bir yandan ..., öte yandan ...",
+        "en": "On the one hand ..., on the other ..."
+      },
+      {
+        "tr": "Örnek vermek gerekirse ...",
+        "en": "To give an example ..."
+      },
+      {
+        "tr": "Kısacası ...",
+        "en": "In short ..."
+      },
+      {
+        "tr": "Sonuç olarak ...",
+        "en": "In conclusion ..."
+      },
+      {
+        "tr": "Açıkçası ...",
+        "en": "Frankly ..."
+      },
+      {
+        "tr": "Şunu da eklemek isterim: ...",
+        "en": "I'd also like to add ..."
+      },
+      {
+        "tr": "Bu açıdan bakınca ...",
+        "en": "Looked at from this angle ..."
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Formal discussion and meetings: can express ideas and opinions with precision"
+    ],
+    "tasks": [
+      "Give a 2-minute opinion on rent prices in Istanbul using six phrases."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.agree-disagree-polite",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Agreeing, disagreeing and conceding politely",
+    "description": "Soften disagreement and concede points the Turkish way.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Haklısınız ama şunu da göz önünde bulundurmak lazım.",
+        "en": "You're right, but we should also consider this.",
+        "audio": true
+      },
+      {
+        "tr": "Kusura bakmayın ama katılmıyorum.",
+        "en": "Excuse me, but I don't agree.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Kesinlikle katılıyorum.",
+        "en": "I completely agree."
+      },
+      {
+        "tr": "Kısmen katılıyorum.",
+        "en": "I partly agree."
+      },
+      {
+        "tr": "Pek emin değilim.",
+        "en": "I'm not so sure."
+      },
+      {
+        "tr": "Kusura bakmayın ama ...",
+        "en": "Excuse me, but ..."
+      },
+      {
+        "tr": "Haklısınız ama ...",
+        "en": "You're right, but ..."
+      },
+      {
+        "tr": "Bence durum biraz farklı.",
+        "en": "I think the situation is a bit different."
+      },
+      {
+        "tr": "O konuda size katılamıyorum.",
+        "en": "I can't agree with you on that."
+      },
+      {
+        "tr": "Bu da bir bakış açısı.",
+        "en": "That's one point of view."
+      },
+      {
+        "tr": "Tamam, o noktayı kabul ediyorum.",
+        "en": "OK, I accept that point."
+      },
+      {
+        "tr": "Yanlış anlamayın ...",
+        "en": "Don't get me wrong ..."
+      },
+      {
+        "tr": "Mesele şu ki ...",
+        "en": "The thing is ..."
+      },
+      {
+        "tr": "Peki, ortak bir noktada buluşalım.",
+        "en": "Well, let's meet halfway."
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.opinion-argument"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Disagree politely three times with the AI neighbour about building noise."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.hedging-clarifying",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Hedging, clarifying and repairing communication",
+    "description": "Phrases for checking understanding, rephrasing and buying time (B2 strategies).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Yani şunu mu demek istiyorsunuz?",
+        "en": "So, do you mean that ...?",
+        "audio": true
+      },
+      {
+        "tr": "Nasıl desem ...",
+        "en": "How should I put it ...",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Nasıl desem ...",
+        "en": "How should I put it ..."
+      },
+      {
+        "tr": "Yani ...",
+        "en": "I mean / so ..."
+      },
+      {
+        "tr": "Şunu mu demek istiyorsunuz?",
+        "en": "Do you mean ...?"
+      },
+      {
+        "tr": "Tam olarak anlayamadım.",
+        "en": "I didn't quite understand."
+      },
+      {
+        "tr": "Biraz daha açar mısınız?",
+        "en": "Could you elaborate a bit?"
+      },
+      {
+        "tr": "Başka bir deyişle ...",
+        "en": "In other words ..."
+      },
+      {
+        "tr": "Yanlış anlamadıysam ...",
+        "en": "If I understood correctly ..."
+      },
+      {
+        "tr": "Kelimesi aklıma gelmiyor ama ...",
+        "en": "The word escapes me, but ..."
+      },
+      {
+        "tr": "Bir dakika, toparlayayım.",
+        "en": "One moment, let me gather my thoughts."
+      },
+      {
+        "tr": "Galiba / Herhalde ...",
+        "en": "Probably ..."
+      },
+      {
+        "tr": "Emin değilim ama ...",
+        "en": "I'm not sure, but ..."
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Monitoring and repair; Asking for clarification"
+    ],
+    "tasks": [
+      "In a fast AI conversation, use three clarification phrases and one rephrase."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.formal-email",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Formal email and letter formulas",
+    "description": "Openings, requests and closings for official and business emails (dilekçe, e-posta).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Sayın Yetkili, ekte belgelerimi bilgilerinize sunarım.",
+        "en": "Dear Sir/Madam, I submit my documents attached for your information.",
+        "audio": true
+      },
+      {
+        "tr": "Gereğinin yapılmasını arz ederim.",
+        "en": "I respectfully request that the necessary be done.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Sayın ...",
+        "en": "Dear (title) ..."
+      },
+      {
+        "tr": "Sayın Yetkili,",
+        "en": "Dear Sir/Madam,"
+      },
+      {
+        "tr": "... konusunda bilgi almak istiyorum.",
+        "en": "I would like information about ..."
+      },
+      {
+        "tr": "Ekte ... gönderiyorum.",
+        "en": "Attached I'm sending ..."
+      },
+      {
+        "tr": "En kısa sürede dönüş yapmanızı rica ederim.",
+        "en": "I'd appreciate a reply as soon as possible."
+      },
+      {
+        "tr": "Bilgilerinize sunarım.",
+        "en": "Submitted for your information."
+      },
+      {
+        "tr": "Gereğinin yapılmasını arz ederim.",
+        "en": "I request the necessary action (petition close)."
+      },
+      {
+        "tr": "Yaşanan aksaklık için özür dilerim.",
+        "en": "I apologise for the inconvenience."
+      },
+      {
+        "tr": "Saygılarımla,",
+        "en": "Respectfully,"
+      },
+      {
+        "tr": "İyi çalışmalar dilerim.",
+        "en": "Wishing you a productive day."
+      },
+      {
+        "tr": "Herhangi bir sorunuz olursa çekinmeden yazabilirsiniz.",
+        "en": "Feel free to write if you have any questions."
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.formal-register-dir"
+    ],
+    "can_do_refs": [],
+    "tasks": [
+      "Write a formal email to a Turkish agency offering your design services (AI checks register)."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.complaint-negotiation",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Complaints, negotiation and problem-solving",
+    "description": "Phrases for resolving problems with services, landlords and clients firmly but politely.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bu konuda bir çözüm bulmamız gerekiyor.",
+        "en": "We need to find a solution to this.",
+        "audio": true
+      },
+      {
+        "tr": "Fiyatta biraz indirim yapabilir misiniz?",
+        "en": "Could you give a small discount on the price?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Bir sorun var, yardımcı olabilir misiniz?",
+        "en": "There's a problem, can you help?"
+      },
+      {
+        "tr": "Bu kabul edilemez.",
+        "en": "This is unacceptable."
+      },
+      {
+        "tr": "Paramın iadesini istiyorum.",
+        "en": "I want a refund."
+      },
+      {
+        "tr": "Yetkiliyle görüşmek istiyorum.",
+        "en": "I'd like to speak to the person in charge."
+      },
+      {
+        "tr": "Şikâyetimi yazılı olarak iletmek istiyorum.",
+        "en": "I'd like to submit my complaint in writing."
+      },
+      {
+        "tr": "Ortada bir yanlış anlaşılma var.",
+        "en": "There's a misunderstanding."
+      },
+      {
+        "tr": "Ne önerirsiniz?",
+        "en": "What do you suggest?"
+      },
+      {
+        "tr": "Şöyle bir teklifim var: ...",
+        "en": "I have the following proposal ..."
+      },
+      {
+        "tr": "Fiyatta anlaşalım.",
+        "en": "Let's agree on the price."
+      },
+      {
+        "tr": "Son teklifiniz nedir?",
+        "en": "What's your final offer?"
+      },
+      {
+        "tr": "Bunu yazılı olarak teyit eder misiniz?",
+        "en": "Could you confirm this in writing?"
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.agree-disagree-polite"
+    ],
+    "can_do_refs": [
+      "B2 Goal-oriented co-operation; Obtaining goods and services: can cope linguistically to negotiate a solution to a dispute"
+    ],
+    "tasks": [
+      "Negotiate a rent increase with the AI landlord and reach a written agreement."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.phrase_set.meetings-presentations",
+    "level": "B2",
+    "type": "phrase_set",
+    "title": "Meetings and presentations",
+    "description": "Signposting phrases for online meetings and short presentations.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Sunumuma geçmeden önce kısaca kendimi tanıtayım.",
+        "en": "Before moving to my presentation, let me briefly introduce myself.",
+        "audio": true
+      },
+      {
+        "tr": "Sorularınızı en sona bırakabilir miyiz?",
+        "en": "Could we leave your questions to the end?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Bugünkü gündemimiz ...",
+        "en": "Today's agenda is ..."
+      },
+      {
+        "tr": "Öncelikle ...",
+        "en": "First of all ..."
+      },
+      {
+        "tr": "Şimdi ... konusuna geçelim.",
+        "en": "Let's move on to ..."
+      },
+      {
+        "tr": "Bu slaytta gördüğünüz gibi ...",
+        "en": "As you see on this slide ..."
+      },
+      {
+        "tr": "Özetlemek gerekirse ...",
+        "en": "To summarise ..."
+      },
+      {
+        "tr": "Söz almak istiyorum.",
+        "en": "I'd like to say something."
+      },
+      {
+        "tr": "Sözünüzü kesiyorum ama ...",
+        "en": "Sorry to interrupt, but ..."
+      },
+      {
+        "tr": "Sesim geliyor mu?",
+        "en": "Can you hear me?"
+      },
+      {
+        "tr": "Ekranımı paylaşıyorum.",
+        "en": "I'm sharing my screen."
+      },
+      {
+        "tr": "Dinlediğiniz için teşekkürler.",
+        "en": "Thank you for listening."
+      },
+      {
+        "tr": "Sorusu olan var mı?",
+        "en": "Does anyone have a question?"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Give a 3-minute online portfolio presentation to the AI client, answering two questions."
+    ],
+    "sources": [
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)",
+      "Ankara Üniversitesi TÖMER Yeni Hitit B2 sequence (not verified online)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.pronunciation.colloquial-reductions",
+    "level": "B2",
+    "type": "pronunciation",
+    "title": "Fast colloquial speech reductions",
+    "description": "Recognise everyday reductions so native speech and TV series become decodable (gidiyorum -> gidiyom, ne yapıyorsun -> napıyosun).",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Napıyosun?",
+        "en": "(Ne yapıyorsun?) What are you doing?",
+        "audio": true
+      },
+      {
+        "tr": "Bilmiyom ki.",
+        "en": "(Bilmiyorum ki.) I don't know.",
+        "audio": true
+      },
+      {
+        "tr": "Geliyonuz mu?",
+        "en": "(Geliyor musunuz?) Are you coming?",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "B2 Understanding conversation between other speakers; Watching TV, film and video"
+    ],
+    "tasks": [
+      "Transcribe five reduced clips into standard spelling."
+    ],
+    "sources": [
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.pronunciation.focus-intonation",
+    "level": "B2",
+    "type": "pronunciation",
+    "title": "Focus, emphasis and contrastive intonation",
+    "description": "Use pre-verbal focus position and stress shift to signal what is new or contrasted, and rising/falling intonation for attitude.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Kitabı ALİ getirdi.",
+        "en": "It was ALI who brought the book.",
+        "audio": true
+      },
+      {
+        "tr": "Ali KİTABI getirdi.",
+        "en": "Ali brought the BOOK.",
+        "audio": true
+      },
+      {
+        "tr": "Gelmiyor musun ya?",
+        "en": "Aren't you coming, then? (surprise)",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Answer five 'who/what' questions placing focus correctly; AI rates intonation."
+    ],
+    "sources": [
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.culture.register-politeness",
+    "level": "B2",
+    "type": "culture",
+    "title": "Register, politeness and indirectness",
+    "description": "Choose siz/sen, hocam/abi/abla/efendim and indirect refusal strategies appropriate to workplace and official settings.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Hocam, müsaitseniz bir şey sorabilir miyim?",
+        "en": "Teacher/sir, if you're available may I ask something?",
+        "audio": true
+      },
+      {
+        "tr": "Bakarız inşallah.",
+        "en": "We'll see, hopefully (often a soft no).",
+        "audio": true
+      },
+      {
+        "tr": "Rica etsem kapıyı kapatır mısınız?",
+        "en": "Would you mind closing the door?",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Turn down an invitation politely without saying 'hayır' in an AI role-play."
+    ],
+    "sources": [
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.culture.media-culture",
+    "level": "B2",
+    "type": "culture",
+    "title": "Turkish media, series and public discourse",
+    "description": "Know the main news channels, dizi culture and recurring public topics to follow references in conversation.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Dün akşam yeni bölümü izledin mi?",
+        "en": "Did you watch the new episode last night?",
+        "audio": true
+      },
+      {
+        "tr": "Gündem çok yoğun bu aralar.",
+        "en": "Current affairs are very busy these days.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [],
+    "tasks": [
+      "Watch one dizi scene and explain the social conflict it shows to the AI."
+    ],
+    "sources": [
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.listening-overall",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Understand extended standard speech",
+    "description": "Understand standard spoken Turkish, live or broadcast, on familiar and unfamiliar topics, including much of the content of fast conversations and TV.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Konuşmanın ana fikri ekonomideki belirsizlikti.",
+        "en": "The main idea of the talk was economic uncertainty.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.pronunciation.colloquial-reductions",
+      "tr.b2.vocab_set.media-news"
+    ],
+    "can_do_refs": [
+      "B2 Overall oral comprehension: can understand standard language or a familiar variety, live or broadcast, on both familiar and unfamiliar topics"
+    ],
+    "tasks": [
+      "Listen to a 4-minute podcast segment and answer 8 gist/detail questions.",
+      "Watch a TRT Haber bulletin and list the three main stories with one detail each."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.listening-argument",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Follow argument and attitude in talks and debates",
+    "description": "Follow the line of argument in a lecture or TV debate and identify speakers' viewpoints and attitudes.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Konuşmacı bu politikaya karşı, çünkü maliyetinin yüksek olduğunu düşünüyor.",
+        "en": "The speaker opposes this policy because he thinks its cost is high.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.can_do.listening-overall",
+      "tr.b2.grammar.discourse-connectors"
+    ],
+    "can_do_refs": [
+      "B2 Understanding as a member of a live audience: can follow the essentials of lectures, talks and reports",
+      "B2 Identifying cues and inferring"
+    ],
+    "tasks": [
+      "Listen to a 2-voice debate and summarise each side's position and tone.",
+      "Mark in the transcript every connector that signals a turn in the argument."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.reading-articles",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Read articles and reports on contemporary issues",
+    "description": "Read news articles, columns and reports where writers adopt particular viewpoints, with a broad active reading vocabulary.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Yazar, uzaktan çalışmanın verimliliği artırdığını savunuyor.",
+        "en": "The author argues that remote work increases productivity.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.relative-clauses-advanced",
+      "tr.b2.grammar.formal-register-dir"
+    ],
+    "can_do_refs": [
+      "B2 Overall reading comprehension: can read with a large degree of independence, adapting style and speed",
+      "B2 Reading for information and argument"
+    ],
+    "tasks": [
+      "Read a 600-word köşe yazısı and state the thesis, two arguments and your view.",
+      "Highlight Arabic-origin words in an article and check meaning shifts."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.reading-correspondence-instructions",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Read official correspondence, contracts and instructions",
+    "description": "Understand official letters, e-Devlet notices, contracts and lengthy instructions, rereading difficult sections.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Başvurunuz eksik belge nedeniyle değerlendirmeye alınamamıştır.",
+        "en": "Your application could not be processed due to missing documents.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.conditional-formal",
+      "tr.b2.vocab_set.society-law"
+    ],
+    "can_do_refs": [
+      "B2 Reading correspondence: can read correspondence relating to his/her field of interest and readily grasp the essential meaning",
+      "B2 Reading instructions"
+    ],
+    "tasks": [
+      "Read a simulated e-Devlet notification and list required actions and deadlines.",
+      "Find the termination clause in a rental contract and explain it."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.reading-literature",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Read contemporary short fiction",
+    "description": "Read contemporary short stories and novel extracts, following plot, character motivation and implied meaning.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Sait Faik'in öykülerinde İstanbul'un sıradan insanları anlatılır.",
+        "en": "Sait Faik's stories depict ordinary people of Istanbul.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.manner-casina",
+      "tr.b2.grammar.compound-verbs"
+    ],
+    "can_do_refs": [
+      "B2 Reading as a leisure activity: can read novels with a strong narrative structure"
+    ],
+    "tasks": [
+      "Read a graded short story and retell it from another character's perspective."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.spoken-interaction-discussion",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Take part in extended discussions",
+    "description": "Interact with fluency and spontaneity in discussions, accounting for and sustaining views with arguments and responding to counter-arguments.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Bu konuda size kısmen katılıyorum, ama bir noktayı atlıyorsunuz.",
+        "en": "I partly agree with you on this, but you're missing one point.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.agree-disagree-polite",
+      "tr.b2.grammar.preference-instead",
+      "tr.b2.grammar.concessive-clauses"
+    ],
+    "can_do_refs": [
+      "B2 Overall spoken interaction: can interact with a degree of fluency and spontaneity that makes regular interaction ... quite possible without imposing strain on either party",
+      "B2 Informal discussion with friends"
+    ],
+    "tasks": [
+      "Hold a 10-minute AI debate on 'Should Türkiye adopt a 4-day work week?' and keep the floor at least 5 times.",
+      "Respond to three counter-arguments without switching to English."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.spoken-interaction-services",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Negotiate and solve problems in services and bureaucracy",
+    "description": "Handle complex transactions (complaints, refunds, residence and health appointments) and negotiate solutions to disputes.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Faturamda hatalı bir ücret var, düzeltilmesini rica ediyorum.",
+        "en": "There's an incorrect charge on my bill; please correct it.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.complaint-negotiation",
+      "tr.b2.grammar.causative-passive-chains"
+    ],
+    "can_do_refs": [
+      "B2 Obtaining goods and services: can cope linguistically to negotiate a solution to a dispute like an undeserved traffic ticket or blame for damage"
+    ],
+    "tasks": [
+      "Call (voice mode) an AI internet provider to dispute a bill and get a refund confirmed.",
+      "Book and reschedule a hospital appointment with an AI MHRS operator."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.spoken-production-argument",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Develop an argument in a sustained monologue",
+    "description": "Give clear, systematically developed descriptions and presentations, with supporting details and the advantages and disadvantages of options.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Uzaktan çalışmanın avantajları olduğu kadar dezavantajları da var.",
+        "en": "Remote work has disadvantages as well as advantages.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.opinion-argument",
+      "tr.b2.phrase_set.meetings-presentations",
+      "tr.b2.grammar.discourse-connectors"
+    ],
+    "can_do_refs": [
+      "B2 Sustained monologue: putting a case (e.g. in a debate) - can develop an argument giving reasons in support of or against a particular point of view"
+    ],
+    "tasks": [
+      "Record a 3-minute talk on pros and cons of living in Istanbul; AI scores structure and connectors.",
+      "Present your professional services to an AI client in Turkish (portfolio pitch)."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.writing-essay",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Write an argumentative essay",
+    "description": "Write an essay or report developing an argument, giving reasons for or against a view and explaining advantages and disadvantages.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Sonuç olarak, teknolojinin eğitimdeki rolü göz ardı edilemez.",
+        "en": "In conclusion, technology's role in education cannot be ignored.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.formal-register-dir",
+      "tr.b2.grammar.discourse-connectors",
+      "tr.b2.grammar.noun-clauses-advanced"
+    ],
+    "can_do_refs": [
+      "B2 Reports and essays: can write an essay or report that develops an argument systematically with appropriate highlighting of significant points"
+    ],
+    "tasks": [
+      "Write a 250-word essay on social media and young people; AI marks register, cohesion and accuracy."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.writing-formal-correspondence",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Write formal letters, emails and petitions",
+    "description": "Write formal correspondence (complaints, applications, dilekçe) conveying degrees of emotion and highlighting personal significance of events.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Yaşadığım mağduriyetin giderilmesini talep ediyorum.",
+        "en": "I request that the grievance I suffered be remedied.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.formal-email",
+      "tr.b2.grammar.conditional-formal"
+    ],
+    "can_do_refs": [
+      "B2 Correspondence: can write letters conveying degrees of emotion ... and commenting on the correspondent's news and views"
+    ],
+    "tasks": [
+      "Write a dilekçe to the municipality about a street-lighting problem.",
+      "Write a cover email to a Turkish agency applying for freelance work."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.mediation-relaying",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Mediate: relay and summarise between Arabic/English and Turkish",
+    "description": "Relay the main points of Turkish texts and conversations into Arabic or English and vice versa, and summarise information from several sources.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Kısaca söylemek gerekirse, belediye su kesintisinin yarın sabaha kadar süreceğini açıkladı.",
+        "en": "In short, the municipality announced the water cut will last until tomorrow morning.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.grammar.reported-speech",
+      "tr.b2.can_do.reading-articles"
+    ],
+    "can_do_refs": [
+      "B2 Mediating a text: relaying specific information; Processing text in speech/writing (CEFR CV 2020 new mediation scales)"
+    ],
+    "tasks": [
+      "Summarise a Turkish news item in Arabic for a relative, then back in Turkish.",
+      "Explain an English design brief to an AI Turkish client in Turkish."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  },
+  {
+    "id": "tr.b2.can_do.online-interaction",
+    "level": "B2",
+    "type": "can_do",
+    "title": "Online conversation and collaboration",
+    "description": "Engage in real-time online exchanges with several participants, linking contributions and handling misunderstandings (CEFR CV 2020 online scale).",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Toplantıyı perşembeye alalım mı? Herkese uyar mı?",
+        "en": "Shall we move the meeting to Thursday? Does that suit everyone?",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b2.phrase_set.meetings-presentations",
+      "tr.b2.phrase_set.hedging-clarifying"
+    ],
+    "can_do_refs": [
+      "B2 Online conversation and discussion: can engage in real-time online exchanges with several participants"
+    ],
+    "tasks": [
+      "Coordinate a project deadline in a simulated Slack thread with three AI teammates."
+    ],
+    "sources": [
+      "Council of Europe, CEFR Companion Volume (2020) - https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "CEFR CV 2020 ch.3 activities & strategies - https://rm.coe.int/chapter-3-communicative-language-activities-and-strategies/1680a084b4",
+      "Yunus Emre Enstitüsü, Yedi İklim Türkçe B2 (series exists; unit-level grammar list not verified)"
+    ]
+  }
+]

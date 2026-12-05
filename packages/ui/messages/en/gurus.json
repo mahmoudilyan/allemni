@@ -1,0 +1,248 @@
+{
+  "title": "Gurus",
+  "subtitle": "A Guru is a teacher you can talk to. It plans your days, picks your clips and remembers how you learn.",
+  "fallbackName": "your Guru",
+  "make": {
+    "action": "Make a Guru",
+    "cardHint": "Start blank or copy a preset",
+    "eyebrow": "Make a Guru",
+    "eyebrowEdit": "Edit <bdi>{name}</bdi>",
+    "stepper": "Steps",
+    "compact": "Step {n} of {total} · {step}",
+    "steps": {
+      "who": "Who",
+      "calling": "Calling",
+      "craft": "Craft",
+      "sources": "Sources",
+      "voice": "Voice",
+      "meet": "Meet"
+    },
+    "cancel": "Cancel",
+    "back": "Back",
+    "continue": "Continue",
+    "save": "Save Guru",
+    "saveError": "Couldn’t save this Guru. Check the steps and try again.",
+    "loadError": "Couldn’t load this Guru. Close and try again.",
+    "errors": {
+      "nameRequired": "Give your Guru a name",
+      "roleRequired": "Say what your Guru does",
+      "personalityLong": "Keep the personality to 600 characters",
+      "methodRequired": "Pick one way of teaching"
+    },
+    "discard": {
+      "title": "Discard this Guru?",
+      "body": "What you filled in is not kept.",
+      "keep": "Keep editing",
+      "confirm": "Discard"
+    },
+    "who": {
+      "question": "Who is this Guru?",
+      "hint": "A name and a face. You can change everything later.",
+      "name": "Name",
+      "startFrom": "Start from",
+      "blank": "Blank",
+      "preset": "{name} · {role} (copy)",
+      "face": "Face",
+      "color": "Color",
+      "colors": {
+        "a": "Orange",
+        "b": "Green",
+        "c": "Blue",
+        "d": "Violet"
+      }
+    },
+    "calling": {
+      "question": "What is their calling?",
+      "hint": "Who they are and how they talk. This is the Guru’s character; skills come next.",
+      "role": "Role",
+      "roleHint": "e.g. Turkish language teacher, Mathematics coach, Backend mentor, AI engineering teacher",
+      "personality": "Personality",
+      "counter": "{count} / {max}",
+      "teaches": "Teaches in",
+      "speaks": "Speaks",
+      "speaksOnly": "{language} only",
+      "speaksExplains": "{language}, explains in {explains}",
+      "corrections": "Corrections"
+    },
+    "craft": {
+      "question": "What can they do?",
+      "hint": "Skills decide how sessions are built. Pick one way of teaching, then any helpers.",
+      "method": "Teaches by",
+      "helpers": "Helpers",
+      "helpersHint": "Up to {max}",
+      "skills": "Skills",
+      "noSkills": "No skills yet",
+      "remove": "Remove {name}",
+      "custom": "Custom skill",
+      "customLine": "From a SKILL.md folder · Comes in a later plan"
+    },
+    "sources": {
+      "question": "What do they learn from?",
+      "hint": "Books are searched and cited. YouTube libraries give clips only. MCP servers are tools they can call.",
+      "declared": "From {name}",
+      "library": "Every Guru uses your Library for now",
+      "libraryEmpty": "Nothing in your Library yet.",
+      "more": "+{count} more"
+    },
+    "voice": {
+      "question": "How do they sound?",
+      "group": "Voice",
+      "noKeys": "Add a Google or ElevenLabs key in <link>Settings → Voice</link> for more voices."
+    },
+    "meet": {
+      "question": "Meet <bdi>{name}</bdi>",
+      "summary": "{speaks} · {method} · {sources, plural, =0 {no sources} one {# source} other {# sources}} · {voice}",
+      "voice": {
+        "settings": "Settings voice",
+        "mac": "Mac voice",
+        "google": "Google voice",
+        "elevenlabs": "ElevenLabs voice"
+      },
+      "noMethod": "No method",
+      "greeting": "{name}’s greeting",
+      "fallback": "Hello, I’m {name}."
+    }
+  },
+  "yours": "Your Gurus",
+  "presets": {
+    "title": "From Allemni",
+    "hint": "Presets we build and keep up to date"
+  },
+  "phoneOnly": "Change this in Allemni on your Mac.",
+  "loadError": "Couldn’t load your Gurus. Try again later.",
+  "card": {
+    "allemni": "Allemni",
+    "yours": "Yours",
+    "copyOf": "Copy of {preset}",
+    "role": "<b>{role}.</b> {blurb}",
+    "youtube": "{count, plural, one {# YouTube library} other {# YouTube libraries}}",
+    "books": "{count, plural, one {# book} other {# books}}"
+  },
+  "profile": {
+    "chip": {
+      "preset": "Allemni preset",
+      "user": "Your Guru",
+      "copy": "Copy of {preset}"
+    },
+    "talk": "Talk",
+    "planWith": "Plan with {name}",
+    "laterLanguage": "Plans in {language} come in a later plan.",
+    "more": "More for {name}",
+    "edit": "Edit",
+    "delete": "Delete",
+    "tabs": {
+      "label": "About {name}",
+      "about": "About",
+      "skills": "Skills",
+      "sources": "Sources",
+      "voice": "Voice",
+      "knows": "What I know about you"
+    }
+  },
+  "about": {
+    "who": "Who",
+    "personality": "Personality",
+    "speaks": "Speaks",
+    "speaksValue": "{languages} · explains in {explains}",
+    "corrections": "Corrections",
+    "teachesBy": "Teaches by",
+    "madeBy": "Made by",
+    "madeByYou": "You",
+    "madeByCopy": "You, from a copy of {preset}",
+    "madeByPreset": "Allemni (preset, updates automatically; <copy>copy it</copy> to change anything)",
+    "plans": "Plans",
+    "noPlans": "No plans yet",
+    "archived": "{name} (archived)"
+  },
+  "correction": {
+    "gentle": "Gently, one at a time",
+    "every": "Every mistake",
+    "not_in_role_play": "Never during role-play"
+  },
+  "skills": {
+    "method": "Method skill · decides how sessions are built",
+    "helper": "Helper skill",
+    "ready": "Ready",
+    "later": "Comes later",
+    "addFolder": "+ Add a skill from a folder",
+    "addFolderLater": "Comes in a later plan"
+  },
+  "sources": {
+    "book": "Book · searched and cited in answers",
+    "youtube_library": "YouTube library · clips only",
+    "mcp": "MCP connection · read-only",
+    "later": "Coming in a later plan",
+    "library": "Your Library",
+    "libraryLine": "Every Guru uses your Library for now",
+    "openLibrary": "Open Library",
+    "connect": "+ Connect a book, YouTube library or MCP server"
+  },
+  "voice": {
+    "title": "Voice",
+    "settings": "Your voice from Settings",
+    "mac": "Mac voice",
+    "google": "Google · {name}",
+    "googleGender": "Google · {name} ({gender})",
+    "elevenlabs": "ElevenLabs · {name}",
+    "gender": {
+      "female": "female",
+      "male": "male"
+    },
+    "preview": "Preview",
+    "previewNamed": "Preview {name}",
+    "previewError": "Couldn’t play a preview. Try again.",
+    "fellBack": {
+      "google": {
+        "bad_key": "No working Google key, so your Settings voice played instead.",
+        "failed": "Google couldn’t make this clip, so your Settings voice played instead."
+      },
+      "elevenlabs": {
+        "bad_key": "No working ElevenLabs key, so your Settings voice played instead.",
+        "failed": "ElevenLabs couldn’t make this clip, so your Settings voice played instead."
+      }
+    },
+    "change": "Change",
+    "done": "Done",
+    "pickLabel": "Voice for {name}",
+    "useSettings": "Use my voice from Settings",
+    "groupGoogle": "Google",
+    "groupElevenLabs": "ElevenLabs",
+    "note": "Mac voice, ElevenLabs or Google. Keys and hands-free settings are in Settings → Voice and apply to every Guru.",
+    "needsGoogleKey": "Uses your Settings voice until a Google key is saved.",
+    "needsElevenLabsKey": "Uses your Settings voice until an ElevenLabs key is saved.",
+    "otherLanguage": "This voice is for another language; {language} clips use your Settings voice.",
+    "saveFailed": "Couldn’t change the voice. Try again."
+  },
+  "knows": {
+    "note": "One learner model; each Guru sees it through its own notes. Nothing leaves your Mac."
+  },
+  "plan": {
+    "eyebrow": "Guru",
+    "open": "Open",
+    "change": "Change",
+    "dialogTitle": "Who teaches {plan}?",
+    "choose": "Gurus who teach {language}",
+    "cannot": "Can’t teach {language} yet",
+    "cannotPlan": "Can’t teach this plan",
+    "keeps": "Progress, cards and notes stay with you.",
+    "cancel": "Cancel",
+    "save": "Save",
+    "failed": "Couldn’t change the Guru. Try again."
+  },
+  "copy": {
+    "action": "Make my own copy",
+    "title": "Make your own copy of {name}?",
+    "body": "You can change everything in the copy. {name} stays a preset, and Allemni keeps it up to date.",
+    "move": "Move my plans with {name} to the copy",
+    "cancel": "Cancel",
+    "confirm": "Make a copy",
+    "failed": "Couldn’t copy this Guru. Try again."
+  },
+  "delete": {
+    "title": "Delete {name}?",
+    "body": "{count, plural, =0 {Your progress, cards and notes stay.} one {# plan goes back to Ahmet. Your progress, cards and notes stay.} other {# plans go back to Ahmet. Your progress, cards and notes stay.}}",
+    "cancel": "Keep {name}",
+    "confirm": "Delete",
+    "failed": "Couldn’t delete this Guru. Try again."
+  }
+}

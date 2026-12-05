@@ -1,0 +1,22 @@
+{
+  "subtitle": "Short clips of your topics, said by native speakers",
+  "levels": "Level",
+  "allLevels": "All levels",
+  "topic": "Topic",
+  "allTopics": "All topics",
+  "caption": "Caption",
+  "more": "Load more",
+  "filtered": {
+    "title": "No clips here yet",
+    "body": "None of the clips matched so far are for this level or topic.",
+    "all": "Show all clips"
+  },
+  "none": {
+    "title": "No clips yet for this plan",
+    "noSetup": "Clips come from YouTube channels in your Library. Add one and its clips show up here.",
+    "off": "Clips are off for this plan. Add YouTube channels in the Library to turn them on.",
+    "noChannels": "There are no suggested channels for this language yet. Add YouTube channels you like in the Library.",
+    "noMatch": "None of your channels’ captions matched this plan’s topics yet. More channels bring more clips.",
+    "library": "Open Library"
+  }
+}

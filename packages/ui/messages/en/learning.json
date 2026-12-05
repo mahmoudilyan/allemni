@@ -1,0 +1,255 @@
+{
+  "subtitle": "Pick how you want to learn. Every plan keeps its own roadmap, cards and memory.",
+  "hub": {
+    "language": {
+      "title": "Learn a Language",
+      "body": "Graded roadmap, native audio, real clips and a talk partner."
+    },
+    "read": {
+      "title": "Read with a Guru",
+      "body": "Study your own books and articles with a Guru beside you."
+    },
+    "topic": {
+      "title": "Master a Topic",
+      "body": "Turn any goal into a mastery map you can edit."
+    },
+    "practice": {
+      "title": "Practice",
+      "body": "Your question bank, mistakes and daily reviews."
+    },
+    "ready": "Ready",
+    "later": "Later"
+  },
+  "plans": {
+    "title": "Plans in progress",
+    "count": "{count, plural, one {# plan} other {# plans}}",
+    "line": "<l>{from}</l> → <l>{to}</l> · {minutes, number} min/day",
+    "progress": "{plan} progress"
+  },
+  "newPlan": {
+    "eyebrow": "New plan",
+    "eyebrowWith": "with <bdi>{name}</bdi>",
+    "stepper": "Steps",
+    "compact": "Step {n} of {total} · {step}",
+    "next": "Continue",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "steps": {
+      "type": "Type",
+      "what": "What",
+      "about": "About you",
+      "goal": "Goal",
+      "draft": "Draft"
+    },
+    "type": {
+      "question": "What do you want to learn?",
+      "language": {
+        "title": "Learn a language",
+        "body": "Levels A1 → C2, audio, clips, talks with a Guru."
+      },
+      "topic": {
+        "title": "Master a topic",
+        "body": "Anything else: Go, maths, AI agents, cooking. Basics to mastery."
+      },
+      "read": {
+        "title": "Read with a Guru",
+        "body": "A book or course from your Library, chapter by chapter."
+      },
+      "exam": {
+        "title": "Prepare for an exam",
+        "body": "YÖS, IELTS, TÖMER… by a date, with timed practice."
+      },
+      "later": "Coming later"
+    },
+    "what": {
+      "languageQuestion": "Which language, and how far?",
+      "topicQuestion": "What do you want to master?",
+      "language": "Language",
+      "builtInOrAi": "Built-in course or written by AI",
+      "builtIn": "Built-in course",
+      "byAi": "Written by AI",
+      "needsAi": "Needs AI",
+      "levels": "Where are you now, and where do you want to get?",
+      "startLabel": "Where you start",
+      "start": {
+        "known": "I know {level}",
+        "new": "Start from zero",
+        "test": "Not sure: test me"
+      },
+      "range": "Start <b>{from}</b> → target <b>{to}</b>. Not sure where you are? <bdi>{guru}</bdi> runs a 6-minute placement talk first.",
+      "topic": "What topic?",
+      "topicHint": "e.g. Backend engineering with Go, Calculus for YÖS, Building AI agents",
+      "depth": "How deep?",
+      "depthLine": "The plan goes through every stage up to <b>{depth}</b>. <bdi>{guru}</bdi> checks what you already know in the first session.",
+      "with": "with <bdi>{name}</bdi>",
+      "gurus": "Who writes and teaches this plan?",
+      "changeGuru": "Change the Guru, now {name}",
+      "noGurus": "No Guru can teach this plan yet. You can make your own in Gurus."
+    },
+    "about": {
+      "question": "Tell us about you",
+      "name": "Plan name",
+      "native": "Your native language",
+      "nativePick": "Choose a language",
+      "nativeSame": "Pick a language other than the one you’re learning.",
+      "purpose": "Why are you learning?",
+      "purposes": {
+        "live-there": "Live there",
+        "travel": "Travel",
+        "work": "Work",
+        "exam": "An exam",
+        "family": "Family",
+        "heritage": "Heritage",
+        "fun": "For fun"
+      },
+      "interests": "Interests",
+      "interestsCount": "{count, number} of {max, number}",
+      "interestsHint": "Pick up to 5. Examples and clips lean toward them.",
+      "interestNames": {
+        "daily-life": "Daily life",
+        "food": "Food",
+        "travel": "Travel",
+        "work": "Work",
+        "study": "Study",
+        "family": "Family",
+        "culture": "Culture",
+        "music": "Music",
+        "tv-series": "TV series",
+        "football": "Football",
+        "tech": "Tech",
+        "religion": "Religion"
+      },
+      "explanations": "Explanations in"
+    },
+    "goal": {
+      "question": "Set your goal",
+      "target": "Reach level",
+      "days": "Days",
+      "daysHint": "Today shows the plan on these days.",
+      "minutes": "Minutes a day: {minutes, number}",
+      "estimate": "At {minutes, number} min a day you’d reach {level} in about {weeks, plural, one {<b>#</b> week} other {<b>#</b> weeks}}, around {date}.",
+      "date": "Target date (optional)",
+      "onTrack": "That fits your target date.",
+      "late": "That’s after your target date. Add minutes or pick a later date.",
+      "materials": "Materials"
+    },
+    "materials": {
+      "hint": "Clips and sentences are matched to every lesson automatically, in the background. You can add more later in Library.",
+      "native": {
+        "title": "Native audio from Tatoeba",
+        "body": "Real recordings for cards when one exists. Free, CC licensed."
+      },
+      "clips": {
+        "title": "Clips from YouTube",
+        "body": "Short real-world clips with captions for every lesson. Personal use on this Mac: captions only, videos play from YouTube."
+      },
+      "own": {
+        "title": "Your own files and links",
+        "body": "Books, articles, podcasts with transcripts."
+      }
+    },
+    "draft": {
+      "question": "Your plan",
+      "estimate": "About <usd>{low}</usd>–<usd>{high}</usd> and {min, number}–{max, number} minutes to write.",
+      "budget": "Today you have <usd>{remaining}</usd> of <usd>{budget}</usd> left for AI.",
+      "web": "Look up sources on the web",
+      "webHint": "Slower. Each source’s page is opened, so you know it exists. Your topic goes to the AI provider and its web searches.",
+      "start": "Draft my plan",
+      "overBudget": "That’s more than today’s AI budget. Raise it in <link>Settings → AI for Gurus</link>.",
+      "aiNotReady": "AI isn’t ready right now. Check <link>Settings → AI for Gurus</link>.",
+      "needsAi": "Writing this plan needs AI. Set it up in <link>Settings → AI for Gurus</link>.",
+      "builtInNote": "No AI is set up, so this plan uses Allemni’s built-in Turkish course.",
+      "useBuiltIn": "Use the built-in course instead",
+      "useBuiltInButton": "Use the built-in course",
+      "make": "Make the plan",
+      "writing": "<bdi>{guru}</bdi> is writing your plan…",
+      "closeNote": "You can close this window. <bdi>{guru}</bdi> keeps writing, and Today shows how far it got.",
+      "stop": "Stop writing",
+      "written": "Written by <bdi>{guru}</bdi> just now",
+      "again": "Write it again",
+      "name": "Plan name",
+      "minutes": "{minutes, number} min a day",
+      "cost": "Cost <usd>{spent}</usd>",
+      "levels": "Levels",
+      "stages": "Stages",
+      "topics": "{count, plural, one {# topic} other {# topics}}",
+      "later": "Written when you get close",
+      "sources": "Sources ({count, number})",
+      "checked": "Checked on the web",
+      "cited": "Cited",
+      "sourcesNote": "Checked: its page was opened while your plan was written. Cited: the AI named it without opening it. Neither means someone confirmed the page says what a topic says.",
+      "note": "Nothing here is a fixed list: the topics, order and examples are written for you and checked by a critic. {unverified, plural, =0 {Every topic cites a source.} one {# topic cites no source, so treat it as unverified.} other {# topics cite no source, so treat them as unverified.}}",
+      "noteTurkish": "The built-in Turkish course is used to check the result.",
+      "steps": {
+        "sources": {
+          "title": "Reading sources",
+          "language": "CEFR descriptors and national syllabi",
+          "topic": "Official docs and textbooks"
+        },
+        "graph": {
+          "title": "Building the graph",
+          "language": "Topics, prerequisites and can-do goals for each level",
+          "topic": "Topics, prerequisites and goals for each stage"
+        },
+        "critic": {
+          "title": "Critic check",
+          "line": "Every topic needs a source; unsourced ones are counted as unverified"
+        },
+        "clips": {
+          "title": "Matching clips and sentences",
+          "line": "Real clips and example sentences for each topic",
+          "skipped": "Topic plans have no clips"
+        }
+      },
+      "counts": {
+        "sources": "{count, plural, one {# source} other {# sources}} ({checked, number} checked)",
+        "sourcesCited": "{count, plural, one {# source} other {# sources}}",
+        "topics": "{count, plural, one {# topic} other {# topics}}",
+        "unverified": "{count, number} unverified",
+        "clips": "{count, plural, one {# clip} other {# clips}}"
+      },
+      "failure": {
+        "budget": "Today’s AI budget ran out.",
+        "missing_core": "The draft missed {count, plural, one {# core {level} topic} other {# core {level} topics}}: {list}.",
+        "invalid_output": "The AI’s answer didn’t fit the plan, even after another try. Continue tries this step again.",
+        "unavailable": "The AI couldn’t be reached. Check your connection and Continue.",
+        "not_configured": "Writing this plan needs AI.",
+        "cancelled": "Stopped.",
+        "failed": "Something went wrong."
+      },
+      "continue": "Continue",
+      "discard": "Discard",
+      "error": "Couldn’t do that. Try again.",
+      "createError": "Couldn’t create the plan. Try again."
+    }
+  },
+  "manage": {
+    "actions": "Actions for {plan}",
+    "rename": "Rename",
+    "edit": "Edit plan",
+    "archive": "Archive",
+    "unarchive": "Unarchive",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "delete": "Delete",
+    "nameLabel": "Plan name",
+    "archived": "Archived · {count, number}",
+    "error": "The plan was not changed. Try again.",
+    "editDialog": {
+      "title": "Edit plan",
+      "name": "Name",
+      "nameHint": "Leave it empty to name the plan by its language.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "error": "The plan was not saved. Try again."
+    },
+    "deleteDialog": {
+      "title": "Delete “{plan}”?",
+      "body": "Its summaries, memory and plan materials are removed. What you’ve learned in {language} stays.",
+      "confirm": "Delete plan",
+      "cancel": "Cancel",
+      "error": "The plan was not deleted. Try again."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pair": {
+    "title": "Pair this phone",
+    "intro": "On your Mac, open Allemni, go to Settings, then Phone, and choose Pair a phone. Enter the code it shows.",
+    "code": {
+      "label": "Pairing code",
+      "hint": "6 digits, valid for 5 minutes.",
+      "invalid": "Enter the 6-digit code shown on your Mac."
+    },
+    "name": {
+      "label": "Device name",
+      "hint": "Shown on your Mac so you can tell your devices apart.",
+      "default": "Phone",
+      "required": "Enter a name for this phone."
+    },
+    "submit": "Pair",
+    "error": {
+      "invalid": "That code didn’t work. Check the code on your Mac and try again.",
+      "expired": "That code has expired. Create a new one on your Mac.",
+      "locked": "Too many wrong tries. Create a new code on your Mac.",
+      "failed": "Couldn’t reach your Mac. Check that it’s awake and Allemni is open, then try again."
+    }
+  },
+  "unreachable": {
+    "title": "Your Mac is unreachable",
+    "body": "Check that your Mac is awake, Allemni is open and both devices are connected to Tailscale."
+  }
+}

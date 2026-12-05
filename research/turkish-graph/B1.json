@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "tr.b1.grammar.converb-yarak",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Manner converb -(y)ArAk",
+    "description": "Attach -(y)ArAk (4-way harmony: -arak/-erek, -yarak/-yerek) to a verb to say HOW or BY DOING WHAT the main action happens. First item in the standard TÖMER B1 sequence.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Müzik dinleyerek ders çalışıyorum.",
+        "en": "I study while listening to music.",
+        "audio": true
+      },
+      {
+        "tr": "Türkçeyi dizi izleyerek öğrendim.",
+        "en": "I learned Turkish by watching TV series.",
+        "audio": true
+      },
+      {
+        "tr": "Koşarak otobüse yetiştim.",
+        "en": "I caught the bus by running.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Overall oral production: 'a straightforward description ... as a linear sequence of points'"
+    ],
+    "tasks": [
+      "Tell the AI three ways you learned something (a skill, a recipe, a route) using -(y)ArAk in every sentence."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 1 'Yeni Bir Hayat' (Yeni İstanbul B1 sequence)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.converb-reduplicated-ya-ya",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Repeated converb -(y)A -(y)A",
+    "description": "Repeat a verb stem + -(y)A to express a continuous or repeated manner ('by constantly doing'). Also frozen in fixed expressions like 'Güle güle'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Türkçeyi konuşa konuşa öğrendim.",
+        "en": "I learned Turkish by speaking it again and again.",
+        "audio": true
+      },
+      {
+        "tr": "Çocuklar koşa koşa eve geldi.",
+        "en": "The children came home running.",
+        "audio": true
+      },
+      {
+        "tr": "Güle güle kullanın!",
+        "en": "Enjoy using it! (said for a new purchase)",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.converb-yarak"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Vocabulary range: 'sufficient vocabulary to express themselves with some circumlocutions'"
+    ],
+    "tasks": [
+      "Rewrite five -(y)ArAk sentences with the reduplicated -(y)A -(y)A form where natural and record yourself."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.past-continuous-iyordu",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Past continuous -(I)yordu",
+    "description": "Combine present continuous -(I)yor with past copula -DI to describe ongoing background actions or past habits ('was doing / used to do'), typically interrupted by a -DI event.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Sen aradığında yemek yapıyordum.",
+        "en": "I was cooking when you called.",
+        "audio": true
+      },
+      {
+        "tr": "Eskiden Halep'te yaşıyorduk.",
+        "en": "We used to live in Aleppo.",
+        "audio": true
+      },
+      {
+        "tr": "Yağmur yağıyordu, şemsiyem de yoktu.",
+        "en": "It was raining, and I didn't have an umbrella either.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue: 'can narrate a story'",
+      "CEFR CV B1: 'relate details of unpredictable occurrences, e.g. an accident'"
+    ],
+    "tasks": [
+      "Describe what you were doing on a specific memorable day (background with -Iyordu, events with -DI) to the AI and let it ask follow-up questions."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 1 'Şimdiki zamanın hikâyesi'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.converb-yken",
+    "level": "B1",
+    "type": "grammar",
+    "title": "'While/when' converb -(y)ken",
+    "description": "Use -(y)ken (no vowel harmony) after a tense/aorist stem or a noun to mean 'while / when (in a state)': yerken, okurken, çocukken, evdeyken.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Yemek yerken televizyon izlemem.",
+        "en": "I don't watch TV while eating.",
+        "audio": true
+      },
+      {
+        "tr": "Çocukken çok utangaçtım.",
+        "en": "When I was a child I was very shy.",
+        "audio": true
+      },
+      {
+        "tr": "Otobüsteyken seni aradım.",
+        "en": "I called you while I was on the bus.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.past-continuous-iyordu"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue: describing experience"
+    ],
+    "tasks": [
+      "Answer five AI questions about your childhood starting with 'Çocukken...'."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 1 'Zarf-fiil (-(y)ken)'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.verbal-noun-mak-ma",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Verbal nouns -mAk and -mA",
+    "description": "Turn verbs into nouns with -mAk (infinitive) and -mA (action noun) and decline them like nouns: öğrenmek zor, yüzmeyi severim, sigara içmeyi bıraktım, gitmekten korkuyorum.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Türkçe öğrenmek sandığım kadar zor değil.",
+        "en": "Learning Turkish isn't as hard as I thought.",
+        "audio": true
+      },
+      {
+        "tr": "Sigara içmeyi bıraktım.",
+        "en": "I quit smoking.",
+        "audio": true
+      },
+      {
+        "tr": "Yalnız seyahat etmekten hoşlanırım.",
+        "en": "I enjoy travelling alone.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: 'express personal opinions ... on familiar topics (hobbies, work)'"
+    ],
+    "tasks": [
+      "List with the AI five things you like doing, five you hate doing and one thing you quit (sevmek/nefret etmek/bırakmak + -mAyI)."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 2 'İş Dünyası' (İsim-fiil -mAk, -mA)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.ma-possessive-indirect-command",
+    "level": "B1",
+    "type": "grammar",
+    "title": "-mA + possessive and reported requests",
+    "description": "Use -mA + possessive to give a subject to an action (benim gelmem, senin gelmen) and report requests/orders: 'Doktor dinlenmemi söyledi', 'Gelmeni istiyorum'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Gelmeni çok istiyorum.",
+        "en": "I really want you to come.",
+        "audio": true
+      },
+      {
+        "tr": "Doktor bir hafta dinlenmemi söyledi.",
+        "en": "The doctor told me to rest for a week.",
+        "audio": true
+      },
+      {
+        "tr": "Müdür raporu cumaya kadar bitirmemizi istedi.",
+        "en": "The manager asked us to finish the report by Friday.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.verbal-noun-mak-ma"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Mediation: 'relay ... information given in simple instructions'"
+    ],
+    "tasks": [
+      "The AI 'boss' gives you three instructions; relay them to a colleague using -mAmIzI istedi / söyledi."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 2 'İsim-fiil eki (-mA + iyelik) / Emir kipinde dolaylı anlatım'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.verbal-noun-yis",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Verbal noun -(y)Iş",
+    "description": "Recognise and use -(y)Iş for 'the way/manner of doing' and in lexicalised nouns (giriş, çıkış, alışveriş, bakış açısı).",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Onun konuşuşu babasına çok benziyor.",
+        "en": "The way he talks is very like his father.",
+        "audio": true
+      },
+      {
+        "tr": "Bu konuya farklı bir bakış açısıyla bakalım.",
+        "en": "Let's look at this topic from a different perspective.",
+        "audio": true
+      },
+      {
+        "tr": "Giriş ücretsiz, çıkış sağdan.",
+        "en": "Entry is free, the exit is on the right.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.verbal-noun-mak-ma"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Reading for information: signs and notices"
+    ],
+    "tasks": [
+      "Spot all -(y)Iş words in a short news text and sort them into 'manner' vs 'fixed noun'."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 2 'İsim-fiil (-(y)Iş)'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.necessity-mali-gerek-lazim",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Necessity: -mAlI, gerek, lazım, zorunda",
+    "description": "Express obligation and advice with -mAlI (should/must), -mAm lazım / gerek(iyor) and -mAk zorunda; know that gerek/lazım are softer and very common in speech.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Her gün en az iki litre su içmelisin.",
+        "en": "You should drink at least two litres of water every day.",
+        "audio": true
+      },
+      {
+        "tr": "Yarın erken kalkmam lazım.",
+        "en": "I need to get up early tomorrow.",
+        "audio": true
+      },
+      {
+        "tr": "Bu formu doldurmanız gerekiyor.",
+        "en": "You need to fill in this form.",
+        "audio": true
+      },
+      {
+        "tr": "Pazartesi çalışmak zorundayım.",
+        "en": "I have to work on Monday.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.ma-possessive-indirect-command"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: 'give or seek personal views and opinions'",
+      "CEFR CV B1 Goal-oriented cooperation"
+    ],
+    "tasks": [
+      "Give the AI 'friend' who has a cold five pieces of advice using -mAlIsIn and -mAn lazım."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 3 'Her Şeyin Başı Sağlık' (Gereklilik kipi ve kullanımları)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.necessity-negative",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Negative necessity",
+    "description": "Distinguish prohibition (-mAmAlI 'must not') from lack of obligation (-mAsInA gerek yok, -mAk zorunda değil 'don't have to').",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Bu kadar kahve içmemelisin.",
+        "en": "You shouldn't drink this much coffee.",
+        "audio": true
+      },
+      {
+        "tr": "Gelmene gerek yok, ben hallederim.",
+        "en": "You don't need to come, I'll handle it.",
+        "audio": true
+      },
+      {
+        "tr": "Acele etmek zorunda değilsin.",
+        "en": "You don't have to hurry.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.necessity-mali-gerek-lazim"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Understanding instructions"
+    ],
+    "tasks": [
+      "Sort 10 clinic/office rules into 'yasak (must not)' vs 'gerek yok (needn't)' and say each aloud."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 3 'Gereklilik kipinin olumsuz kullanımları'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.necessity-past-maliydi",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Past necessity -mAlIydI / gerekiyordu",
+    "description": "Express regret or past obligation: -mAlIydI ('should have'), -mAm gerekiyordu / lazımdı ('I had to / needed to').",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Daha önce doktora gitmeliydim.",
+        "en": "I should have gone to the doctor earlier.",
+        "audio": true
+      },
+      {
+        "tr": "Bunu bana önceden söylemeliydin.",
+        "en": "You should have told me this beforehand.",
+        "audio": true
+      },
+      {
+        "tr": "Dün bankaya gitmem gerekiyordu ama unuttum.",
+        "en": "I had to go to the bank yesterday but I forgot.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.necessity-negative"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1: 'explain why something is a problem'"
+    ],
+    "tasks": [
+      "Review a bad day with the AI: say three things you should have done differently."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 4 'Gereklilik kipinin hikâyesi'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.purpose-mak-icin-uzere",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Purpose: -mAk için, -mAsI için, -mAk üzere",
+    "description": "Express purpose with -mAk için (same subject) and -mA + possessive + için (different subject); -mAk üzere for formal purpose and 'about to' (çıkmak üzereyim).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Türkçe öğrenmek için kursa gidiyorum.",
+        "en": "I go to a course in order to learn Turkish.",
+        "audio": true
+      },
+      {
+        "tr": "Anlaman için yavaş konuşuyorum.",
+        "en": "I'm speaking slowly so that you understand.",
+        "audio": true
+      },
+      {
+        "tr": "Toplantıya katılmak üzere Ankara'ya gitti.",
+        "en": "He went to Ankara to attend the meeting.",
+        "audio": false
+      },
+      {
+        "tr": "Çıkmak üzereyim, sonra ararım.",
+        "en": "I'm about to leave, I'll call later.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.ma-possessive-indirect-command"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue: 'give reasons and explanations for opinions, plans and actions'"
+    ],
+    "tasks": [
+      "Explain to the AI why you are learning Turkish and why you moved city, giving at least three purpose clauses."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 4 'Eğitim Hayatı' (-mAk için, -mA + iyelik için, -mAk üzere)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.concession-ragmen-maktansa",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Concession and preference: rağmen, -mAktAnsA",
+    "description": "Use -(n)A rağmen / -mAsInA rağmen ('despite / although') and -mAktAnsA ('rather than'). Rağmen is from Arabic رغم (raghma) - an easy anchor for Arabic speakers.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Yağmura rağmen maça gittik.",
+        "en": "We went to the match despite the rain.",
+        "audio": true
+      },
+      {
+        "tr": "Çok çalışmasına rağmen sınavı geçemedi.",
+        "en": "Although she studied a lot, she couldn't pass the exam.",
+        "audio": true
+      },
+      {
+        "tr": "Evde oturmaktansa yürüyüşe çıkalım.",
+        "en": "Rather than sitting at home, let's go for a walk.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.purpose-mak-icin-uzere"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Coherence and cohesion: 'link a series of shorter, discrete simple elements into a connected, linear sequence'"
+    ],
+    "tasks": [
+      "Debate with the AI 'online vs. in-class lessons' and use rağmen twice and -mAktAnsA once."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 4 (-mAktAnsA, -A rağmen, -mA + iyelik + (n)A rağmen)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.wish-mood-sa",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Wish/optative mood -sA (keşke, -sA mI)",
+    "description": "Use the bare -sA (dilek kipi) for wishes with keşke, suggestions ('gitsek mi?') and soft advice ('dinlensen iyi olur').",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Keşke Türkçem daha iyi olsa.",
+        "en": "I wish my Turkish were better.",
+        "audio": true
+      },
+      {
+        "tr": "Bu akşam sinemaya gitsek mi?",
+        "en": "Shall we go to the cinema tonight?",
+        "audio": true
+      },
+      {
+        "tr": "Biraz dinlensen iyi olur.",
+        "en": "It would be good if you rested a bit.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: 'express ... wishes'",
+      "CEFR CV B1 Informal discussion: 'make suggestions'"
+    ],
+    "tasks": [
+      "Plan a weekend with the AI friend using only -sAk mI? suggestions and keşke wishes."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 5 'Hayallerimiz' (Dilek kipi)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.wish-past-saydi",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Past wish -sAydI",
+    "description": "Express regret about the past with keşke + -sAydI ('I wish I had ...').",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Keşke Türkçeye daha erken başlasaydım.",
+        "en": "I wish I had started Turkish earlier.",
+        "audio": true
+      },
+      {
+        "tr": "Keşke dün akşam sen de orada olsaydın.",
+        "en": "I wish you had been there last night too.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.wish-mood-sa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1: 'describe ... feelings and reactions'"
+    ],
+    "tasks": [
+      "Write three keşke...-sAydım regrets and three keşke...-sA wishes about your life in Türkiye; read them aloud for pronunciation feedback."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 5 'Dilek kipinin hikâyesi'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.converb-ince-ir-maz",
+    "level": "B1",
+    "type": "grammar",
+    "title": "'When/as soon as': -(y)IncA, -(I/A)r -mAz",
+    "description": "Use -(y)IncA for 'when / once' and the aorist pair -(I/A)r -mAz for 'as soon as'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Eve gelince seni ararım.",
+        "en": "I'll call you when I get home.",
+        "audio": true
+      },
+      {
+        "tr": "Haberi duyunca çok sevindim.",
+        "en": "I was very happy when I heard the news.",
+        "audio": true
+      },
+      {
+        "tr": "Uyanır uyanmaz kahve içerim.",
+        "en": "As soon as I wake up I drink coffee.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.converb-yken"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue: 'narrate a story' with sequenced events"
+    ],
+    "tasks": [
+      "Describe your morning routine to the AI using -(y)IncA twice and -Ir -mAz once."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 5 (-IncA, -(I/A)r -mAz)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.conditional-sa",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Conditional: -(I)rsA, varsa, -sA",
+    "description": "Form real conditions with aorist + -sA (gelirsen), noun/var conditions (vaktin varsa, hastaysan) and hypothetical present with bare -sA + aorist (param olsa alırım).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Hava güzel olursa pikniğe gideriz.",
+        "en": "If the weather is nice, we'll go for a picnic.",
+        "audio": true
+      },
+      {
+        "tr": "Vaktin varsa bize gel.",
+        "en": "If you have time, come over.",
+        "audio": true
+      },
+      {
+        "tr": "Param olsa İstanbul'da ev alırım.",
+        "en": "If I had money, I would buy a house in Istanbul.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.wish-mood-sa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Informal discussion: 'give brief comments on the views of others ... compare and contrast alternatives'"
+    ],
+    "tasks": [
+      "Answer the AI's 'Ne yaparsın?' scenarios (lost wallet, job offer abroad, a free day) with conditional sentences."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 6 'Bir Dünya Kültürü' (Şart kipi)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.conditional-past-counterfactual",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Past counterfactual -sAydI ... -(I)rdI",
+    "description": "Talk about unreal past situations: -sAydI in the if-clause and aorist + -DI in the result (bilseydim söylerdim).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Erken kalksaydım otobüsü kaçırmazdım.",
+        "en": "If I had got up early, I wouldn't have missed the bus.",
+        "audio": true
+      },
+      {
+        "tr": "Bilseydim sana söylerdim.",
+        "en": "If I had known, I would have told you.",
+        "audio": true
+      },
+      {
+        "tr": "Zamanım olsaydı gelirdim.",
+        "en": "If I had had time, I would have come.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.conditional-sa",
+      "tr.b1.grammar.wish-past-saydi"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1: 'speculate about causes, consequences, hypothetical situations' (borderline B1+/B2)"
+    ],
+    "tasks": [
+      "Retell a well-known story to the AI and say how it would have ended if one event had been different."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 6 'Şart kipinin hikâyesi'"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.since-digindan-beri-yali",
+    "level": "B1",
+    "type": "grammar",
+    "title": "'Since': -DIğIndAn beri, -(y)AlI",
+    "description": "Express duration since an event with -DIğIndAn beri, -(y)AlI (+ time + oldu) and the emphatic -DI -(y)AlI; includes the greeting 'Görüşmeyeli nasılsın?'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Türkiye'ye geldiğimden beri Türkçe öğreniyorum.",
+        "en": "I've been learning Turkish since I came to Türkiye.",
+        "audio": true
+      },
+      {
+        "tr": "Bu eve taşınalı iki yıl oldu.",
+        "en": "It's been two years since we moved into this house.",
+        "audio": true
+      },
+      {
+        "tr": "Görüşmeyeli çok oldu, nasılsın?",
+        "en": "It's been a long time since we saw each other, how are you?",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.converb-ince-ir-maz"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue: 'describe experiences'"
+    ],
+    "tasks": [
+      "Tell the AI your 'Türkiye story': how long since you arrived, since you started work, since you began Turkish."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, Ünite 6 (-DIğIndAn beri, -(y)AlI, -DI -(y)AlI)"
+    ]
+  },
+  {
+    "id": "tr.b1.grammar.connectors-linking",
+    "level": "B1",
+    "type": "grammar",
+    "title": "Linking words for connected discourse",
+    "description": "Use high-frequency connectors to build linear, connected text: çünkü, bu yüzden, bu nedenle, ama/fakat/ancak, yine de, ayrıca, hem...hem, ne...ne, ya...ya, örneğin, sonuç olarak. Several are Arabic loans (fakat فقط, lakin لكن, sebep سبب, netice نتيجة).",
+    "knowledge_type": "procedure",
+    "examples": [
+      {
+        "tr": "Yorgundum, yine de toplantıya katıldım.",
+        "en": "I was tired; still, I attended the meeting.",
+        "audio": true
+      },
+      {
+        "tr": "Hem çalışıyorum hem okuyorum.",
+        "en": "I both work and study.",
+        "audio": true
+      },
+      {
+        "tr": "Kira çok yükseldi, bu yüzden taşınmak zorundayız.",
+        "en": "The rent went up a lot, so we have to move.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.concession-ragmen-maktansa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Coherence and cohesion: 'link a series of shorter, discrete simple elements into a connected, linear sequence of points'"
+    ],
+    "tasks": [
+      "Join 6 short sentences into one paragraph using at least four different connectors; the AI checks logic."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Coherence and cohesion B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.pronunciation.long-vowels-loanwords",
+    "level": "B1",
+    "type": "pronunciation",
+    "title": "Long vowels and ^ in Arabic loanwords",
+    "description": "Notice long vowels and the circumflex in Arabic/Persian loans (hâlâ vs hala, kâr vs kar, adalet, memur) and Turkish stress patterns that differ from Arabic (e.g. saAT, kiTAP stressed on the last syllable).",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Hâlâ bekliyorum.",
+        "en": "I'm still waiting.",
+        "audio": true
+      },
+      {
+        "tr": "Halam İzmir'de oturuyor.",
+        "en": "My (paternal) aunt lives in İzmir.",
+        "audio": true
+      },
+      {
+        "tr": "Bu işten hiç kâr etmedik.",
+        "en": "We made no profit from this business.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Phonological control: 'pronunciation is generally intelligible ... occasional mispronunciation'"
+    ],
+    "tasks": [
+      "Minimal-pair drill: listen and tap hâlâ/hala, kâr/kar, âlem/alem; then record each in a sentence."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Phonological control",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.pronunciation.intonation-complex-sentences",
+    "level": "B1",
+    "type": "pronunciation",
+    "title": "Intonation in clause chains",
+    "description": "Keep rising/level intonation on subordinate clauses (-ince, -se, -ken, -ArAk) and fall only on the final verb so listeners know the sentence continues.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Eve gelince, yemeği yaptıktan sonra seni ararım.",
+        "en": "When I get home, after making dinner, I'll call you.",
+        "audio": true
+      },
+      {
+        "tr": "Vaktin varsa, akşam bize gel.",
+        "en": "If you have time, come over this evening.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.converb-ince-ir-maz",
+      "tr.b1.grammar.conditional-sa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Phonological control: prosodic features - 'conveys meaning ... despite a strong influence from other language(s)'"
+    ],
+    "tasks": [
+      "Shadow three native audio clips of two-clause sentences and compare your pitch contour."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Phonological control (prosodic features)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.new-life-housing-bureaucracy",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "New life: housing and paperwork",
+    "description": "Words for moving, renting and residence paperwork in Türkiye. Arabic anchors: ikamet (إقامة), müracaat (مراجعة), evrak (أوراق), kira (كراء).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "İkamet izni başvurusu için randevu aldım.",
+        "en": "I got an appointment for the residence permit application.",
+        "audio": true
+      },
+      {
+        "tr": "Ev sahibi kirayı artırmak istiyor.",
+        "en": "The landlord wants to raise the rent.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "taşınmak",
+        "en": "to move (house)"
+      },
+      {
+        "tr": "ev sahibi",
+        "en": "landlord"
+      },
+      {
+        "tr": "kiracı",
+        "en": "tenant"
+      },
+      {
+        "tr": "kira sözleşmesi",
+        "en": "rental contract"
+      },
+      {
+        "tr": "depozito",
+        "en": "deposit"
+      },
+      {
+        "tr": "aidat",
+        "en": "building maintenance fee"
+      },
+      {
+        "tr": "fatura",
+        "en": "bill"
+      },
+      {
+        "tr": "ikamet izni",
+        "en": "residence permit"
+      },
+      {
+        "tr": "başvuru",
+        "en": "application"
+      },
+      {
+        "tr": "randevu",
+        "en": "appointment"
+      },
+      {
+        "tr": "evrak / belge",
+        "en": "documents"
+      },
+      {
+        "tr": "nüfus müdürlüğü",
+        "en": "civil registry office"
+      },
+      {
+        "tr": "göç idaresi",
+        "en": "migration authority"
+      },
+      {
+        "tr": "noter",
+        "en": "notary"
+      },
+      {
+        "tr": "komşu",
+        "en": "neighbour"
+      },
+      {
+        "tr": "alışmak",
+        "en": "to get used to"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Goal-oriented cooperation / Obtaining goods and services: 'deal with most transactions likely to arise'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then role-play calling an ev sahibi about a broken boiler."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'Yeni Bir Hayat'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.work-world",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Work and the job market",
+    "description": "Core vocabulary for jobs, applications and the office. Arabic anchors: maaş (معاش), müdür (مدير), tecrübe (تجربة), şirket (شركة), ilan (إعلان), memur (مأمور).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bu ilana başvurmak istiyorum.",
+        "en": "I want to apply for this job ad.",
+        "audio": true
+      },
+      {
+        "tr": "Üç yıllık tecrübem var.",
+        "en": "I have three years of experience.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "iş ilanı",
+        "en": "job advertisement"
+      },
+      {
+        "tr": "özgeçmiş",
+        "en": "CV / résumé"
+      },
+      {
+        "tr": "iş görüşmesi",
+        "en": "job interview"
+      },
+      {
+        "tr": "maaş",
+        "en": "salary"
+      },
+      {
+        "tr": "tecrübe / deneyim",
+        "en": "experience"
+      },
+      {
+        "tr": "şirket",
+        "en": "company"
+      },
+      {
+        "tr": "müdür",
+        "en": "manager"
+      },
+      {
+        "tr": "çalışan",
+        "en": "employee"
+      },
+      {
+        "tr": "iş arkadaşı",
+        "en": "colleague"
+      },
+      {
+        "tr": "toplantı",
+        "en": "meeting"
+      },
+      {
+        "tr": "mesai",
+        "en": "working hours"
+      },
+      {
+        "tr": "izin",
+        "en": "leave / permission"
+      },
+      {
+        "tr": "terfi",
+        "en": "promotion"
+      },
+      {
+        "tr": "istifa etmek",
+        "en": "to resign"
+      },
+      {
+        "tr": "işten çıkarılmak",
+        "en": "to be laid off"
+      },
+      {
+        "tr": "serbest çalışmak",
+        "en": "to freelance"
+      },
+      {
+        "tr": "uzaktan çalışmak",
+        "en": "to work remotely"
+      },
+      {
+        "tr": "sorumluluk",
+        "en": "responsibility"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: 'exchange information on familiar topics (work)'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then a mock iş görüşmesi with the AI interviewer."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'İş Dünyası'",
+      "Gazi TÖMER Programı 2025 B1 text 'Eleman Aranıyor'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.health-body-clinic",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Health, symptoms and the clinic",
+    "description": "Words for describing symptoms and dealing with doctors and pharmacies. Arabic anchors: ilaç (علاج), tedavi (تداوي), muayene (معاينة), ameliyat (عمليات), sıhhat (صحة), tahlil (تحليل).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Üç gündür başım ağrıyor.",
+        "en": "I've had a headache for three days.",
+        "audio": true
+      },
+      {
+        "tr": "Kan tahlili yaptırmanız gerekiyor.",
+        "en": "You need to have a blood test.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "muayene olmak",
+        "en": "to be examined"
+      },
+      {
+        "tr": "şikâyet",
+        "en": "complaint / symptom"
+      },
+      {
+        "tr": "ağrı",
+        "en": "pain"
+      },
+      {
+        "tr": "ateş",
+        "en": "fever"
+      },
+      {
+        "tr": "öksürük",
+        "en": "cough"
+      },
+      {
+        "tr": "baş dönmesi",
+        "en": "dizziness"
+      },
+      {
+        "tr": "nefes darlığı",
+        "en": "shortness of breath"
+      },
+      {
+        "tr": "çarpıntı",
+        "en": "palpitations"
+      },
+      {
+        "tr": "reçete",
+        "en": "prescription"
+      },
+      {
+        "tr": "ilaç",
+        "en": "medicine"
+      },
+      {
+        "tr": "eczane",
+        "en": "pharmacy"
+      },
+      {
+        "tr": "tahlil",
+        "en": "(lab) test"
+      },
+      {
+        "tr": "tedavi",
+        "en": "treatment"
+      },
+      {
+        "tr": "acil servis",
+        "en": "emergency room"
+      },
+      {
+        "tr": "sigorta",
+        "en": "insurance"
+      },
+      {
+        "tr": "rapor",
+        "en": "sick note / medical report"
+      },
+      {
+        "tr": "geçmiş olsun",
+        "en": "get well soon"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1: 'deal with ... less routine situations ... e.g. at the doctor's'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then describe symptoms to an AI doctor (online appointment, no phone call needed)."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'Her Şeyin Başı Sağlık'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.education-learning",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Education and learning",
+    "description": "School, university and lifelong-learning vocabulary. Arabic anchors: mezun (مأذون → 'graduate' in Turkish), ilim (علم), imtihan (امتحان, now mostly sınav), talebe (طلبة, old-fashioned).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bilgisayar mühendisliğinden mezun oldum.",
+        "en": "I graduated in computer engineering.",
+        "audio": true
+      },
+      {
+        "tr": "Bu dönem üç derse kaydoldum.",
+        "en": "I enrolled in three courses this term.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "mezun olmak",
+        "en": "to graduate"
+      },
+      {
+        "tr": "kaydolmak",
+        "en": "to enrol"
+      },
+      {
+        "tr": "sınav",
+        "en": "exam"
+      },
+      {
+        "tr": "not",
+        "en": "grade / note"
+      },
+      {
+        "tr": "burs",
+        "en": "scholarship"
+      },
+      {
+        "tr": "bölüm",
+        "en": "department / major"
+      },
+      {
+        "tr": "ödev",
+        "en": "homework / assignment"
+      },
+      {
+        "tr": "kurs",
+        "en": "course"
+      },
+      {
+        "tr": "sertifika",
+        "en": "certificate"
+      },
+      {
+        "tr": "diploma denkliği",
+        "en": "diploma equivalence"
+      },
+      {
+        "tr": "ezberlemek",
+        "en": "to memorise"
+      },
+      {
+        "tr": "tekrar etmek",
+        "en": "to revise / repeat"
+      },
+      {
+        "tr": "başarılı",
+        "en": "successful"
+      },
+      {
+        "tr": "yetenek",
+        "en": "talent"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: familiar topics (school)"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then tell the AI about your education history in 6 sentences."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'Eğitim Hayatı'",
+      "Gazi TÖMER Programı 2025 B1 text 'Yeteneklerini Keşfet!'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.feelings-dreams",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Feelings, hopes and dreams",
+    "description": "Emotion and aspiration vocabulary for narrating experiences. Arabic anchors: hayal (خيال), merak (مراق, 'curiosity' in Turkish), hüzün (حزن), sabır (صبر), heyecan (هيجان); note umut is native Turkish (ümit is the Persian-origin synonym).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Çocukluk hayalim pilot olmaktı.",
+        "en": "My childhood dream was to be a pilot.",
+        "audio": true
+      },
+      {
+        "tr": "Sınav yüzünden çok heyecanlıyım.",
+        "en": "I'm really nervous/excited because of the exam.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "hayal",
+        "en": "dream / imagination"
+      },
+      {
+        "tr": "umut",
+        "en": "hope"
+      },
+      {
+        "tr": "amaç / hedef",
+        "en": "aim / goal"
+      },
+      {
+        "tr": "heyecan",
+        "en": "excitement / nervousness"
+      },
+      {
+        "tr": "endişe",
+        "en": "worry"
+      },
+      {
+        "tr": "kaygı",
+        "en": "anxiety"
+      },
+      {
+        "tr": "rahatlamak",
+        "en": "to relax / feel relieved"
+      },
+      {
+        "tr": "hayal kırıklığı",
+        "en": "disappointment"
+      },
+      {
+        "tr": "gurur duymak",
+        "en": "to be proud"
+      },
+      {
+        "tr": "özlemek",
+        "en": "to miss"
+      },
+      {
+        "tr": "merak etmek",
+        "en": "to be curious / wonder"
+      },
+      {
+        "tr": "sabırsız",
+        "en": "impatient"
+      },
+      {
+        "tr": "mutlu / mutsuz",
+        "en": "happy / unhappy"
+      },
+      {
+        "tr": "şaşırmak",
+        "en": "to be surprised"
+      },
+      {
+        "tr": "kıskanmak",
+        "en": "to be jealous"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1: 'describe dreams, hopes and ambitions'",
+      "CEFR CV B1: 'describe ... feelings and reactions'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then describe one hope and one worry about next year to the AI."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'Hayallerimiz'",
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.culture-media-opinion",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Culture, media and current events",
+    "description": "Words for talking about films, books, news and social topics. Arabic anchors: haber (خبر), sanat (صنعة), edebiyat (أدبيات), kültür, gündem.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bu diziyi herkese tavsiye ederim.",
+        "en": "I'd recommend this series to everyone.",
+        "audio": true
+      },
+      {
+        "tr": "Haberlerde ekonomiden başka bir şey konuşulmuyor.",
+        "en": "Nothing but the economy is talked about on the news.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "haber",
+        "en": "news"
+      },
+      {
+        "tr": "gündem",
+        "en": "agenda / current affairs"
+      },
+      {
+        "tr": "dizi",
+        "en": "TV series"
+      },
+      {
+        "tr": "oyuncu",
+        "en": "actor"
+      },
+      {
+        "tr": "yönetmen",
+        "en": "director"
+      },
+      {
+        "tr": "roman",
+        "en": "novel"
+      },
+      {
+        "tr": "yazar",
+        "en": "author"
+      },
+      {
+        "tr": "sanat",
+        "en": "art"
+      },
+      {
+        "tr": "gelenek",
+        "en": "tradition"
+      },
+      {
+        "tr": "sosyal medya",
+        "en": "social media"
+      },
+      {
+        "tr": "eleştiri",
+        "en": "criticism / review"
+      },
+      {
+        "tr": "tavsiye etmek",
+        "en": "to recommend"
+      },
+      {
+        "tr": "konu",
+        "en": "topic / plot"
+      },
+      {
+        "tr": "enflasyon",
+        "en": "inflation"
+      },
+      {
+        "tr": "çevre kirliliği",
+        "en": "pollution"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Spoken interaction: 'express thoughts on more abstract, cultural topics such as films, books, music'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then review a Turkish dizi you watched in 5 sentences."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı B1, theme 'Bir Dünya Kültürü'",
+      "Gazi TÖMER Programı 2025 B1 texts 'Ekonomi Gündemi', 'Sanal Âlem'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.travel-problems",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Travel and things going wrong",
+    "description": "Vocabulary to handle travel situations and unexpected problems (delays, lost items, complaints).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Uçuşum iki saat rötar yaptı.",
+        "en": "My flight was delayed two hours.",
+        "audio": true
+      },
+      {
+        "tr": "Bavulum kayboldu, kime başvurmalıyım?",
+        "en": "My suitcase is lost, who should I apply to?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "rötar",
+        "en": "delay (transport)"
+      },
+      {
+        "tr": "iptal",
+        "en": "cancellation"
+      },
+      {
+        "tr": "aktarma",
+        "en": "transfer / connection"
+      },
+      {
+        "tr": "bavul",
+        "en": "suitcase"
+      },
+      {
+        "tr": "kayıp eşya",
+        "en": "lost property"
+      },
+      {
+        "tr": "iade",
+        "en": "refund / return"
+      },
+      {
+        "tr": "şikâyet etmek",
+        "en": "to complain"
+      },
+      {
+        "tr": "arıza",
+        "en": "breakdown / fault"
+      },
+      {
+        "tr": "rezervasyon",
+        "en": "reservation"
+      },
+      {
+        "tr": "konaklama",
+        "en": "accommodation"
+      },
+      {
+        "tr": "tazminat",
+        "en": "compensation"
+      },
+      {
+        "tr": "müşteri hizmetleri",
+        "en": "customer service"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Overall spoken interaction: 'deal with most situations likely to arise whilst travelling'"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then write a short complaint message to customer service in the app's chat simulator."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Overall spoken interaction B1",
+      "Gazi TÖMER Programı 2025 B1 text 'Şikâyetim Var!'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.arabic-false-friends",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Arabic loanwords: false friends",
+    "description": "Arabic-origin words whose Turkish meaning shifted - a high-value set for Arabic speakers, who otherwise get a big vocabulary head start from shared loans.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Komşumuz çok ihtiyar bir adam.",
+        "en": "Our neighbour is a very old man. (not 'choice' as in Arabic اختيار)",
+        "audio": true
+      },
+      {
+        "tr": "Akşam güzel bir muhabbet ettik.",
+        "en": "We had a nice chat this evening. (not 'love' as in Arabic محبة)",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "ihtiyar",
+        "en": "old (person) - Ar. اختيار 'choice'"
+      },
+      {
+        "tr": "muhabbet",
+        "en": "chat, friendly conversation - Ar. محبة 'love'"
+      },
+      {
+        "tr": "merak",
+        "en": "curiosity / worry - Ar. مراق"
+      },
+      {
+        "tr": "mezun",
+        "en": "graduate - Ar. مأذون 'authorised'"
+      },
+      {
+        "tr": "rezil",
+        "en": "disgraced, embarrassing - Ar. رذيل 'vile'"
+      },
+      {
+        "tr": "kira",
+        "en": "rent - Ar. كراء (same)"
+      },
+      {
+        "tr": "maalesef",
+        "en": "unfortunately - Ar. مع الأسف (same)"
+      },
+      {
+        "tr": "tamam",
+        "en": "OK - Ar. تمام (same)"
+      },
+      {
+        "tr": "mesele",
+        "en": "issue, matter - Ar. مسألة (same)"
+      },
+      {
+        "tr": "ihtimal",
+        "en": "probability - Ar. احتمال (same)"
+      },
+      {
+        "tr": "hayvan",
+        "en": "animal (also an insult 'idiot') - Ar. حيوان"
+      },
+      {
+        "tr": "nefret etmek",
+        "en": "to hate - Ar. نفرة 'aversion'"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Vocabulary control: 'major errors still occur when expressing more complex thoughts'"
+    ],
+    "tasks": [
+      "Quiz: the app shows the Arabic cognate and asks 'same or different meaning in Turkish?'"
+    ],
+    "sources": [
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.vocab_set.idioms-proverbs",
+    "level": "B1",
+    "type": "vocab_set",
+    "title": "Common idioms (deyimler)",
+    "description": "High-frequency everyday idioms that B1 learners meet in dizi, conversations and TÖMER readers.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bu sınav için çok emek verdim, ama içim rahat.",
+        "en": "I put a lot of effort into this exam, but I feel at peace.",
+        "audio": true
+      },
+      {
+        "tr": "Kafam karıştı, bir daha anlatır mısın?",
+        "en": "I'm confused, could you explain again?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "kafası karışmak",
+        "en": "to be confused"
+      },
+      {
+        "tr": "içi rahat olmak",
+        "en": "to feel at ease"
+      },
+      {
+        "tr": "canı sıkılmak",
+        "en": "to be bored / annoyed"
+      },
+      {
+        "tr": "gözden düşmek",
+        "en": "to fall out of favour"
+      },
+      {
+        "tr": "kulak vermek",
+        "en": "to listen carefully"
+      },
+      {
+        "tr": "eli açık",
+        "en": "generous"
+      },
+      {
+        "tr": "ağzı sıkı",
+        "en": "able to keep a secret"
+      },
+      {
+        "tr": "göz atmak",
+        "en": "to have a quick look"
+      },
+      {
+        "tr": "yüzüne gülmek",
+        "en": "to be two-faced"
+      },
+      {
+        "tr": "Damlaya damlaya göl olur.",
+        "en": "Drop by drop a lake forms. (small steps add up)"
+      },
+      {
+        "tr": "Sabreden derviş muradına ermiş.",
+        "en": "The patient dervish reached his goal."
+      },
+      {
+        "tr": "Leyleği havada görmek",
+        "en": "to be lucky (lit. see the stork flying)"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Bandırma kazanım: 'deyim ve kalıp ifadeleri kullanır' (uses idioms and set phrases)"
+    ],
+    "tasks": [
+      "Spaced-repetition deck; then the AI uses one idiom per turn in a chat and you must explain it."
+    ],
+    "sources": [
+      "Bandırma TÖMER Öğretim Programı (kazanımlar: deyim ve kalıp ifadeler)",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.opinions-agreeing",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Giving opinions, agreeing, disagreeing",
+    "description": "Fixed phrases for stating and softening opinions and reacting to others' views.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bence bu fikir mantıklı, ama biraz pahalı.",
+        "en": "I think this idea makes sense, but it's a bit expensive.",
+        "audio": true
+      },
+      {
+        "tr": "Kısmen katılıyorum.",
+        "en": "I partly agree.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Bence...",
+        "en": "In my opinion..."
+      },
+      {
+        "tr": "Bana göre...",
+        "en": "According to me..."
+      },
+      {
+        "tr": "Bence de.",
+        "en": "I think so too."
+      },
+      {
+        "tr": "Size katılıyorum.",
+        "en": "I agree with you."
+      },
+      {
+        "tr": "Katılmıyorum, çünkü...",
+        "en": "I disagree, because..."
+      },
+      {
+        "tr": "Haklısın.",
+        "en": "You're right."
+      },
+      {
+        "tr": "Emin değilim.",
+        "en": "I'm not sure."
+      },
+      {
+        "tr": "Bir bakıma doğru.",
+        "en": "That's true in a way."
+      },
+      {
+        "tr": "Öyle düşünmüyorum.",
+        "en": "I don't think so."
+      },
+      {
+        "tr": "Sence ne yapmalıyız?",
+        "en": "What do you think we should do?"
+      },
+      {
+        "tr": "Aslında...",
+        "en": "Actually..."
+      },
+      {
+        "tr": "Ne demek istediğini anlıyorum ama...",
+        "en": "I see what you mean, but..."
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Informal discussion: 'express belief, opinion, agreement and disagreement politely'"
+    ],
+    "tasks": [
+      "Audio cards; then a 5-minute AI discussion on 'Should Turkish lessons be free for residents?'"
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Informal discussion (with friends) B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.problems-complaints",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Explaining problems and complaining politely",
+    "description": "Phrases for reporting a problem, asking for a solution and escalating politely (shops, landlords, services).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bir sorun var, internetim iki gündür çalışmıyor.",
+        "en": "There's a problem, my internet hasn't worked for two days.",
+        "audio": true
+      },
+      {
+        "tr": "Bu konuyla ilgili yetkiliyle görüşebilir miyim?",
+        "en": "Can I speak with the person in charge of this?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Bir sorunum var.",
+        "en": "I have a problem."
+      },
+      {
+        "tr": "...çalışmıyor / bozuk.",
+        "en": "...isn't working / is broken."
+      },
+      {
+        "tr": "Ne zaman çözülür?",
+        "en": "When will it be solved?"
+      },
+      {
+        "tr": "Bunu kabul edemem.",
+        "en": "I can't accept this."
+      },
+      {
+        "tr": "İade etmek istiyorum.",
+        "en": "I'd like to return it."
+      },
+      {
+        "tr": "Fişim yanımda.",
+        "en": "I have my receipt with me."
+      },
+      {
+        "tr": "Yetkiliyle görüşebilir miyim?",
+        "en": "May I speak to someone in charge?"
+      },
+      {
+        "tr": "Şikâyette bulunmak istiyorum.",
+        "en": "I'd like to file a complaint."
+      },
+      {
+        "tr": "Mağdur oldum.",
+        "en": "I've been wronged / disadvantaged."
+      },
+      {
+        "tr": "Lütfen yazılı olarak bildirin.",
+        "en": "Please inform me in writing."
+      },
+      {
+        "tr": "Anlayışınız için teşekkürler.",
+        "en": "Thank you for your understanding."
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Overall spoken interaction: 'explain why something is a problem'",
+      "CEFR CV B1 Obtaining goods and services: 'make a complaint'"
+    ],
+    "tasks": [
+      "Audio cards; then role-play returning a faulty phone with the AI shop assistant (text chat first, then voice)."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Obtaining goods and services B1",
+      "Gazi TÖMER Programı 2025 B1 text 'Şikâyetim Var!'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.social-formulas",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Social formulas for life events",
+    "description": "Culturally obligatory set phrases for illness, death, new purchases, work, meals and celebrations. Several mirror Arabic formulas (Allah rahmet eylesin ≈ الله يرحمه, inşallah, maşallah).",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Başınız sağ olsun.",
+        "en": "My condolences.",
+        "audio": true
+      },
+      {
+        "tr": "Kolay gelsin!",
+        "en": "May it be easy for you! (to someone working)",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Geçmiş olsun.",
+        "en": "Get well soon / sorry for your trouble."
+      },
+      {
+        "tr": "Başınız sağ olsun.",
+        "en": "My condolences."
+      },
+      {
+        "tr": "Allah rahmet eylesin.",
+        "en": "May God have mercy on him/her."
+      },
+      {
+        "tr": "Kolay gelsin.",
+        "en": "Hope your work goes easily."
+      },
+      {
+        "tr": "Ellerinize sağlık.",
+        "en": "Bless your hands (thanks for the food)."
+      },
+      {
+        "tr": "Afiyet olsun.",
+        "en": "Enjoy your meal."
+      },
+      {
+        "tr": "Hayırlı olsun.",
+        "en": "May it bring good (new home/job)."
+      },
+      {
+        "tr": "Güle güle kullanın.",
+        "en": "Enjoy using it (new purchase)."
+      },
+      {
+        "tr": "Gözün aydın!",
+        "en": "Congratulations on the happy news (arrival/return)."
+      },
+      {
+        "tr": "Allah analı babalı büyütsün.",
+        "en": "May the baby grow up with both parents."
+      },
+      {
+        "tr": "Bayramınız kutlu olsun.",
+        "en": "Happy holiday (bayram)."
+      },
+      {
+        "tr": "Sıhhatler olsun.",
+        "en": "Said after a bath/haircut: to your health."
+      },
+      {
+        "tr": "Hayırlı işler.",
+        "en": "Have a good (working) day."
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Sociolinguistic appropriateness: 'perform and respond to a wide range of language functions, using their most common exponents in a neutral register'"
+    ],
+    "tasks": [
+      "Audio cards; then a 'which phrase?' quiz with 12 short life-event scenarios."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Sociolinguistic appropriateness B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.storytelling-fillers",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Storytelling and conversation management",
+    "description": "Phrases to start, sequence and end a story, buy thinking time and check understanding - key for B1 fluency.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Geçen hafta başıma ilginç bir şey geldi.",
+        "en": "Something interesting happened to me last week.",
+        "audio": true
+      },
+      {
+        "tr": "Nasıl desem... kelimesini unuttum.",
+        "en": "How should I put it... I forgot the word.",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "Başıma ... geldi.",
+        "en": "... happened to me."
+      },
+      {
+        "tr": "Önce... sonra... en sonunda...",
+        "en": "First... then... finally..."
+      },
+      {
+        "tr": "Bir de baktım ki...",
+        "en": "And then I saw that..."
+      },
+      {
+        "tr": "Derken...",
+        "en": "Just then..."
+      },
+      {
+        "tr": "Neyse...",
+        "en": "Anyway..."
+      },
+      {
+        "tr": "Nasıl desem...",
+        "en": "How should I put it..."
+      },
+      {
+        "tr": "Yani...",
+        "en": "I mean..."
+      },
+      {
+        "tr": "Şey...",
+        "en": "Umm / thingy..."
+      },
+      {
+        "tr": "Anlatabildim mi?",
+        "en": "Did I explain it clearly?"
+      },
+      {
+        "tr": "Bir dakika, toparlayayım.",
+        "en": "One moment, let me gather my thoughts."
+      },
+      {
+        "tr": "Kısacası...",
+        "en": "In short..."
+      },
+      {
+        "tr": "Ne diyordum?",
+        "en": "What was I saying?"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Turntaking: 'intervene in a discussion ... using a suitable phrase'",
+      "CEFR CV B1 Planning / Compensating: 'use a simple word meaning something similar'"
+    ],
+    "tasks": [
+      "Audio cards; then tell a 2-minute story to the AI using at least five of these phrases."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Turntaking, Compensating B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.workplace-messages",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Workplace emails and messages",
+    "description": "Semi-formal openings, requests and closings for emails/WhatsApp messages to colleagues, landlords and offices.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Merhaba Ayşe Hanım, toplantı saatini teyit etmek için yazıyorum.",
+        "en": "Hello Ms Ayşe, I'm writing to confirm the meeting time.",
+        "audio": false
+      },
+      {
+        "tr": "Bilgilerinize sunarım.",
+        "en": "For your information.",
+        "audio": false
+      }
+    ],
+    "items": [
+      {
+        "tr": "Sayın ... Bey / Hanım,",
+        "en": "Dear Mr / Ms ..."
+      },
+      {
+        "tr": "... hakkında yazıyorum.",
+        "en": "I'm writing about ..."
+      },
+      {
+        "tr": "Ekte ... gönderiyorum.",
+        "en": "Please find ... attached."
+      },
+      {
+        "tr": "Rica etsem ... ",
+        "en": "Could I ask you to ..."
+      },
+      {
+        "tr": "Müsait olduğunuz bir zaman var mı?",
+        "en": "Is there a time when you're available?"
+      },
+      {
+        "tr": "Teyit edebilir misiniz?",
+        "en": "Could you confirm?"
+      },
+      {
+        "tr": "Geri dönüşünüzü bekliyorum.",
+        "en": "I look forward to your reply."
+      },
+      {
+        "tr": "Gecikme için özür dilerim.",
+        "en": "Sorry for the delay."
+      },
+      {
+        "tr": "İyi çalışmalar.",
+        "en": "Have a productive day (standard sign-off)."
+      },
+      {
+        "tr": "Saygılarımla,",
+        "en": "Regards,"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Correspondence: 'write personal letters and notes asking for or conveying simple information of immediate relevance'"
+    ],
+    "tasks": [
+      "Write an email asking a colleague to move a meeting, using at least four of these phrases; AI gives register feedback."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Correspondence B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.phrase_set.advice-suggestions",
+    "level": "B1",
+    "type": "phrase_set",
+    "title": "Advice, suggestions and plans",
+    "description": "Phrases to suggest, advise, accept and decline - built on -sA, -mAlI and -(y)AlIm.",
+    "knowledge_type": "memory",
+    "examples": [
+      {
+        "tr": "Bence bir uzmana danışsan iyi olur.",
+        "en": "I think it'd be good if you consulted an expert.",
+        "audio": true
+      },
+      {
+        "tr": "Ne dersin, hafta sonu Bursa'ya gidelim mi?",
+        "en": "What do you say, shall we go to Bursa at the weekend?",
+        "audio": true
+      }
+    ],
+    "items": [
+      {
+        "tr": "...-sAn iyi olur.",
+        "en": "It'd be good if you..."
+      },
+      {
+        "tr": "Yerinde olsam...",
+        "en": "If I were you..."
+      },
+      {
+        "tr": "Ne dersin?",
+        "en": "What do you say?"
+      },
+      {
+        "tr": "...-AlIm mı?",
+        "en": "Shall we...?"
+      },
+      {
+        "tr": "...-sAk mı?",
+        "en": "How about we...?"
+      },
+      {
+        "tr": "İyi fikir!",
+        "en": "Good idea!"
+      },
+      {
+        "tr": "Olabilir, neden olmasın?",
+        "en": "Could be, why not?"
+      },
+      {
+        "tr": "Maalesef bu sefer olmaz.",
+        "en": "Unfortunately not this time."
+      },
+      {
+        "tr": "Başka bir zaman?",
+        "en": "Another time?"
+      },
+      {
+        "tr": "Tavsiyen var mı?",
+        "en": "Do you have a recommendation?"
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Goal-oriented cooperation: 'make suggestions ... respond to suggestions'"
+    ],
+    "tasks": [
+      "Audio cards; then help the AI friend choose between two flats using 'Yerinde olsam...'."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Goal-oriented cooperation B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.culture.everyday-etiquette-bureaucracy",
+    "level": "B1",
+    "type": "culture",
+    "title": "Etiquette and everyday systems",
+    "description": "Know key practical culture: Bey/Hanım + first name, tea hospitality, visiting rules (shoes off), bayram visits, e-Devlet, MHRS hospital appointments and the 'sıra' (queue) number system.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "MHRS'den randevu aldınız mı?",
+        "en": "Did you get an appointment via MHRS?",
+        "audio": true
+      },
+      {
+        "tr": "e-Devlet şifrenizle giriş yapabilirsiniz.",
+        "en": "You can log in with your e-Devlet password.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Building on pluricultural repertoire: 'generally act according to conventions regarding posture, eye contact and distance'"
+    ],
+    "tasks": [
+      "Read a short e-Devlet / MHRS help text and explain the steps back to the AI in Turkish."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Pluricultural competence B1",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.culture.stories-and-media",
+    "level": "B1",
+    "type": "culture",
+    "title": "Turkish stories, folk tales and dizi",
+    "description": "Familiarity with cultural reference points used in B1 readers: Nasreddin Hoca anecdotes, Yunus Emre, folk tales, and popular dizi culture.",
+    "knowledge_type": "concept",
+    "examples": [
+      {
+        "tr": "Nasreddin Hoca bir gün eşeğine ters binmiş.",
+        "en": "One day Nasreddin Hodja rode his donkey backwards.",
+        "audio": true
+      },
+      {
+        "tr": "Yunus Emre 'Sevelim sevilelim' demiş.",
+        "en": "Yunus Emre said 'Let us love and be loved'.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [],
+    "can_do_refs": [
+      "CEFR CV B1 Reading as a leisure activity / Expressing a personal response to creative texts: 'explain why certain parts or aspects of a work especially interested them'"
+    ],
+    "tasks": [
+      "Read one Nasreddin Hoca anecdote and explain the joke to the AI in your own words."
+    ],
+    "sources": [
+      "Gazi TÖMER Programı 2025 B1 unit 'Hikâyeler ve Hayatımız', text 'Yunus Emre'ye Mektup'",
+      "pedagogy-standard (unverified)"
+    ]
+  },
+  {
+    "id": "tr.b1.listening.main-points-familiar-topics",
+    "level": "B1",
+    "type": "listening",
+    "title": "Understand main points of clear speech",
+    "description": "Follow the main points and specific details of clear, standard speech on familiar matters (work, school, leisure), including short narratives.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Toplantı cuma günü saat ikide, ikinci kattaki salonda yapılacak.",
+        "en": "The meeting will be held on Friday at two, in the hall on the second floor.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.past-continuous-iyordu",
+      "tr.b1.grammar.converb-ince-ir-maz"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall oral comprehension: 'understand the main points made in clear standard language ... on familiar matters regularly encountered in work, school, leisure'",
+      "Bandırma TÖMER B1 'Genel Sözlü Kavrama Kazanımları'"
+    ],
+    "tasks": [
+      "Listen to a 2-minute workplace voice message and answer 5 detail questions (who, when, where, what to bring, deadline).",
+      "Listen to a short personal story and put 6 events in order."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.listening.media-news-announcements",
+    "level": "B1",
+    "type": "listening",
+    "title": "Follow radio/TV news and announcements",
+    "description": "Understand the main points of radio/TV news and simple recorded material on familiar topics delivered relatively slowly and clearly; understand detailed public announcements.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Yarın İstanbul'da sağanak yağış bekleniyor.",
+        "en": "Heavy showers are expected in Istanbul tomorrow.",
+        "audio": true
+      },
+      {
+        "tr": "Sayın yolcularımız, Ankara seferimiz 20 dakika rötarlıdır.",
+        "en": "Dear passengers, our Ankara service is 20 minutes delayed.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.listening.main-points-familiar-topics"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Watching TV, film and video: 'follow many TV programmes on topics of personal interest'",
+      "CEFR CV B1 Listening to announcements and instructions"
+    ],
+    "tasks": [
+      "Watch a 3-minute TRT Haber clip with Turkish subtitles, then summarise 3 headlines in one sentence each.",
+      "Listen to 5 station/airport announcements and pick the action required."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.reading.factual-texts",
+    "level": "B1",
+    "type": "reading",
+    "title": "Read straightforward factual texts",
+    "description": "Read straightforward factual texts on subjects related to your interests with a satisfactory level of comprehension (articles, official letters, instructions).",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Başvurular 15 Mart tarihine kadar e-Devlet üzerinden yapılmalıdır.",
+        "en": "Applications must be made via e-Devlet by 15 March.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.necessity-mali-gerek-lazim",
+      "tr.b1.grammar.purpose-mak-icin-uzere",
+      "tr.b1.grammar.connectors-linking"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall reading comprehension: 'read straightforward factual texts on subjects related to their field of interest with a satisfactory level of comprehension'",
+      "Bandırma TÖMER B1 'Genel Okuduğunu Kavrama Kazanımları'"
+    ],
+    "tasks": [
+      "Read a 300-word official notice and fill in a table: deadline, documents, where, cost.",
+      "Read a short health article (e.g. 'Stresle başa çıkmanın yolları') and list the 4 tips."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları",
+      "Gazi TÖMER Programı 2025 B1 text 'Stresle Baş Etmenin Yolu'"
+    ]
+  },
+  {
+    "id": "tr.b1.reading.narratives-opinion",
+    "level": "B1",
+    "type": "reading",
+    "title": "Read stories, letters and opinion pieces",
+    "description": "Follow the storyline of a simple narrative or graded reader, understand feelings and wishes in personal letters, and recognise the main conclusions of a clearly signalled argumentative text.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Keşke o gün evden hiç çıkmasaydım, diye düşündü.",
+        "en": "'I wish I had never left home that day,' he thought.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.reading.factual-texts",
+      "tr.b1.grammar.wish-past-saydi",
+      "tr.b1.grammar.concession-ragmen-maktansa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Reading correspondence: 'understand the description of events, feelings and wishes in personal letters'",
+      "CEFR CV B1 Reading for orientation / argument: 'recognise the line of argument ... though not necessarily in detail'"
+    ],
+    "tasks": [
+      "Read a graded short story (A2-B1 reader) and answer 'why' questions about characters' choices.",
+      "Read a 250-word opinion column and state the writer's position plus two reasons."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.speaking.narrate-experiences",
+    "level": "B1",
+    "type": "speaking",
+    "title": "Narrate experiences and describe feelings",
+    "description": "Give a straightforward, reasonably fluent description of experiences, events, dreams and hopes as a linear sequence of points, describing your reactions.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Türkiye'ye ilk geldiğimde hiç Türkçe bilmiyordum, ama zamanla alıştım.",
+        "en": "When I first came to Türkiye I knew no Turkish, but I got used to it over time.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.past-continuous-iyordu",
+      "tr.b1.grammar.since-digindan-beri-yali",
+      "tr.b1.phrase_set.storytelling-fillers",
+      "tr.b1.vocab_set.feelings-dreams"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue - describing experience: 'give straightforward descriptions ... narrate a story ... describe dreams, hopes and ambitions'",
+      "Bandırma TÖMER B1 'Genel Sözlü Üretim Kazanımları'"
+    ],
+    "tasks": [
+      "Record a 2-minute voice note: 'My first month in Türkiye' - the AI scores fluency, range and accuracy.",
+      "Describe a dream you have for the next five years in 6-8 sentences."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.speaking.give-reasons-short-presentation",
+    "level": "B1",
+    "type": "speaking",
+    "title": "Give reasons and a short prepared talk",
+    "description": "Briefly give reasons and explanations for opinions, plans and actions; give a prepared, straightforward presentation on a familiar topic and handle simple follow-up questions.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Uzaktan çalışmayı tercih ediyorum, çünkü hem zaman kazanıyorum hem de daha verimli oluyorum.",
+        "en": "I prefer remote work because I both save time and become more productive.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.purpose-mak-icin-uzere",
+      "tr.b1.grammar.connectors-linking",
+      "tr.b1.phrase_set.opinions-agreeing"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Sustained monologue - putting a case: 'briefly give reasons and explanations for opinions, plans and actions'",
+      "CEFR CV B1 Addressing audiences: 'give a prepared straightforward presentation on a familiar topic'"
+    ],
+    "tasks": [
+      "Prepare and record a 3-minute talk 'Mesleğim' (my profession); the AI then asks 3 follow-up questions.",
+      "Explain to the AI why you chose your city and two pros/cons."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.everyday-interaction-services",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Handle less routine service situations",
+    "description": "Deal with most transactions in shops, offices, clinics and travel, including explaining a problem and asking for a solution.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Dün aldığım ayakkabının tabanı ayrıldı, değiştirebilir misiniz?",
+        "en": "The sole of the shoes I bought yesterday came off; can you exchange them?",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.phrase_set.problems-complaints",
+      "tr.b1.vocab_set.travel-problems",
+      "tr.b1.vocab_set.health-body-clinic"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Obtaining goods and services: 'deal with most transactions likely to arise whilst travelling ... ask in a shop for an explanation ... make a complaint'",
+      "CEFR CV B1 Overall spoken interaction: 'explain why something is a problem'"
+    ],
+    "tasks": [
+      "Role-play with the AI pharmacist: describe symptoms, ask about dosage and side effects.",
+      "Role-play with the AI landlord: report a leak and agree on a repair date."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.conversation-familiar-topics",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Enter unprepared conversations",
+    "description": "Enter unprepared into conversation on familiar topics (family, hobbies, work, travel, current events), express personal opinions and exchange information.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Sen hafta sonları ne yaparsın? Ben genelde yürüyüşe çıkarım.",
+        "en": "What do you do at weekends? I usually go for a walk.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.phrase_set.opinions-agreeing",
+      "tr.b1.phrase_set.storytelling-fillers",
+      "tr.b1.grammar.verbal-noun-mak-ma"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall spoken interaction: 'enter unprepared into conversation on familiar topics, express personal opinions and exchange information on topics ... (e.g. family, hobbies, work, travel and current events)'",
+      "Bandırma TÖMER B1 'Genel Sözlü Etkileşim Kazanımları'"
+    ],
+    "tasks": [
+      "10-minute open AI conversation with a random familiar topic; the AI does not let you pre-plan.",
+      "Text-chat with an AI 'new neighbour' and keep the conversation going for 15 turns."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.discuss-films-books-abstract",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Discuss films, books and cultural topics",
+    "description": "Express thoughts on more abstract, cultural topics such as films, books and music, and compare alternatives in discussion.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Filmin sonu bence biraz aceleye gelmişti, ama oyunculuk harikaydı.",
+        "en": "I think the film's ending was a bit rushed, but the acting was great.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.vocab_set.culture-media-opinion",
+      "tr.b1.grammar.concession-ragmen-maktansa",
+      "tr.b1.can_do.conversation-familiar-topics"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall spoken interaction: 'express thoughts on more abstract, cultural topics such as films, books, music'",
+      "CEFR CV B1 Informal discussion"
+    ],
+    "tasks": [
+      "Discuss a dizi episode with the AI: plot, favourite character, and whether you'd recommend it.",
+      "Compare two books/films and argue which one is better."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.goal-oriented-cooperation",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Plan and decide together",
+    "description": "Follow what is said in a planning conversation, make suggestions, respond to others' proposals and reach a decision.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Otelden vazgeçelim, bunun yerine pansiyonda kalsak daha ucuz olur.",
+        "en": "Let's drop the hotel; it'd be cheaper if we stayed in a guesthouse instead.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.phrase_set.advice-suggestions",
+      "tr.b1.grammar.conditional-sa"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Goal-oriented cooperation: 'make their opinions and reactions understood as regards possible solutions ... giving brief reasons'",
+      "Bandırma TÖMER B1 'Genel Aracılık Kazanımları' (öneride bulunma)"
+    ],
+    "tasks": [
+      "Plan a weekend trip with two AI friends who disagree on budget; reach a shared plan.",
+      "Agree a team task split with an AI colleague in a simulated chat."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.writing.connected-text-experience",
+    "level": "B1",
+    "type": "writing",
+    "title": "Write connected texts and short reports",
+    "description": "Write straightforward connected texts on familiar topics by linking short elements into a linear sequence; write short descriptions of experiences and simple reports.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Geçen yaz ilk kez Kapadokya'ya gittim. Oraya varır varmaz balon turuna katıldım.",
+        "en": "Last summer I went to Cappadocia for the first time. As soon as I arrived I joined a balloon tour.",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.connectors-linking",
+      "tr.b1.grammar.converb-ince-ir-maz",
+      "tr.b1.grammar.past-continuous-iyordu"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall written production: 'write straightforward connected texts on a range of familiar subjects ... by linking a series of shorter discrete elements into a linear sequence'",
+      "Bandırma TÖMER B1 'Genel Yazılı Üretim Kazanımları'"
+    ],
+    "tasks": [
+      "Write 150 words: 'Unutamadığım bir gün'; the AI marks connectors, tense use and harmony errors.",
+      "Write a 120-word review of a café or app you use."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.writing.opinion-paragraph",
+    "level": "B1",
+    "type": "writing",
+    "title": "Write a short opinion text",
+    "description": "Write a short, simple essay on a topic of interest, giving reasons for and against and summarising your view.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Bence uzaktan çalışmanın avantajları dezavantajlarından fazla. Örneğin...",
+        "en": "I think the advantages of remote work outweigh the disadvantages. For example...",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.writing.connected-text-experience",
+      "tr.b1.grammar.concession-ragmen-maktansa",
+      "tr.b1.phrase_set.opinions-agreeing"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Reports and essays: 'write short, simple essays on topics of interest'",
+      "'summarise, report and give their opinion about accumulated factual information'"
+    ],
+    "tasks": [
+      "Write 180 words: 'Büyük şehirde mi, küçük şehirde mi yaşamak daha iyi?' with at least one rağmen and one -mAktAnsA."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.written-correspondence",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Write personal and semi-formal messages",
+    "description": "Write personal letters/messages describing experiences and feelings, and semi-formal emails asking for or conveying information and explaining a problem.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Sayın Yılmaz Bey, dairedeki kombi iki gündür çalışmıyor. En kısa sürede bir teknisyen gönderebilir misiniz?",
+        "en": "Dear Mr Yılmaz, the boiler in the flat hasn't worked for two days. Could you send a technician as soon as possible?",
+        "audio": false
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.phrase_set.workplace-messages",
+      "tr.b1.grammar.ma-possessive-indirect-command"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Correspondence: 'write personal letters describing experiences, feelings and events in some detail'",
+      "CEFR CV B1 Overall written interaction: 'convey information and ideas on abstract as well as concrete topics, check information and ask about or explain problems'",
+      "Bandırma TÖMER B1 'Genel Yazılı Etkileşim Kazanımları'"
+    ],
+    "tasks": [
+      "Write an email to your landlord about a repair; then a WhatsApp message to a friend about your week.",
+      "Reply to an AI-generated job ad with a 100-word cover message."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020)",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  },
+  {
+    "id": "tr.b1.can_do.mediation-relay-summarise",
+    "level": "B1",
+    "type": "can_do",
+    "title": "Relay and summarise information",
+    "description": "Pass on the main points of a longer simple text or conversation to someone else (e.g. Arabic/English to Turkish or vice versa), checking meanings when needed.",
+    "knowledge_type": "skill",
+    "examples": [
+      {
+        "tr": "Doktor ilacı günde iki kez, yemekten sonra almanı söyledi.",
+        "en": "The doctor said you should take the medicine twice a day after meals.",
+        "audio": true
+      }
+    ],
+    "prerequisites": [
+      "tr.b1.grammar.ma-possessive-indirect-command",
+      "tr.b1.reading.factual-texts",
+      "tr.b1.listening.main-points-familiar-topics"
+    ],
+    "can_do_refs": [
+      "CEFR CV B1 Overall mediation: 'convey the main points made in long texts expressed in uncomplicated language on topics of personal interest'",
+      "CEFR CV B1 Relaying specific information",
+      "Bandırma TÖMER B1 'Genel Aracılık Kazanımları'"
+    ],
+    "tasks": [
+      "Read an Arabic notice and summarise it in Turkish for an AI Turkish neighbour.",
+      "Listen to a Turkish doctor's instructions and relay them to an AI family member."
+    ],
+    "sources": [
+      "CEFR Companion Volume (Council of Europe, 2020) - Mediation B1",
+      "Bandırma TÖMER Öğretim Programı B1 kazanımları"
+    ]
+  }
+]

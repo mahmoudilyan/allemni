@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Allemni Prototype A</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lora:wght@500;600&display=swap">
+<style>
+/* Layout: Notion-style app shell. Warm grey sidebar, white page, one ink drives every neutral, blue only for actions. */
+:root {
+  --bg: #ffffff;
+  --side: #f7f7f5;
+  --fg: #37352f;
+  --muted: #787774;
+  --faint: #a5a29a;
+  --hover: rgb(55 53 47 / 0.06);
+  --press: rgb(55 53 47 / 0.1);
+  --border: rgb(55 53 47 / 0.09);
+  --input: rgb(55 53 47 / 0.16);
+  --card: #ffffff;
+  --sunken: #f1f1ef;
+  --accent: #2f6fde;
+  --accent-soft: rgb(47 111 222 / 0.1);
+  --accent-ink: #ffffff;
+  --ok: #448361;
+  --ok-soft: rgb(68 131 97 / 0.12);
+  --warn: #c2861f;
+  --warn-soft: rgb(203 145 47 / 0.14);
+  --tile-a: #fbecdd; --tile-a-ink: #c4621b;
+  --tile-b: #ddedea; --tile-b-ink: #2f7d6a;
+  --tile-c: #e7f0fb; --tile-c-ink: #2f6fde;
+  --tile-d: #f1eafa; --tile-d-ink: #7a4fc4;
+  --shadow-sm: 0 0 0 1px rgb(15 15 15 / 0.05), 0 2px 4px rgb(15 15 15 / 0.05), 0 6px 16px -6px rgb(15 15 15 / 0.1);
+  --shadow-md: 0 0 0 1px rgb(15 15 15 / 0.05), 0 3px 6px rgb(15 15 15 / 0.08), 0 12px 32px rgb(15 15 15 / 0.16);
+  --scrim: rgb(15 15 15 / 0.42);
+  --font: "Geist", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-ar: "IBM Plex Sans Arabic", "Geist", system-ui, sans-serif;
+  --font-display: "Lora", Georgia, serif;
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #191919; --side: #202020; --fg: #e3e2df; --muted: #9b9a97; --faint: #6f6e6b;
+    --hover: rgb(255 255 255 / 0.055); --press: rgb(255 255 255 / 0.09); --border: rgb(255 255 255 / 0.08); --input: rgb(255 255 255 / 0.14);
+    --card: #222222; --sunken: #262626; --accent: #5b94ee; --accent-soft: rgb(91 148 238 / 0.16); --accent-ink: #0f1a2c;
+    --ok: #6fb38d; --ok-soft: rgb(111 179 141 / 0.16); --warn: #dcaa55; --warn-soft: rgb(220 170 85 / 0.16);
+    --tile-a: #3a2a1d; --tile-a-ink: #f0a868; --tile-b: #1f3430; --tile-b-ink: #7cc9b4; --tile-c: #1d2b40; --tile-c-ink: #8db6f4; --tile-d: #2d2440; --tile-d-ink: #b89bec;
+    --shadow-sm: 0 0 0 1px rgb(255 255 255 / 0.06), 0 2px 4px rgb(0 0 0 / 0.3), 0 6px 16px -6px rgb(0 0 0 / 0.4);
+    --shadow-md: 0 0 0 1px rgb(255 255 255 / 0.07), 0 3px 6px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.5);
+    --scrim: rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #191919; --side: #202020; --fg: #e3e2df; --muted: #9b9a97; --faint: #6f6e6b;
+  --hover: rgb(255 255 255 / 0.055); --press: rgb(255 255 255 / 0.09); --border: rgb(255 255 255 / 0.08); --input: rgb(255 255 255 / 0.14);
+  --card: #222222; --sunken: #262626; --accent: #5b94ee; --accent-soft: rgb(91 148 238 / 0.16); --accent-ink: #0f1a2c;
+  --ok: #6fb38d; --ok-soft: rgb(111 179 141 / 0.16); --warn: #dcaa55; --warn-soft: rgb(220 170 85 / 0.16);
+  --tile-a: #3a2a1d; --tile-a-ink: #f0a868; --tile-b: #1f3430; --tile-b-ink: #7cc9b4; --tile-c: #1d2b40; --tile-c-ink: #8db6f4; --tile-d: #2d2440; --tile-d-ink: #b89bec;
+  --shadow-sm: 0 0 0 1px rgb(255 255 255 / 0.06), 0 2px 4px rgb(0 0 0 / 0.3), 0 6px 16px -6px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 0 0 1px rgb(255 255 255 / 0.07), 0 3px 6px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.5);
+  --scrim: rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--fg); font: 14px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+:root[lang="ar"] body { font-family: var(--font-ar); }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r-sm); }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+.tr { font-feature-settings: "ss01"; }
+.num { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ---------- Shell ---------- */
+.app { display: grid; grid-template-columns: 252px minmax(0, 1fr); height: 100%; }
+.side { background: var(--side); border-inline-end: 1px solid var(--border); display: flex; flex-direction: column; gap: 2px; padding: 10px 8px 12px; overflow-y: auto; }
+.ws { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: var(--r-sm); font-weight: 600; }
+.logo { width: 22px; height: 22px; border-radius: 6px; background: var(--fg); color: var(--bg); display: grid; place-items: center; font: 700 12px/1 var(--font-display); }
+.ws .grow { flex: 1; }
+.kbd { font: 500 11px/1 var(--font); color: var(--faint); border: 1px solid var(--border); border-radius: 4px; padding: 3px 5px; }
+.nav { display: flex; align-items: center; gap: 9px; padding: 5px 8px; border-radius: var(--r-sm); color: var(--muted); font-weight: 500; text-decoration: none; border: 0; background: none; text-align: start; width: 100%; }
+.nav:hover { background: var(--hover); color: var(--fg); }
+.nav[aria-current="page"] { background: var(--press); color: var(--fg); }
+.nav svg, .ico { width: 17px; height: 17px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nav .count { margin-inline-start: auto; font-size: 12px; color: var(--faint); }
+.side-label { display: flex; align-items: center; justify-content: space-between; padding: 14px 8px 4px; font-size: 12px; color: var(--faint); font-weight: 500; }
+.plan-dot { width: 18px; height: 18px; border-radius: 5px; display: grid; place-items: center; font: 700 9px/1 var(--font); letter-spacing: 0.02em; background: var(--tile-a); color: var(--tile-a-ink); flex: none; }
+.side-foot { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 12px; }
+.lang { display: flex; padding: 2px; background: var(--hover); border-radius: var(--r-md); }
+.lang button { flex: 1; border: 0; background: none; padding: 4px 6px; border-radius: var(--r-sm); font-size: 12.5px; color: var(--muted); font-weight: 500; }
+.lang button[aria-pressed="true"] { background: var(--card); color: var(--fg); box-shadow: var(--shadow-sm); }
+.lang button:lang(ar) { font-family: var(--font-ar); }
+
+.main { overflow-y: auto; min-width: 0; }
+.topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; display: flex; align-items: center; gap: 8px; padding: 10px 16px; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); }
+.crumb { display: inline-flex; align-items: center; gap: 7px; padding: 4px 8px; border-radius: var(--r-sm); font-weight: 500; }
+.crumb .sep { color: var(--faint); }
+.topbar .grow { flex: 1; }
+.menu-btn { display: none; }
+.page { max-width: 880px; margin: 0 auto; padding: 18px max(24px, env(safe-area-inset-right, 0px)) 80px max(24px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 28px; }
+.page-icon { width: 52px; height: 52px; border-radius: 14px; background: var(--sunken); display: grid; place-items: center; color: var(--muted); box-shadow: inset 0 0 0 1px var(--border); }
+.page-icon svg { width: 26px; height: 26px; }
+.page-head { display: flex; flex-direction: column; gap: 6px; }
+.page-head h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; }
+:root[lang="ar"] .page-head h1 { letter-spacing: 0; }
+.sub { color: var(--muted); }
+.row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.spread { justify-content: space-between; }
+
+/* ---------- Controls ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 34px; padding: 0 12px; border-radius: var(--r-md); border: 1px solid var(--input); background: var(--card); font-weight: 500; font-size: 13.5px; transition: background 120ms var(--ease), transform 120ms var(--ease); }
+.btn:hover { background: var(--hover); }
+.btn:active { transform: scale(0.98); }
+.btn.primary { background: var(--accent); border-color: transparent; color: var(--accent-ink); }
+.btn.primary:hover { background: color-mix(in srgb, var(--accent) 88%, #000); }
+.btn.ghost { border-color: transparent; background: none; color: var(--muted); }
+.btn.ghost:hover { background: var(--hover); color: var(--fg); }
+.btn.lg { min-height: 40px; padding: 0 16px; font-size: 14px; }
+.btn[disabled] { opacity: 0.45; pointer-events: none; }
+.icon-btn { width: 34px; padding: 0; }
+.chip { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 999px; font-size: 12px; font-weight: 500; background: var(--hover); color: var(--muted); white-space: nowrap; }
+.chip.ok { background: var(--ok-soft); color: var(--ok); }
+.chip.accent { background: var(--accent-soft); color: var(--accent); }
+.chip.warn { background: var(--warn-soft); color: var(--warn); }
+.section-title { font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.section-title .sub { font-weight: 400; font-size: 13px; }
+.panel { border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--card); }
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.tabs button { border: 0; background: none; padding: 5px 10px; border-radius: 999px; color: var(--muted); font-weight: 500; }
+.tabs button[aria-pressed="true"] { background: var(--press); color: var(--fg); }
+.bar { height: 6px; border-radius: 99px; background: var(--hover); overflow: hidden; }
+.bar > span { display: block; height: 100%; border-radius: inherit; background: var(--fg); }
+.bar.accent > span { background: var(--accent); }
+
+/* ---------- Today ---------- */
+.today-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.session-card { padding: 18px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--shadow-sm); border: 0; }
+.step-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.step { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 9px 4px; border-top: 1px solid var(--border); }
+.step:first-child { border-top: 0; }
+.step-ico { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; }
+.step-ico svg { width: 16px; height: 16px; }
+.step b { font-weight: 500; display: block; }
+.step small { color: var(--muted); font-size: 12.5px; }
+.stat-stack { display: flex; flex-direction: column; gap: 12px; }
+.stat { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.stat .k { font-size: 12.5px; color: var(--muted); }
+.stat .v { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.week span { height: 22px; border-radius: 5px; background: var(--hover); }
+.week span.on { background: var(--ok); opacity: 0.85; }
+.week span.today { box-shadow: inset 0 0 0 1.5px var(--accent); }
+.week-labels { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; font-size: 10.5px; color: var(--faint); text-align: center; }
+
+/* ---------- Learning hub ---------- */
+.hub { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hub-card { position: relative; text-align: start; padding: 20px; display: flex; flex-direction: column; gap: 6px; min-height: 172px; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--card); transition: box-shadow 160ms var(--ease), border-color 160ms var(--ease); }
+.hub-card:hover { box-shadow: var(--shadow-sm); border-color: transparent; }
+.hub-card .tile { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 18px; }
+.hub-card .tile svg { width: 20px; height: 20px; }
+.hub-card h3 { font: 600 18px/1.3 var(--font-display); }
+:root[lang="ar"] .hub-card h3 { font-family: var(--font-ar); font-size: 17px; }
+.hub-card p { margin: 0; color: var(--muted); font-size: 13px; }
+.hub-card .arrow { position: absolute; inset-inline-end: 16px; top: 18px; color: var(--faint); }
+:root[dir="rtl"] .hub-card .arrow { transform: scaleX(-1); }
+.hub-card .chip { position: absolute; inset-inline-end: 14px; bottom: 16px; }
+.plan-rows { display: flex; flex-direction: column; }
+.plan-row { display: grid; grid-template-columns: 36px minmax(0, 1fr) 140px auto; gap: 12px; align-items: center; padding: 12px 14px; border-top: 1px solid var(--border); text-align: start; background: none; border-inline: 0; border-bottom: 0; width: 100%; }
+.plan-row:first-child { border-top: 0; }
+.plan-row:hover { background: var(--hover); }
+.plan-row .plan-dot { width: 32px; height: 32px; border-radius: 8px; font-size: 11px; }
+.plan-row b { font-weight: 500; display: block; }
+.plan-row small { color: var(--muted); }
+
+/* ---------- Roadmap ---------- */
+.level-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; }
+.level-head h2 { font-size: 15px; font-weight: 600; }
+.level-head .bar { flex: 1; max-width: 220px; }
+.unit { border-top: 1px solid var(--border); }
+.unit > summary { list-style: none; display: grid; grid-template-columns: 16px minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 10px 16px; cursor: pointer; }
+.unit > summary::-webkit-details-marker { display: none; }
+.unit > summary:hover { background: var(--hover); }
+.unit > summary .caret { transition: transform 160ms var(--ease); color: var(--faint); }
+:root[dir="rtl"] .unit > summary .caret { transform: scaleX(-1); }
+.unit[open] > summary .caret { transform: rotate(90deg); }
+.unit > summary b { font-weight: 500; }
+.unit-meta { font-size: 12.5px; color: var(--muted); }
+.topic { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 7px 16px 7px 42px; color: var(--fg); }
+:root[dir="rtl"] .topic { padding: 7px 42px 7px 16px; }
+.topic:hover { background: var(--hover); }
+.topic .act { opacity: 0; transition: opacity 120ms; }
+.topic:hover .act, .topic:focus-within .act { opacity: 1; }
+.topic.locked { color: var(--muted); }
+.status { width: 16px; height: 16px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.note { display: flex; gap: 10px; padding: 10px 14px; border-radius: var(--r-md); background: var(--sunken); color: var(--muted); font-size: 13px; }
+
+/* ---------- Lesson ---------- */
+.steps-rail { display: flex; gap: 4px; }
+.steps-rail span { flex: 1; height: 4px; border-radius: 99px; background: var(--hover); }
+.steps-rail span.done { background: var(--fg); }
+.steps-rail span.now { background: var(--accent); }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+:root[lang="ar"] .eyebrow { letter-spacing: 0; text-transform: none; font-size: 13px; }
+.lesson-title { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+.prose { max-width: 62ch; color: var(--fg); font-size: 15px; line-height: 1.65; margin: 0; }
+.rule-box { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--border); border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); }
+.rule-box div { background: var(--card); padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.rule-box small { color: var(--muted); font-size: 12px; }
+.rule-box b { font-size: 16px; font-weight: 600; }
+.examples { display: flex; flex-direction: column; }
+.ex { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--border); }
+.ex:first-child { border-top: 0; }
+.ex .t { font-size: 16px; font-weight: 600; }
+.ex .g { color: var(--muted); font-size: 13px; }
+.ex mark { background: var(--accent-soft); color: var(--accent); border-radius: 3px; padding: 0 2px; }
+.play { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--input); background: var(--card); display: grid; place-items: center; color: var(--accent); }
+.play:hover { background: var(--accent-soft); }
+.play[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.play svg { width: 15px; height: 15px; }
+.src { font-size: 11.5px; color: var(--faint); }
+.clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.clip { display: flex; flex-direction: column; gap: 8px; text-align: start; border: 0; background: none; padding: 0; }
+.thumb { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: var(--r-md); overflow: hidden; background: linear-gradient(135deg, var(--tile-c), var(--tile-d)); display: grid; place-items: center; box-shadow: inset 0 0 0 1px var(--border); }
+.thumb.b { background: linear-gradient(135deg, var(--tile-a), var(--tile-b)); }
+.thumb.c { background: linear-gradient(135deg, var(--tile-b), var(--tile-c)); }
+.thumb .pl { width: 38px; height: 38px; border-radius: 999px; background: rgb(0 0 0 / 0.55); display: grid; place-items: center; color: #fff; }
+.thumb .pl svg { width: 16px; height: 16px; fill: #fff; stroke: none; }
+.thumb .ts { position: absolute; inset-inline-end: 6px; bottom: 6px; background: rgb(0 0 0 / 0.65); color: #fff; font-size: 11px; padding: 1px 5px; border-radius: 4px; }
+.caption { font-size: 13px; line-height: 1.45; }
+.caption mark { background: var(--warn-soft); color: inherit; border-radius: 3px; padding: 0 2px; font-weight: 600; }
+.clip small { color: var(--muted); font-size: 12px; }
+.shadow-box { display: flex; align-items: center; gap: 14px; padding: 14px 16px; flex-wrap: wrap; }
+.mic { width: 44px; height: 44px; border-radius: 999px; border: 0; background: var(--fg); color: var(--bg); display: grid; place-items: center; flex: none; }
+.mic svg { width: 19px; height: 19px; }
+.mic.rec { background: #d44c47; color: #fff; animation: pulse 1.2s infinite; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgb(212 76 71 / 0.4); } 50% { box-shadow: 0 0 0 8px rgb(212 76 71 / 0); } }
+.shadow-box .grow { flex: 1; min-width: 180px; }
+.result { font-size: 13px; }
+.lesson-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- Library ---------- */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th { text-align: start; font-weight: 500; color: var(--muted); font-size: 12.5px; padding: 8px 14px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--hover); }
+.file { display: flex; align-items: center; gap: 10px; min-width: 220px; }
+.file .tile { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; flex: none; }
+.file .tile svg { width: 15px; height: 15px; }
+.sources { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.source { padding: 14px; display: flex; flex-direction: column; gap: 4px; text-align: start; border: 1px dashed var(--input); border-radius: var(--r-lg); background: none; }
+.source:hover { background: var(--hover); border-style: solid; }
+.source b { font-weight: 500; }
+.source small { color: var(--muted); font-size: 12px; }
+.mem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.mem { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.mem small { color: var(--muted); }
+.mem ul { margin: 4px 0 0; padding-inline-start: 18px; color: var(--fg); font-size: 13px; display: flex; flex-direction: column; gap: 3px; }
+
+/* ---------- Talk ---------- */
+.chat { display: flex; flex-direction: column; gap: 14px; }
+.msg { max-width: 78%; padding: 10px 14px; border-radius: 14px; font-size: 14.5px; line-height: 1.55; }
+.msg.tutor { background: var(--sunken); align-self: flex-start; border-start-start-radius: 4px; }
+.msg.me { background: var(--accent-soft); align-self: flex-end; border-start-end-radius: 4px; }
+.msg .fix { display: block; margin-top: 6px; font-size: 12.5px; color: var(--warn); }
+.composer { border: 1px solid var(--input); border-radius: 14px; padding: 10px 10px 8px 14px; display: flex; flex-direction: column; gap: 8px; background: var(--card); box-shadow: var(--shadow-sm); }
+:root[dir="rtl"] .composer { padding: 10px 14px 8px 10px; }
+.composer textarea { border: 0; resize: none; background: none; outline: none; min-height: 44px; }
+.composer .row .grow { flex: 1; }
+
+/* ---------- Modal ---------- */
+.scrim { position: fixed; inset: 0; background: var(--scrim); display: grid; place-items: center; z-index: 50; padding: 16px; animation: fade 160ms var(--ease); }
+@keyframes fade { from { opacity: 0; } }
+.modal { width: min(720px, 100%); max-height: calc(100% - 32px); background: var(--card); border-radius: 14px; box-shadow: var(--shadow-md); display: flex; flex-direction: column; overflow: hidden; animation: rise 200ms var(--ease); }
+@keyframes rise { from { transform: translateY(8px) scale(0.99); opacity: 0; } }
+.modal-head { padding: 18px 22px 14px; display: flex; justify-content: space-between; gap: 10px; }
+.modal-head .eyebrow { display: inline-flex; gap: 6px; align-items: center; margin-bottom: 4px; }
+.modal-head h2 { font-size: 20px; font-weight: 650; }
+.stepper { display: flex; gap: 4px; padding: 0 22px 14px; border-bottom: 1px solid var(--border); overflow-x: auto; }
+.stepper div { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--muted); padding-inline-end: 12px; white-space: nowrap; }
+.stepper i { font-style: normal; width: 20px; height: 20px; border-radius: 999px; background: var(--hover); display: grid; place-items: center; font-size: 11px; font-weight: 600; }
+.stepper .on { color: var(--fg); font-weight: 500; }
+.stepper .on i { background: var(--accent); color: var(--accent-ink); }
+.stepper .done i { background: var(--fg); color: var(--bg); }
+.modal-body { padding: 22px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
+.modal-body h3 { font-size: 16px; font-weight: 600; }
+.modal-foot { padding: 14px 22px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 10px; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.choice { text-align: start; padding: 14px; border-radius: var(--r-lg); border: 1px solid var(--input); background: var(--card); display: flex; gap: 12px; align-items: flex-start; }
+.choice:hover { background: var(--hover); }
+.choice[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.choice[disabled] { opacity: 0.5; cursor: not-allowed; }
+.choice .tile { width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; flex: none; }
+.choice .tile svg { width: 17px; height: 17px; }
+.choice b { display: block; font-weight: 600; }
+.choice small { color: var(--muted); font-size: 12.5px; line-height: 1.45; display: block; }
+.levels { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.lvl { padding: 10px 8px; border-radius: var(--r-md); border: 1px solid var(--input); background: var(--card); display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.lvl b { font-size: 15px; }
+.lvl small { font-size: 11.5px; color: var(--muted); text-align: center; line-height: 1.3; }
+.lvl[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 13px; font-weight: 500; }
+.field input[type="text"], .field select { height: 36px; border-radius: var(--r-md); border: 1px solid var(--input); background: var(--card); padding: 0 10px; }
+input[type="range"] { accent-color: var(--accent); width: 100%; }
+.toggle-row { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-top: 1px solid var(--border); }
+.toggle-row:first-of-type { border-top: 0; }
+.toggle-row .grow { flex: 1; }
+.toggle-row small { display: block; color: var(--muted); font-size: 12.5px; }
+.switch { width: 34px; height: 20px; border-radius: 99px; border: 0; background: var(--press); position: relative; flex: none; margin-top: 2px; }
+.switch::after { content: ""; position: absolute; top: 2px; inset-inline-start: 2px; width: 16px; height: 16px; border-radius: 99px; background: var(--card); box-shadow: 0 1px 2px rgb(0 0 0 / 0.2); transition: inset-inline-start 160ms var(--ease); }
+.switch[aria-checked="true"] { background: var(--accent); }
+.switch[aria-checked="true"]::after { inset-inline-start: 16px; }
+.lang-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.proto { position: fixed; inset-inline-end: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px)); z-index: 40; font-size: 11.5px; color: var(--muted); background: var(--card); border: 1px solid var(--border); border-radius: 99px; padding: 4px 10px; box-shadow: var(--shadow-sm); }
+
+/* ---------- Narrow ---------- */
+@media (max-width: 860px) {
+  .today-grid, .hub, .mem-grid { grid-template-columns: minmax(0, 1fr); }
+  .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { position: fixed; inset-block: 0; inset-inline-start: 0; width: min(280px, 86vw); z-index: 60; transform: translateX(-102%); transition: transform 200ms var(--ease); padding-top: max(10px, env(safe-area-inset-top, 0px)); box-shadow: var(--shadow-md); }
+  :root[dir="rtl"] .side { transform: translateX(102%); }
+  .app.open .side { transform: none; }
+  .menu-btn { display: inline-flex; }
+  .page { padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+  .page-head h1 { font-size: 26px; }
+  .clips, .choices, .rule-box { grid-template-columns: minmax(0, 1fr); }
+  .levels { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lang-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plan-row { grid-template-columns: 32px minmax(0, 1fr) auto; }
+  .plan-row .bar { display: none; }
+  .msg { max-width: 92%; }
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-lib" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.5l3.8-1 3.7 15.4-3.8 1z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-caret" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h8M8 3v2M5.5 5c1 3.5 3.5 6 6.5 7.5M10.5 5c-.8 4-3.5 7-6.5 8.5M13 21l4-9 4 9M14.5 18h5"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-read" viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6M9 13h7M9 17h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-playf" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v6H5v-2a4 4 0 0 1 2-4zM15 7h4v6h-6v-2a4 4 0 0 1 2-4z"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></symbol>
+  <symbol id="s-done" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="var(--ok)" stroke="none"/><path d="m5 8.2 2 2 4-4.2" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-learning" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="none" stroke="var(--accent)" stroke-width="1.5"/><path d="M8 1.7a6.3 6.3 0 0 1 0 12.6z" fill="var(--accent)" stroke="none"/></symbol>
+  <symbol id="s-next" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="2.4 2"/></symbol>
+  <symbol id="s-assumed" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="var(--hover)" stroke="var(--faint)" stroke-width="1.3"/><path d="M5.2 8h5.6" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="s-locked" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="none" stroke="var(--faint)" stroke-width="1.3"/></symbol>
+</svg>
+
+<div class="app" id="app">
+  <nav class="side" id="side" aria-label="Main"></nav>
+  <div class="main" id="main">
+    <header class="topbar">
+      <button class="btn ghost icon-btn menu-btn" id="menuBtn" type="button"><svg class="ico"><use href="#i-menu"/></svg></button>
+      <div class="crumb" id="crumb"></div>
+      <div class="grow"></div>
+      <button class="btn ghost" type="button" id="topAction"></button>
+    </header>
+    <div id="view"></div>
+  </div>
+</div>
+<div id="modalRoot"></div>
+<div class="proto" id="protoNote"></div>
+
+<script>
+const S = {
+  en: {
+    dir: 'ltr', ws: 'Allemni', search: 'Search', today: 'Today', learning: 'Learning', library: 'Library', talk: 'Talk', progress: 'Progress', settings: 'Settings',
+    yourPlans: 'Your plans', newPlan: 'New plan', turkish: 'Turkish', trSub: 'A1 → A2', arabic: 'Arabic', proto: 'Prototype · sample data',
+    hello: 'Good afternoon, Mahmoud', todaySub: 'Turkish · A1 → A2 · 20 min a day',
+    sessionTitle: 'Today’s session', sessionSub: 'About 20 minutes', start: 'Start session',
+    s1: 'Review cards', s1d: '14 due · 3 with native audio', s2: 'New topic', s2d: 'Two-way vowel harmony (a / e)', s3: 'Practice', s3d: '6 exercises from your mistakes', s4: 'Talk', s4d: 'At the café · role-play', s5: 'Task of the day', s5d: 'Order a çay in Turkish',
+    min: 'min', streak: 'Streak', days: 'days', due: 'Due tomorrow', cards: 'cards', levelProg: 'Level A1', mastered: 'topics mastered',
+    week: ['S','S','M','T','W','T','F'],
+    learningSub: 'Pick how you want to learn. Every plan keeps its own roadmap, cards and memory.',
+    hubLang: 'Learn a Language', hubLangD: 'Graded roadmap, native audio, real clips and a talk partner.', hubTopic: 'Master a Topic', hubTopicD: 'Turn any goal into a mastery map you can edit.', hubRead: 'Read with a Tutor', hubReadD: 'Study your own books and articles with a tutor beside you.', hubPractice: 'Practice', hubPracticeD: 'Your question bank, mistakes and daily reviews.',
+    soon: 'Later', live: 'Ready', plansTitle: 'Plans in progress', plansSub: '1 active',
+    roadmapSub: 'Everything up to A2, in the order you’ll learn it.', unverified: 'Content is a first draft. Native-speaker review is in progress for A1–A2.',
+    lgDone: 'Mastered', lgLearning: 'Learning', lgNext: 'Up next', lgAssumed: 'Known (placement)', lgLocked: 'Later', iKnow: 'I know this', learnNow: 'Learn now',
+    lessonEyebrow: 'New topic · step 2 of 5', lessonTitle: 'Two-way vowel harmony',
+    lessonBody: 'Turkish suffixes change their vowel to match the last vowel of the word. For two-way harmony there are only two choices: back vowels (a, ı, o, u) take a, front vowels (e, i, ö, ü) take e. Arabic has nothing like this, so listen for the pattern instead of memorising rules.',
+    back: 'After a, ı, o, u', front: 'After e, i, ö, ü', examples: 'Examples', inWild: 'Heard in real videos', inWildSub: 'Short clips where native speakers say it',
+    clipNote: 'Clips play inside the app, starting at the line and stopping after it.', shadow: 'Your turn: say it', shadowSub: 'Hold the mic, repeat the phrase, and we’ll compare.', said: 'You said', match: 'Matches', gotIt: 'Got it, continue', prevStep: 'Back',
+    libSub: 'Your books, articles and videos. The tutor reads them, quotes them and builds exercises from them.',
+    add: 'Add', srcFiles: 'Files', srcFilesD: 'PDF, EPUB, text', srcLink: 'Web page', srcLinkD: 'Articles and news', srcYt: 'YouTube', srcYtD: 'Videos and channels', srcFree: 'Free sources', srcFreeD: 'Tatoeba, Wiktionary',
+    colName: 'Name', colPlan: 'Plan', colSize: 'Indexed', colStatus: 'Status', ready: 'Ready', indexing: 'Indexing',
+    memTitle: 'What the tutor remembers', memSub: 'Three layers, all on your Mac', mem1: 'Activity log', mem1d: 'Every review, answer and chat, as it happened.', mem2: 'Summaries', mem2d: 'Written after each session and talk.', mem3: 'Profile', mem3d: 'Short notes you can edit.',
+    mem1a: '14 reviews today · 2 mistakes', mem1b: 'Talk: At the market (12 turns)', mem2a: 'Mixes up ı and i in suffixes', mem2b: 'Strong on numbers 1–100', mem3a: 'Prefers Arabic explanations', mem3b: 'Learns for daily errands in Türkiye',
+    talkTitle: 'At the café', talkSub: 'Role-play · 12 turns · mistakes become cards', placeholder: 'Write in Turkish, or hold the mic…', send: 'Send',
+    m1: 'Merhaba! Hoş geldiniz. Ne alırsınız?', m2: 'Bir çay istiyorum, lütfen.', m3: 'Tabii. Şekerli mi, şekersiz mi?', m4: 'Şekersiz. Ve bir simitler.', m4fix: 'Correction: bir simit (no plural after a number)', m5: 'Hemen geliyor! Başka bir şey?',
+    np: 'New plan', npTitle: 'What do you want to learn?', stType: 'Type', stLang: 'Language', stLevel: 'Level', stGoal: 'Goal', stMat: 'Materials',
+    tLang: 'Learn a language', tLangD: 'Roadmap by CEFR level, audio, talk partner.', tTopic: 'Master a topic', tTopicD: 'Coming later with Plan Studio.', tRead: 'Read with a tutor', tReadD: 'Uses your Library.', tPrac: 'Practice set', tPracD: 'Coming later.',
+    learnWhat: 'Which language?', youSpeak: 'Explanations in', l_tr: 'Turkish', l_en: 'English', l_ar: 'Arabic', l_de: 'German', l_es: 'Spanish', l_fr: 'French', available: 'Ready', draft: 'Draft roadmap',
+    levelQ: 'Where are you now?', knowIt: 'I know my level', knowItD: 'Pick it. Earlier topics are marked known and get light review.', testMe: 'Test me', testMeD: 'About 8 minutes. Starts at A1 and stops when it gets hard.', newbie: 'I’m new', newbieD: 'Start from the alphabet.',
+    a1: 'Beginner', a2: 'Elementary', b1: 'Intermediate', b2: 'Upper int.', c1: 'Advanced',
+    goalQ: 'Set your goal', target: 'Reach level', perDay: 'Minutes a day', finish: 'At this pace you reach A2 in about', weeks: 'weeks',
+    matQ: 'Add materials (optional)', matSub: 'You can add more later in Library.', mNative: 'Native audio from Tatoeba', mNativeD: 'Real recordings for cards when one exists. Free, CC licensed.', mClips: 'Clips from YouTube', mClipsD: 'Short real-world clips for each new phrase. Personal use on this Mac.', mOwn: 'Your own files and links', mOwnD: 'Books, articles, podcasts with transcripts.',
+    next: 'Continue', create: 'Create plan', cancel: 'Cancel', created: 'Plan created',
+  },
+  ar: {
+    dir: 'rtl', ws: 'علّمني', search: 'بحث', today: 'اليوم', learning: 'التعلّم', library: 'المكتبة', talk: 'المحادثة', progress: 'التقدّم', settings: 'الإعدادات',
+    yourPlans: 'خططك', newPlan: 'خطة جديدة', turkish: 'التركية', trSub: 'A1 ← A2', arabic: 'العربية', proto: 'نموذج أولي · بيانات تجريبية',
+    hello: 'مساء الخير يا محمود', todaySub: 'التركية · من A1 إلى A2 · ٢٠ دقيقة يوميًا',
+    sessionTitle: 'جلسة اليوم', sessionSub: 'نحو ٢٠ دقيقة', start: 'ابدأ الجلسة',
+    s1: 'مراجعة البطاقات', s1d: '١٤ بطاقة مستحقة · ٣ منها بصوت متحدث أصلي', s2: 'موضوع جديد', s2d: 'التناغم الصوتي الثنائي (a / e)', s3: 'تمرين', s3d: '٦ تمارين من أخطائك', s4: 'محادثة', s4d: 'في المقهى · لعب أدوار', s5: 'مهمة اليوم', s5d: 'اطلب كوب شاي بالتركية',
+    min: 'د', streak: 'أيام متتالية', days: 'أيام', due: 'مستحق غدًا', cards: 'بطاقة', levelProg: 'المستوى A1', mastered: 'مواضيع متقنة',
+    week: ['س','ح','ن','ث','ر','خ','ج'],
+    learningSub: 'اختر طريقة تعلّمك. لكل خطة خريطتها وبطاقاتها وذاكرتها الخاصة.',
+    hubLang: 'تعلّم لغة', hubLangD: 'خريطة متدرجة، وصوت متحدثين أصليين، ومقاطع حقيقية، وشريك محادثة.', hubTopic: 'أتقن موضوعًا', hubTopicD: 'حوّل أي هدف إلى خريطة إتقان قابلة للتعديل.', hubRead: 'اقرأ مع معلّم', hubReadD: 'ادرس كتبك ومقالاتك ومعك معلّم.', hubPractice: 'التمرين', hubPracticeD: 'بنك الأسئلة، والأخطاء، والمراجعات اليومية.',
+    soon: 'لاحقًا', live: 'جاهز', plansTitle: 'خطط قيد التعلّم', plansSub: 'خطة نشطة واحدة',
+    roadmapSub: 'كل ما يلزم حتى A2، بالترتيب الذي ستتعلّمه به.', unverified: 'المحتوى مسودة أولى، ومراجعة المتحدثين الأصليين لمستويي A1 وA2 جارية.',
+    lgDone: 'متقن', lgLearning: 'قيد التعلّم', lgNext: 'التالي', lgAssumed: 'معروف (تحديد المستوى)', lgLocked: 'لاحقًا', iKnow: 'أعرف هذا', learnNow: 'تعلّمه الآن',
+    lessonEyebrow: 'موضوع جديد · الخطوة ٢ من ٥', lessonTitle: 'التناغم الصوتي الثنائي',
+    lessonBody: 'تغيّر اللواحق التركية حرف العلة فيها ليوافق آخر حرف علة في الكلمة. في التناغم الثنائي خياران فقط: حروف العلة الخلفية (a, ı, o, u) تأخذ a، والأمامية (e, i, ö, ü) تأخذ e. لا يوجد في العربية ما يشبه هذا، فاستمع إلى النمط بدل حفظ القواعد.',
+    back: 'بعد a, ı, o, u', front: 'بعد e, i, ö, ü', examples: 'أمثلة', inWild: 'من فيديوهات حقيقية', inWildSub: 'مقاطع قصيرة يقولها فيها متحدثون أصليون',
+    clipNote: 'تُعرض المقاطع داخل التطبيق، تبدأ عند الجملة وتتوقف بعدها.', shadow: 'دورك: قلها', shadowSub: 'اضغط مطولًا على الميكروفون، وكرّر العبارة، وسنقارن.', said: 'قلتَ', match: 'مطابق', gotIt: 'فهمت، تابع', prevStep: 'رجوع',
+    libSub: 'كتبك ومقالاتك وفيديوهاتك. يقرؤها المعلّم ويقتبس منها ويبني منها التمارين.',
+    add: 'إضافة', srcFiles: 'ملفات', srcFilesD: 'PDF وEPUB ونصوص', srcLink: 'صفحة ويب', srcLinkD: 'مقالات وأخبار', srcYt: 'يوتيوب', srcYtD: 'فيديوهات وقنوات', srcFree: 'مصادر مجانية', srcFreeD: 'Tatoeba وويكاموس',
+    colName: 'الاسم', colPlan: 'الخطة', colSize: 'المفهرس', colStatus: 'الحالة', ready: 'جاهز', indexing: 'قيد الفهرسة',
+    memTitle: 'ما يتذكره المعلّم', memSub: 'ثلاث طبقات، كلها على جهازك', mem1: 'سجل النشاط', mem1d: 'كل مراجعة وإجابة ومحادثة كما حدثت.', mem2: 'الملخصات', mem2d: 'تُكتب بعد كل جلسة ومحادثة.', mem3: 'الملف الشخصي', mem3d: 'ملاحظات قصيرة يمكنك تعديلها.',
+    mem1a: '١٤ مراجعة اليوم · خطآن', mem1b: 'محادثة: في السوق (١٢ دورًا)', mem2a: 'يخلط بين ı وi في اللواحق', mem2b: 'قوي في الأعداد من ١ إلى ١٠٠', mem3a: 'يفضّل الشرح بالعربية', mem3b: 'يتعلّم لقضاء شؤونه اليومية في تركيا',
+    talkTitle: 'في المقهى', talkSub: 'لعب أدوار · ١٢ دورًا · الأخطاء تصبح بطاقات', placeholder: 'اكتب بالتركية، أو اضغط مطولًا على الميكروفون…', send: 'إرسال',
+    m1: 'Merhaba! Hoş geldiniz. Ne alırsınız?', m2: 'Bir çay istiyorum, lütfen.', m3: 'Tabii. Şekerli mi, şekersiz mi?', m4: 'Şekersiz. Ve bir simitler.', m4fix: 'تصحيح: bir simit (لا جمع بعد العدد)', m5: 'Hemen geliyor! Başka bir şey?',
+    np: 'خطة جديدة', npTitle: 'ماذا تريد أن تتعلّم؟', stType: 'النوع', stLang: 'اللغة', stLevel: 'المستوى', stGoal: 'الهدف', stMat: 'المواد',
+    tLang: 'تعلّم لغة', tLangD: 'خريطة حسب مستويات CEFR، وصوت، وشريك محادثة.', tTopic: 'أتقن موضوعًا', tTopicD: 'لاحقًا مع استوديو الخطط.', tRead: 'اقرأ مع معلّم', tReadD: 'يستخدم مكتبتك.', tPrac: 'مجموعة تمارين', tPracD: 'لاحقًا.',
+    learnWhat: 'أي لغة؟', youSpeak: 'لغة الشرح', l_tr: 'التركية', l_en: 'الإنجليزية', l_ar: 'العربية', l_de: 'الألمانية', l_es: 'الإسبانية', l_fr: 'الفرنسية', available: 'جاهزة', draft: 'خريطة مسودة',
+    levelQ: 'أين أنت الآن؟', knowIt: 'أعرف مستواي', knowItD: 'اختره، وستُعلَّم المواضيع السابقة بأنها معروفة مع مراجعة خفيفة.', testMe: 'اختبرني', testMeD: 'نحو ٨ دقائق. يبدأ من A1 ويتوقف حين يصعب الأمر.', newbie: 'أنا مبتدئ', newbieD: 'ابدأ من الحروف.',
+    a1: 'مبتدئ', a2: 'أساسي', b1: 'متوسط', b2: 'فوق المتوسط', c1: 'متقدّم',
+    goalQ: 'حدّد هدفك', target: 'الوصول إلى مستوى', perDay: 'دقائق يوميًا', finish: 'بهذه الوتيرة تصل إلى A2 في نحو', weeks: 'أسبوعًا',
+    matQ: 'أضف مواد (اختياري)', matSub: 'يمكنك إضافة المزيد لاحقًا من المكتبة.', mNative: 'صوت متحدثين أصليين من Tatoeba', mNativeD: 'تسجيلات حقيقية للبطاقات متى توفرت. مجانية وبترخيص CC.', mClips: 'مقاطع من يوتيوب', mClipsD: 'مقاطع قصيرة من الواقع لكل عبارة جديدة. للاستخدام الشخصي على هذا الجهاز.', mOwn: 'ملفاتك وروابطك', mOwnD: 'كتب ومقالات وبودكاست مع نصوصها.',
+    next: 'متابعة', create: 'أنشئ الخطة', cancel: 'إلغاء', created: 'أُنشئت الخطة',
+  },
+}
+
+let lang = 'en'
+try { lang = localStorage.getItem('tm-proto-lang') || 'en' } catch {}
+const t = (k) => (S[lang][k] ?? S.en[k] ?? k)
+const icon = (id, cls = 'ico') => `<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`
+const ROUTES = ['today', 'learning', 'roadmap', 'lesson', 'library', 'talk']
+const route = () => { const h = location.hash.slice(1); return ROUTES.includes(h) ? h : 'today' }
+
+/* ---------- Sidebar ---------- */
+function renderSide() {
+  const r = route()
+  const item = (id, ic, label, extra = '') => `<a class="nav" href="#${id}" ${r === id ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span>${extra}</a>`
+  document.getElementById('side').innerHTML = `
+    <div class="ws"><span class="logo">T</span><span class="grow">${t('ws')}</span></div>
+    <button class="nav" type="button">${icon('i-search')}<span>${t('search')}</span><span class="count"><span class="kbd">⌘K</span></span></button>
+    ${item('today', 'i-sun', t('today'), '<span class="count num">14</span>')}
+    ${item('learning', 'i-book', t('learning'))}
+    ${item('library', 'i-lib', t('library'))}
+    ${item('talk', 'i-chat', t('talk'))}
+    <div class="side-label"><span>${t('yourPlans')}</span></div>
+    <a class="nav" href="#roadmap" ${r === 'roadmap' || r === 'lesson' ? 'aria-current="page"' : ''}><span class="plan-dot">TR</span><span>${t('turkish')}</span><span class="count num" dir="ltr">A1 · 62%</span></a>
+    <button class="nav" type="button" data-new>${icon('i-plus')}<span>${t('newPlan')}</span></button>
+    <div class="side-foot">
+      <a class="nav" href="#today">${icon('i-chart')}<span>${t('progress')}</span></a>
+      <a class="nav" href="#today">${icon('i-gear')}<span>${t('settings')}</span></a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" lang="en" data-lang="en" aria-pressed="${lang === 'en'}">English</button>
+        <button type="button" lang="ar" data-lang="ar" aria-pressed="${lang === 'ar'}">العربية</button>
+      </div>
+    </div>`
+}
+
+/* ---------- Views ---------- */
+const STEP_ICONS = [['i-cards', 'tile-c'], ['i-spark', 'tile-a'], ['i-check', 'tile-b'], ['i-chat', 'tile-d'], ['i-flag', 'tile-a']]
+const tile = (cls) => `background: var(--${cls}); color: var(--${cls}-ink)`
+
+function viewToday() {
+  const steps = [['s1', 's1d', 6], ['s2', 's2d', 4], ['s3', 's3d', 4], ['s4', 's4d', 4], ['s5', 's5d', 2]]
+  const week = [1, 1, 1, 0, 1, 1, 1].map((on, i) => `<span class="${on ? 'on' : ''} ${i === 6 ? 'today' : ''}"></span>`).join('')
+  return `
+  <div class="page">
+    <div class="page-head"><div class="page-icon">${icon('i-sun')}</div><h1>${t('hello')}</h1><div class="sub">${t('todaySub')}</div></div>
+    <div class="today-grid">
+      <section class="panel session-card" aria-labelledby="sess">
+        <div class="row spread"><div><h2 id="sess" style="font-size:16px;font-weight:600">${t('sessionTitle')}</h2><div class="sub" style="font-size:13px">${t('sessionSub')}</div></div>
+          <a class="btn primary lg" href="#lesson">${t('start')}</a></div>
+        <ol class="step-list">${steps.map(([k, d, m], i) => `
+          <li class="step"><span class="step-ico" style="${tile(STEP_ICONS[i][1])}">${icon(STEP_ICONS[i][0])}</span>
+            <div><b>${t(k)}</b><small ${k === 's2' || k === 's5' ? '' : ''}>${t(d)}</small></div><span class="sub num" style="font-size:12.5px">${m} ${t('min')}</span></li>`).join('')}
+        </ol>
+      </section>
+      <div class="stat-stack">
+        <div class="panel stat"><span class="k">${t('streak')}</span><span class="v num">6 <span class="sub" style="font-size:14px;font-weight:400">${t('days')}</span></span>
+          <div class="week">${week}</div><div class="week-labels">${t('week').map((d) => `<span>${d}</span>`).join('')}</div></div>
+        <div class="panel stat"><span class="k">${t('levelProg')}</span><span class="v num">18 / 29 <span class="sub" style="font-size:13px;font-weight:400">${t('mastered')}</span></span><div class="bar"><span style="width:62%"></span></div></div>
+        <div class="panel stat"><span class="k">${t('due')}</span><span class="v num">22 <span class="sub" style="font-size:13px;font-weight:400">${t('cards')}</span></span></div>
+      </div>
+    </div>
+  </div>`
+}
+
+function viewLearning() {
+  const cards = [
+    ['hubLang', 'hubLangD', 'i-lang', 'tile-a', 'live'],
+    ['hubRead', 'hubReadD', 'i-read', 'tile-c', 'soon'],
+    ['hubTopic', 'hubTopicD', 'i-target', 'tile-b', 'soon'],
+    ['hubPractice', 'hubPracticeD', 'i-check', 'tile-d', 'soon'],
+  ]
+  return `
+  <div class="page">
+    <div class="page-head"><div class="page-icon">${icon('i-book')}</div><h1>${t('learning')}</h1><div class="sub">${t('learningSub')}</div></div>
+    <div class="hub">${cards.map(([h, d, ic, c, st]) => `
+      <button type="button" class="hub-card" ${st === 'live' ? 'data-new' : ''}>
+        <span class="tile" style="${tile(c)}">${icon(ic)}</span>
+        <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        <h3>${t(h)}</h3><p>${t(d)}</p>
+        <span class="chip ${st === 'live' ? 'ok' : ''}">${t(st)}</span>
+      </button>`).join('')}
+    </div>
+    <section class="panel">
+      <div class="section-title" style="padding:12px 14px;border-bottom:1px solid var(--border)">${t('plansTitle')}<span class="sub">${t('plansSub')}</span></div>
+      <div class="plan-rows">
+        <a class="plan-row" href="#roadmap" style="color:inherit;text-decoration:none"><span class="plan-dot">TR</span>
+          <div><b>${t('turkish')}</b><small dir="ltr">A1 → A2 · 20 min/day</small></div>
+          <div class="bar accent"><span style="width:62%"></span></div><span class="chip accent num">62%</span></a>
+      </div>
+    </section>
+  </div>`
+}
+
+const UNITS = [
+  { n: 'Sounds & letters', done: 4, total: 4, open: false, topics: [['Turkish alphabet', 'done'], ['The eight vowels', 'done'], ['Yumuşak g (ğ)', 'done'], ['Word stress', 'done']] },
+  { n: 'Vowel harmony', done: 1, total: 3, open: true, topics: [['Four-way vowel harmony', 'done'], ['Two-way vowel harmony (a/e)', 'learning'], ['Consonant assimilation', 'next']] },
+  { n: 'Sentences: be, have, there is', done: 3, total: 5, open: true, topics: [['Personal pronouns', 'assumed'], ['“To be” endings', 'done'], ['Var / yok', 'done'], ['Yes/no questions with mi', 'done'], ['Negation with değil', 'next']] },
+  { n: 'Cases', done: 0, total: 5, open: false, topics: [['Locative -de', 'locked'], ['Dative -e', 'locked'], ['Ablative -den', 'locked'], ['Accusative -i', 'locked'], ['Genitive', 'locked']] },
+  { n: 'Everyday life', done: 0, total: 6, open: false, topics: [['Numbers and prices', 'locked'], ['At the café', 'locked'], ['Shopping', 'locked'], ['Directions', 'locked'], ['Family', 'locked'], ['Time and days', 'locked']] },
+]
+function viewRoadmap() {
+  const legend = [['done', 'lgDone'], ['learning', 'lgLearning'], ['next', 'lgNext'], ['assumed', 'lgAssumed'], ['locked', 'lgLocked']]
+  return `
+  <div class="page">
+    <div class="page-head"><div class="page-icon" style="${tile('tile-a')};font:700 18px/1 var(--font)">TR</div><h1>${t('turkish')}</h1><div class="sub">${t('roadmapSub')}</div></div>
+    <div class="legend">${legend.map(([s, k]) => `<span><svg class="status"><use href="#s-${s}"/></svg>${t(k)}</span>`).join('')}</div>
+    <section class="panel">
+      <div class="level-head"><h2>A1</h2><div class="bar"><span style="width:62%"></span></div><span class="sub num" style="font-size:12.5px">18 / 29</span></div>
+      ${UNITS.map((u) => `
+        <details class="unit" ${u.open ? 'open' : ''}>
+          <summary><svg class="ico caret" style="width:14px;height:14px"><use href="#i-caret"/></svg><b dir="ltr" style="text-align:start">${u.n}</b><span class="unit-meta num">${u.done} / ${u.total}</span>
+            ${u.done === u.total ? '<svg class="status"><use href="#s-done"/></svg>' : '<span style="width:16px"></span>'}</summary>
+          ${u.topics.map(([n, s]) => `
+            <div class="topic ${s === 'locked' ? 'locked' : ''}"><svg class="status"><use href="#s-${s}"/></svg><span dir="ltr" style="text-align:start">${n}</span>
+              <span class="act">${s === 'next' || s === 'learning' ? `<a class="btn ghost" href="#lesson" style="min-height:28px;font-size:12.5px">${t('learnNow')}</a>` : s === 'locked' ? `<button class="btn ghost" type="button" style="min-height:28px;font-size:12.5px">${t('iKnow')}</button>` : ''}</span></div>`).join('')}
+        </details>`).join('')}
+    </section>
+    <section class="panel"><div class="level-head"><h2>A2</h2><div class="bar"><span style="width:0%"></span></div><span class="sub num" style="font-size:12.5px">0 / 28</span></div></section>
+    <div class="note">${icon('i-pen')}<span>${t('unverified')}</span></div>
+  </div>`
+}
+
+const EXAMPLES = [
+  ['ev<mark>ler</mark>', 'houses', 'evler', 'Tatoeba · native'],
+  ['kitap<mark>lar</mark>', 'books', 'kitaplar', 'Tatoeba · native'],
+  ['ev<mark>de</mark>', 'at home', 'evde', 'Yelda voice'],
+  ['okul<mark>da</mark>', 'at school', 'okulda', 'Yelda voice'],
+]
+const CLIPS = [
+  ['', 'Akşam <mark>evde</mark> ne yapıyorsun?', 'Easy Turkish · Street interview', '0:41'],
+  ['b', 'Bugün <mark>evde</mark> kalıyorum, çok yorgunum.', 'Turkish podcast · Episode 12', '12:07'],
+  ['c', 'Çocuklar <mark>evde</mark> mi?', 'Dizi clip · Season 1', '3:18'],
+]
+function viewLesson() {
+  return `
+  <div class="page" style="max-width:760px">
+    <div class="steps-rail" aria-hidden="true"><span class="done"></span><span class="now"></span><span></span><span></span><span></span></div>
+    <div class="page-head"><span class="eyebrow">${t('lessonEyebrow')}</span><h1 class="lesson-title">${t('lessonTitle')}</h1></div>
+    <p class="prose">${t('lessonBody')}</p>
+    <div class="rule-box" dir="ltr">
+      <div><small>${t('back')}</small><b>-lar · -da</b></div>
+      <div><small>${t('front')}</small><b>-ler · -de</b></div>
+    </div>
+    <section class="panel">
+      <div class="section-title" style="padding:12px 14px;border-bottom:1px solid var(--border)">${t('examples')}</div>
+      <div class="examples">${EXAMPLES.map(([tr, g, say, src]) => `
+        <div class="ex"><button class="play" type="button" data-say="${say}" aria-label="Play ${say}">${icon('i-speaker')}</button>
+          <div><div class="t" dir="ltr" lang="tr">${tr}</div><div class="g">${g}</div></div><span class="src">${src}</span></div>`).join('')}
+      </div>
+    </section>
+    <section style="display:flex;flex-direction:column;gap:12px">
+      <div class="section-title">${t('inWild')} · <span dir="ltr" lang="tr">evde</span><span class="sub">${t('inWildSub')}</span></div>
+      <div class="clips">${CLIPS.map(([c, line, src, ts]) => `
+        <button class="clip" type="button"><div class="thumb ${c}"><span class="pl">${icon('i-playf')}</span><span class="ts num" dir="ltr">${ts}</span></div>
+          <div class="caption" dir="ltr" lang="tr">${line}</div><small>${src}</small></button>`).join('')}
+      </div>
+      <div class="sub" style="font-size:12.5px">${t('clipNote')}</div>
+    </section>
+    <section class="panel shadow-box">
+      <button class="mic" type="button" id="mic" aria-label="${t('shadow')}">${icon('i-mic')}</button>
+      <div class="grow"><b>${t('shadow')}</b> · <span dir="ltr" lang="tr">Akşam evde ne yapıyorsun?</span><div class="sub" style="font-size:13px">${t('shadowSub')}</div></div>
+      <div class="result" id="micResult" aria-live="polite"></div>
+    </section>
+    <div class="lesson-foot"><a class="btn ghost" href="#today">${t('prevStep')}</a><a class="btn primary lg" href="#today">${t('gotIt')}</a></div>
+  </div>`
+}
+
+const FILES = [
+  ['i-file', 'tile-a', 'Turkish Grammar in Practice.pdf', 'Turkish', '412 chunks', 'ready'],
+  ['i-video', 'tile-d', 'Easy Turkish (channel)', 'Turkish', '186 videos · 9,240 lines', 'ready'],
+  ['i-quote', 'tile-b', 'Tatoeba · Turkish sentences', 'Turkish', '750k sentences · 1,141 with audio', 'ready'],
+  ['i-link', 'tile-c', 'BBC Türkçe · daily news', 'Turkish', '38 articles', 'indexing'],
+]
+function viewLibrary() {
+  const src = [['srcFiles', 'srcFilesD', 'i-file', 'tile-a'], ['srcLink', 'srcLinkD', 'i-link', 'tile-c'], ['srcYt', 'srcYtD', 'i-video', 'tile-d'], ['srcFree', 'srcFreeD', 'i-quote', 'tile-b']]
+  const mem = [['mem1', 'mem1d', ['mem1a', 'mem1b']], ['mem2', 'mem2d', ['mem2a', 'mem2b']], ['mem3', 'mem3d', ['mem3a', 'mem3b']]]
+  return `
+  <div class="page">
+    <div class="page-head"><div class="page-icon">${icon('i-lib')}</div><h1>${t('library')}</h1><div class="sub">${t('libSub')}</div></div>
+    <div class="sources">${src.map(([h, d, ic, c]) => `<button class="source" type="button"><span class="row" style="gap:8px"><span class="step-ico" style="${tile(c)};width:26px;height:26px">${icon(ic)}</span><b>${t(h)}</b></span><small>${t(d)}</small></button>`).join('')}</div>
+    <section class="panel table-wrap">
+      <table><thead><tr><th>${t('colName')}</th><th>${t('colPlan')}</th><th>${t('colSize')}</th><th>${t('colStatus')}</th></tr></thead>
+      <tbody>${FILES.map(([ic, c, n, p, s, st]) => `<tr><td><div class="file"><span class="tile" style="${tile(c)}">${icon(ic)}</span><span dir="auto">${n}</span></div></td>
+        <td><span class="chip"><span class="plan-dot" style="width:14px;height:14px;font-size:7px">TR</span>${t('turkish')}</span></td><td class="num sub" dir="ltr" style="text-align:start">${s}</td>
+        <td><span class="chip ${st === 'ready' ? 'ok' : 'warn'}">${t(st)}</span></td></tr>`).join('')}</tbody></table>
+    </section>
+    <section style="display:flex;flex-direction:column;gap:12px">
+      <div class="section-title">${t('memTitle')}<span class="sub">${t('memSub')}</span></div>
+      <div class="mem-grid">${mem.map(([h, d, items], i) => `<div class="panel mem"><span class="row" style="gap:8px"><span class="chip ${['', 'accent', 'ok'][i]}">L${i + 1}</span><b>${t(h)}</b></span><small>${t(d)}</small><ul>${items.map((k) => `<li>${t(k)}</li>`).join('')}</ul></div>`).join('')}</div>
+    </section>
+  </div>`
+}
+
+function viewTalk() {
+  return `
+  <div class="page" style="max-width:720px">
+    <div class="page-head"><div class="page-icon" style="${tile('tile-d')}">${icon('i-chat')}</div><h1>${t('talkTitle')}</h1><div class="sub">${t('talkSub')}</div></div>
+    <div class="chat">
+      <div class="msg tutor" dir="ltr" lang="tr">${t('m1')}</div>
+      <div class="msg me" dir="ltr" lang="tr">${t('m2')}</div>
+      <div class="msg tutor" dir="ltr" lang="tr">${t('m3')}</div>
+      <div class="msg me"><span dir="ltr" lang="tr">${t('m4')}</span><span class="fix" dir="auto">${t('m4fix')}</span></div>
+      <div class="msg tutor" dir="ltr" lang="tr">${t('m5')}</div>
+    </div>
+    <div class="composer"><textarea id="talkInput" rows="2" placeholder="${t('placeholder')}" aria-label="${t('placeholder')}"></textarea>
+      <div class="row"><span class="chip"><span class="num">7</span> / 12</span><span class="grow"></span>
+        <button class="btn ghost icon-btn" type="button" aria-label="Microphone">${icon('i-mic')}</button><button class="btn primary" type="button">${t('send')}</button></div></div>
+  </div>`
+}
+
+const VIEWS = { today: viewToday, learning: viewLearning, roadmap: viewRoadmap, lesson: viewLesson, library: viewLibrary, talk: viewTalk }
+const CRUMBS = { today: ['i-sun', 'today'], learning: ['i-book', 'learning'], roadmap: ['i-lang', 'turkish'], lesson: ['i-lang', 'turkish', 'lessonTitle'], library: ['i-lib', 'library'], talk: ['i-chat', 'talk', 'talkTitle'] }
+
+function render() {
+  const root = document.documentElement
+  root.lang = lang; root.dir = S[lang].dir
+  renderSide()
+  const r = route()
+  const [ic, a, b] = CRUMBS[r]
+  document.getElementById('crumb').innerHTML = `${icon(ic)}<span>${t(a)}</span>${b ? `<span class="sep">/</span><span>${t(b)}</span>` : ''}`
+  const top = document.getElementById('topAction')
+  top.innerHTML = `${icon('i-plus')}<span>${t('newPlan')}</span>`
+  top.dataset.new = ''
+  document.getElementById('view').innerHTML = VIEWS[r]()
+  document.getElementById('protoNote').textContent = t('proto')
+  document.getElementById('app').classList.remove('open')
+  if (modal.open) renderModal()
+}
+
+/* ---------- New plan modal ---------- */
+const modal = { open: false, step: 0, type: 'lang', lang: 'tr', expl: 'ar', mode: 'know', level: 'a1', target: 'A2', minutes: 20, native: true, clips: true, own: false }
+const STEPS = ['stType', 'stLang', 'stLevel', 'stGoal', 'stMat']
+function weeksFor() { const base = { A1: 6, A2: 14, B1: 30, B2: 52 }[modal.target] ?? 14; const done = modal.mode === 'know' ? { a1: 0, a2: 6, b1: 14, b2: 30, c1: 52 }[modal.level] : 0; return Math.max(2, Math.round((base - Math.min(done, base - 2)) * 20 / modal.minutes)) }
+function stepBody() {
+  const s = modal.step
+  if (s === 0) {
+    const types = [['lang', 'tLang', 'tLangD', 'i-lang', 'tile-a', true], ['read', 'tRead', 'tReadD', 'i-read', 'tile-c', false], ['topic', 'tTopic', 'tTopicD', 'i-target', 'tile-b', false], ['prac', 'tPrac', 'tPracD', 'i-check', 'tile-d', false]]
+    return `<h3>${t('npTitle')}</h3><div class="choices">${types.map(([id, h, d, ic, c, on]) => `<button class="choice" type="button" data-pick="type:${id}" aria-pressed="${modal.type === id}" ${on ? '' : 'disabled'}><span class="tile" style="${tile(c)}">${icon(ic)}</span><span><b>${t(h)}</b><small>${t(d)}</small></span></button>`).join('')}</div>`
+  }
+  if (s === 1) {
+    const langs = [['tr', true], ['en', false], ['de', false], ['es', false], ['fr', false], ['ar', false]]
+    return `<h3>${t('learnWhat')}</h3><div class="lang-grid">${langs.map(([id, ok]) => `<button class="choice" type="button" data-pick="lang:${id}" aria-pressed="${modal.lang === id}" style="padding:12px"><span><b>${t('l_' + id)}</b><small>${ok ? t('available') : t('draft')}</small></span></button>`).join('')}</div>
+      <div class="field" style="max-width:280px"><label for="expl">${t('youSpeak')}</label><select id="expl" data-pick-select="expl"><option value="ar" ${modal.expl === 'ar' ? 'selected' : ''}>${t('l_ar')}</option><option value="en" ${modal.expl === 'en' ? 'selected' : ''}>${t('l_en')}</option></select></div>`
+  }
+  if (s === 2) {
+    const modes = [['know', 'knowIt', 'knowItD', 'i-flag', 'tile-c'], ['test', 'testMe', 'testMeD', 'i-check', 'tile-b'], ['new', 'newbie', 'newbieD', 'i-spark', 'tile-a']]
+    const lv = ['a1', 'a2', 'b1', 'b2', 'c1']
+    return `<h3>${t('levelQ')}</h3><div class="choices" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">${modes.map(([id, h, d, ic, c]) => `<button class="choice" type="button" data-pick="mode:${id}" aria-pressed="${modal.mode === id}"><span class="tile" style="${tile(c)}">${icon(ic)}</span><span><b>${t(h)}</b><small>${t(d)}</small></span></button>`).join('')}</div>
+      ${modal.mode === 'know' ? `<div class="levels">${lv.map((l) => `<button class="lvl" type="button" data-pick="level:${l}" aria-pressed="${modal.level === l}"><b>${l.toUpperCase()}</b><small>${t(l)}</small></button>`).join('')}</div>` : ''}`
+  }
+  if (s === 3) {
+    return `<h3>${t('goalQ')}</h3>
+      <div class="field"><label>${t('target')}</label><div class="tabs">${['A1', 'A2', 'B1', 'B2'].map((l) => `<button type="button" data-pick="target:${l}" aria-pressed="${modal.target === l}">${l}</button>`).join('')}</div></div>
+      <div class="field"><label for="mins">${t('perDay')}: <span class="num">${modal.minutes}</span></label><input id="mins" type="range" min="10" max="60" step="5" value="${modal.minutes}" data-range></div>
+      <div class="note">${icon('i-target')}<span>${t('finish')} <b class="num">${weeksFor()}</b> ${t('weeks')}.</span></div>`
+  }
+  const sw = (key, h, d) => `<div class="toggle-row"><div class="grow"><b>${t(h)}</b><small>${t(d)}</small></div><button class="switch" type="button" role="switch" aria-checked="${modal[key]}" data-toggle="${key}" aria-label="${t(h)}"></button></div>`
+  return `<h3>${t('matQ')}</h3><div class="sub" style="margin-top:-8px">${t('matSub')}</div><div>${sw('native', 'mNative', 'mNativeD')}${sw('clips', 'mClips', 'mClipsD')}${sw('own', 'mOwn', 'mOwnD')}</div>`
+}
+function renderModal() {
+  const root = document.getElementById('modalRoot')
+  if (!modal.open) { root.innerHTML = ''; return }
+  const last = modal.step === STEPS.length - 1
+  root.innerHTML = `<div class="scrim" data-close-scrim><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-head"><div><div class="eyebrow">${icon('i-spark')}${t('np')}</div><h2 id="mTitle">${t(STEPS[modal.step])}</h2></div><button class="btn ghost icon-btn" type="button" data-close aria-label="${t('cancel')}">${icon('i-x')}</button></div>
+    <div class="stepper">${STEPS.map((k, i) => `<div class="${i === modal.step ? 'on' : i < modal.step ? 'done' : ''}"><i class="num">${i + 1}</i>${t(k)}</div>`).join('')}</div>
+    <div class="modal-body">${stepBody()}</div>
+    <div class="modal-foot"><button class="btn ghost" type="button" ${modal.step === 0 ? 'data-close' : 'data-back'}>${modal.step === 0 ? t('cancel') : t('prevStep')}</button>
+      <button class="btn primary lg" type="button" ${last ? 'data-create' : 'data-next'}>${last ? t('create') : t('next')}</button></div>
+  </div></div>`
+}
+
+/* ---------- Events ---------- */
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('button, a')
+  if (e.target.matches('[data-close-scrim]')) { modal.open = false; renderModal(); return }
+  if (!el) return
+  if (el.dataset.lang) { lang = el.dataset.lang; try { localStorage.setItem('tm-proto-lang', lang) } catch {}; render(); return }
+  if ('new' in el.dataset) { Object.assign(modal, { open: true, step: 0 }); renderModal(); return }
+  if ('close' in el.dataset) { modal.open = false; renderModal(); return }
+  if ('next' in el.dataset) { modal.step++; renderModal(); return }
+  if ('back' in el.dataset) { modal.step--; renderModal(); return }
+  if ('create' in el.dataset) { modal.open = false; renderModal(); location.hash = 'roadmap'; return }
+  if (el.dataset.pick) { const [k, v] = el.dataset.pick.split(':'); modal[k] = v; renderModal(); return }
+  if (el.dataset.toggle) { const k = el.dataset.toggle; modal[k] = !modal[k]; renderModal(); return }
+  if (el.id === 'menuBtn') { document.getElementById('app').classList.toggle('open'); return }
+  if (el.dataset.say) { speak(el); return }
+  if (el.id === 'mic') { fakeShadow(el); return }
+})
+document.addEventListener('input', (e) => {
+  if (e.target.matches('[data-range]')) { modal.minutes = Number(e.target.value); const v = e.target.value; renderModal(); const r = document.getElementById('mins'); r.focus() }
+})
+document.addEventListener('change', (e) => { if (e.target.dataset.pickSelect) modal[e.target.dataset.pickSelect] = e.target.value })
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.open) { modal.open = false; renderModal() } })
+window.addEventListener('hashchange', render)
+
+function speak(btn) {
+  if (!('speechSynthesis' in window)) return
+  speechSynthesis.cancel()
+  const u = new SpeechSynthesisUtterance(btn.dataset.say)
+  u.lang = 'tr-TR'
+  const v = speechSynthesis.getVoices().find((x) => x.lang.startsWith('tr'))
+  if (v) u.voice = v
+  btn.setAttribute('aria-pressed', 'true')
+  u.onend = u.onerror = () => btn.setAttribute('aria-pressed', 'false')
+  speechSynthesis.speak(u)
+}
+function fakeShadow(btn) {
+  const out = document.getElementById('micResult')
+  if (btn.classList.contains('rec')) return
+  btn.classList.add('rec'); out.textContent = '…'
+  setTimeout(() => {
+    btn.classList.remove('rec')
+    out.innerHTML = `<span class="sub">${t('said')}:</span> <span dir="ltr" lang="tr">akşam evde ne yapıyorsun</span> <span class="chip ok">${t('match')}</span>`
+  }, 1600)
+}
+render()
+</script>
+
+</html>

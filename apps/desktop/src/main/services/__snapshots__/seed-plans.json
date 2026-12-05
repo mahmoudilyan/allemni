@@ -1,0 +1,4599 @@
+{
+  "a2": {
+    "plans": [
+      {
+        "id": "id-0",
+        "name": "Turkish",
+        "customName": null,
+        "archived": false,
+        "subject": "turkish",
+        "language": "tr",
+        "targetLevel": "B1",
+        "minutesPerDay": 30,
+        "explanationLocale": "ar",
+        "startMode": "known",
+        "startLevel": "A1",
+        "nativeLanguage": "ar",
+        "purpose": null,
+        "interests": [
+          "food",
+          "travel"
+        ],
+        "targetDate": null,
+        "progress": {
+          "mastered": 12,
+          "total": 173,
+          "currentLevel": "A1"
+        },
+        "active": false,
+        "guru": {
+          "id": "id-1",
+          "name": "Ahmet",
+          "face": "A",
+          "color": "a",
+          "role": "Turkish language teacher"
+        }
+      },
+      {
+        "id": "id-2",
+        "name": "Turkish",
+        "customName": null,
+        "archived": false,
+        "subject": "turkish",
+        "language": "tr",
+        "targetLevel": "A2",
+        "minutesPerDay": 20,
+        "explanationLocale": "ar",
+        "startMode": "new",
+        "startLevel": null,
+        "nativeLanguage": null,
+        "purpose": null,
+        "interests": [],
+        "targetDate": null,
+        "progress": {
+          "mastered": 12,
+          "total": 116,
+          "currentLevel": "A1"
+        },
+        "active": true,
+        "guru": {
+          "id": "id-1",
+          "name": "Ahmet",
+          "face": "A",
+          "color": "a",
+          "role": "Turkish language teacher"
+        }
+      }
+    ],
+    "roadmap": {
+      "targetLevel": "A2",
+      "levels": [
+        {
+          "level": "A1",
+          "nodes": [
+            {
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "title": {
+                "en": "Turkish alphabet and letter-sound mapping"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "title": {
+                "en": "The eight vowels (front/back, rounded/unrounded)"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "title": {
+                "en": "Yumuşak g (ğ)"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "title": {
+                "en": "Word stress basics"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "title": {
+                "en": "Two-way vowel harmony (e/a)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "title": {
+                "en": "Four-way vowel harmony (ı/i/u/ü)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "title": {
+                "en": "Consonant assimilation (d→t, c→ç)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "title": {
+                "en": "Consonant softening (p→b, ç→c, t→d, k→ğ)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "title": {
+                "en": "Personal pronouns and pro-drop"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.copula-present",
+              "title": {
+                "en": "'To be' — personal endings (-(y)Im, -sIn, -(y)Iz, -sInIz, -lAr)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "title": {
+                "en": "Yes/no questions with mi"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "title": {
+                "en": "Nominal negation with değil"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.demonstratives",
+              "title": {
+                "en": "Demonstratives bu / şu / o and burası / şurası / orası"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-words",
+              "title": {
+                "en": "Question words"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.plural-ler",
+              "title": {
+                "en": "Plural -ler / -lar"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.locative-de",
+              "title": {
+                "en": "Locative case -de / -da / -te / -ta"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.var-yok",
+              "title": {
+                "en": "Existence: var / yok"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.possessive-suffixes",
+              "title": {
+                "en": "Possessive suffixes (-(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.genitive-possessive-compound",
+              "title": {
+                "en": "Genitive + possessive (Ali'nin arabası) and noun compounds (Türk kahvesi)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.postpositions-location",
+              "title": {
+                "en": "Location words (önünde, arkasında, yanında, içinde, üstünde, altında, karşısında)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.present-continuous-iyor",
+              "title": {
+                "en": "Present continuous -(I)yor (positive, negative, question)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.dative-e",
+              "title": {
+                "en": "Dative case -(y)A (to/towards)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.ablative-den",
+              "title": {
+                "en": "Ablative case -den / -dan / -ten / -tan (from)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.accusative-i",
+              "title": {
+                "en": "Accusative case -(y)I (definite object)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.instrumental-ile",
+              "title": {
+                "en": "ile / -(y)lA (with, by)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.infinitive-istemek",
+              "title": {
+                "en": "Infinitive -mAk and 'want to' (istemek)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.imperative-requests",
+              "title": {
+                "en": "Imperative and polite requests (-(y)In, -(y)InIz, lütfen)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.past-di",
+              "title": {
+                "en": "Simple past -DI (witnessed past)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.future-ecek",
+              "title": {
+                "en": "Future -(y)AcAk"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.adjectives-quantity",
+              "title": {
+                "en": "Adjectives, çok/biraz/hiç, and 'bir' as article"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.arabic-loanwords",
+              "title": {
+                "en": "Arabic loanwords you already know (and false friends)"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.numbers",
+              "title": {
+                "en": "Numbers 0–1,000,000 and prices"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.clock-time",
+              "title": {
+                "en": "Telling the time (saat kaç? / saat kaçta?)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.family-people",
+              "title": {
+                "en": "Family and people"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.food-drink",
+              "title": {
+                "en": "Food and drink"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.time-days-months",
+              "title": {
+                "en": "Days, months, time expressions"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.city-places",
+              "title": {
+                "en": "City places and directions"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.countries-jobs",
+              "title": {
+                "en": "Countries, nationalities, languages, jobs"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.home-rooms",
+              "title": {
+                "en": "Home, rooms, furniture"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.daily-verbs",
+              "title": {
+                "en": "High-frequency daily verbs"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.shopping-clothes-colors",
+              "title": {
+                "en": "Shopping, clothes, colours, basic adjectives"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.transport",
+              "title": {
+                "en": "Transport"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.body-health",
+              "title": {
+                "en": "Body and basic health"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.greetings-politeness",
+              "title": {
+                "en": "Greetings, thanks, apologies"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.introductions",
+              "title": {
+                "en": "Introducing yourself"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.cafe-restaurant",
+              "title": {
+                "en": "At the café / restaurant"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.shopping-market",
+              "title": {
+                "en": "Shopping and the pazar"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.directions-transport",
+              "title": {
+                "en": "Asking the way and using transport"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.communication-repair",
+              "title": {
+                "en": "Communication repair (when you don't understand)"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.pharmacy-emergency",
+              "title": {
+                "en": "Pharmacy, doctor, emergencies"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.culture.courtesy-formulas",
+              "title": {
+                "en": "Situational courtesy formulas"
+              },
+              "type": "culture",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.listening-slow-speech",
+              "title": {
+                "en": "Listening: follow slow, clear speech on familiar topics"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.reading-short-texts",
+              "title": {
+                "en": "Reading: signs, menus, notices and short messages"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.spoken-interaction",
+              "title": {
+                "en": "Speaking (interaction): simple Q&A on familiar topics"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.transactions",
+              "title": {
+                "en": "Speaking (transactions): buy things and get services"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.spoken-production",
+              "title": {
+                "en": "Speaking (production): describe yourself and where you live"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.writing-forms-messages",
+              "title": {
+                "en": "Writing: forms and short personal messages"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            }
+          ]
+        },
+        {
+          "level": "A2",
+          "nodes": [
+            {
+              "nodeId": "tr.a2.pronunciation.consonant-alternation",
+              "title": {
+                "en": "Consonant softening and suffix assimilation"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.pronunciation.soft-g-long-vowels",
+              "title": {
+                "en": "Yumuşak ğ, vowel length and circumflex (â)"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.pronunciation.stress-and-intonation",
+              "title": {
+                "en": "Word stress exceptions and question intonation"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.imperative",
+              "title": {
+                "en": "Imperative (emir kipi): plain and polite"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.optative-let-us",
+              "title": {
+                "en": "Optative (istek kipi): 'let me / let's / shall I?'"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.adjective-suffixes",
+              "title": {
+                "en": "Adjective/noun-forming suffixes -lI, -sIz, -CI, -lIk"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.instrumental-ile",
+              "title": {
+                "en": "Instrumental/comitative ile and -(y)lA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.past-definite-di",
+              "title": {
+                "en": "Definite past -DI (full paradigm) and past copula -(y)DI"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.future-acak",
+              "title": {
+                "en": "Future tense -(y)AcAk"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.past-reported-mis",
+              "title": {
+                "en": "Reported/inferential past -mIş"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.intensive-adjectives",
+              "title": {
+                "en": "Intensive (reduplicated) adjectives"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.diminutives",
+              "title": {
+                "en": "Diminutive suffixes -CIk and -CAğIz"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.direct-speech",
+              "title": {
+                "en": "Direct speech with dedi / dedi ki"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.conjunctions",
+              "title": {
+                "en": "Basic connectors: ve, ama, çünkü, ya da, hem...hem, ne...ne, de/da, bu yüzden"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.aorist-genis-zaman",
+              "title": {
+                "en": "Aorist (geniş zaman) -(A/I)r and negative -mAz"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.progressive-makta",
+              "title": {
+                "en": "Formal continuous -mAktA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.generalizing-dir",
+              "title": {
+                "en": "-DIr: formal statement and probability"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ability-abil",
+              "title": {
+                "en": "Ability and permission -(y)Abil / inability -(y)AmA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.converbs-ip-madan",
+              "title": {
+                "en": "Converbs -(y)Ip 'and then' and -mAdAn 'without/before'"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.arabic-loanwords",
+              "title": {
+                "en": "Arabic loanwords: shortcuts and false friends"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.travel-transport",
+              "title": {
+                "en": "Travel and transport"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.weather-nature",
+              "title": {
+                "en": "Weather, seasons and nature"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.health-body",
+              "title": {
+                "en": "Health, body and symptoms"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.shopping-clothes",
+              "title": {
+                "en": "Shopping, clothes and payment"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.food-cooking",
+              "title": {
+                "en": "Food, taste and cooking"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.home-renting",
+              "title": {
+                "en": "Home and renting in Türkiye"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.work-office",
+              "title": {
+                "en": "Work, jobs and remote work"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.free-time",
+              "title": {
+                "en": "Free time and hobbies"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.feelings-character",
+              "title": {
+                "en": "Feelings and character"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.time-sequence",
+              "title": {
+                "en": "Time expressions and sequencers"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.city-services",
+              "title": {
+                "en": "City services and paperwork in Türkiye"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.media-tech",
+              "title": {
+                "en": "News, media and technology"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.doctor-pharmacy",
+              "title": {
+                "en": "At the pharmacy and clinic"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.market-shopping",
+              "title": {
+                "en": "Pazar and shop phrases"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.restaurant",
+              "title": {
+                "en": "Restaurant and café"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.transport",
+              "title": {
+                "en": "Getting around: bus, metro, taxi, intercity"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.phone-messages",
+              "title": {
+                "en": "Phone calls and messages"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.invitations-plans",
+              "title": {
+                "en": "Invitations and making plans"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.social-formulas",
+              "title": {
+                "en": "Social formulas (hazır kalıplar)"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.home-repairs",
+              "title": {
+                "en": "Landlord and home problems"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.communication-repair",
+              "title": {
+                "en": "Checking understanding and asking for help"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.culture.everyday-customs",
+              "title": {
+                "en": "Everyday customs: hospitality, address terms, bayram"
+              },
+              "type": "culture",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.comparative-superlative",
+              "title": {
+                "en": "Comparatives and superlatives (daha, -DAn daha, en)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.gibi-kadar",
+              "title": {
+                "en": "Postpositions gibi and kadar (like, as...as, until)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ki-daki",
+              "title": {
+                "en": "Adjectival -DAki / -ki and pronominal -ki (evdeki, benimki)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ordinals-distributives",
+              "title": {
+                "en": "Ordinal and distributive numbers (-(I)ncI, -(ş)Ar)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.participle-an",
+              "title": {
+                "en": "Subject participle -(y)An (gelen adam, çalışan kadın)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.listening-announcements",
+              "title": {
+                "en": "Understand announcements, forecasts and directions"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.listening-conversations",
+              "title": {
+                "en": "Follow the topic of slow everyday conversations"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.reading-everyday-texts",
+              "title": {
+                "en": "Find information in menus, ads, timetables and notices"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.reading-messages-stories",
+              "title": {
+                "en": "Read short personal messages, emails and simple stories"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.speaking-describe-life",
+              "title": {
+                "en": "Describe routine, people, job and past experiences"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.speaking-plans-arrangements",
+              "title": {
+                "en": "Make plans, suggestions and arrangements"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.transactions-goods-services",
+              "title": {
+                "en": "Handle shopping, eating out, transport and pharmacy"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.social-exchanges",
+              "title": {
+                "en": "Short social exchanges and polite small talk"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.online-interaction",
+              "title": {
+                "en": "Basic online interaction and messaging"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.writing-notes-messages",
+              "title": {
+                "en": "Write short notes and messages"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.writing-connected-text",
+              "title": {
+                "en": "Write a short connected account or personal email"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.mediation-relay",
+              "title": {
+                "en": "Relay simple Turkish information (to Arabic/English)"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            }
+          ]
+        }
+      ]
+    },
+    "progress": {
+      "pace": {
+        "status": "no_deadline",
+        "requiredPerWeek": null,
+        "actualPerWeek": 3,
+        "remaining": 104,
+        "projectedFinish": "2027-07-13T01:00:00.000Z"
+      },
+      "mastered": 12,
+      "inGoal": 116,
+      "achievements": [],
+      "newlyUnlocked": []
+    },
+    "session": {
+      "id": "id-3",
+      "totalMinutes": 19.75,
+      "goalMinutes": 20,
+      "empty": null,
+      "steps": [
+        {
+          "kind": "reviews",
+          "minutes": 9.25,
+          "cards": [
+            {
+              "cardId": "id-4",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "ev → evler",
+              "gloss": {
+                "en": "house → houses"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-5",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "cami",
+              "gloss": {
+                "en": "mosque (c = j, from Arabic جامع)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-6",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "kız / kiz",
+              "gloss": {
+                "en": "girl / (non-word) — ı vs i"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-7",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Suriyeliyim.",
+              "gloss": {
+                "en": "I am Syrian."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-8",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "okul → okullar",
+              "gloss": {
+                "en": "school → schools"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-9",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Öğrenci misin?",
+              "gloss": {
+                "en": "Are you a student?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-10",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "kitap → kitabım",
+              "gloss": {
+                "en": "book → my book"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-11",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "kız mı? / ev mi? / okul mu? / göz mü?",
+              "gloss": {
+                "en": "a girl? / a house? / a school? / an eye?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-12",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "Ben Mahmut.",
+              "gloss": {
+                "en": "I'm Mahmut."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-13",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "kitap → kitaplar",
+              "gloss": {
+                "en": "book → books (Arabic كتاب, Turkish harmony)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-14",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "kitap → kitaplar → kitaplarım",
+              "gloss": {
+                "en": "book → books → my books (stress moves right)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-15",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Türk değilim, Suriyeliyim.",
+              "gloss": {
+                "en": "I'm not Turkish, I'm Syrian."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-16",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "dağ",
+              "gloss": {
+                "en": "mountain (daa)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-17",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "parkta",
+              "gloss": {
+                "en": "in the park"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-18",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "Siz nasılsınız?",
+              "gloss": {
+                "en": "How are you? (polite)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-19",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Yorgunsun.",
+              "gloss": {
+                "en": "You are tired."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-20",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "çay",
+              "gloss": {
+                "en": "tea"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-21",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Bu kahve değil, çay.",
+              "gloss": {
+                "en": "This isn't coffee, it's tea."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-22",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "ağaç → ağacı",
+              "gloss": {
+                "en": "tree → its tree / the tree (acc.)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-23",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "değil",
+              "gloss": {
+                "en": "not (deyil)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-24",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "Ankara",
+              "gloss": {
+                "en": "Ankara (stress on AN)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-25",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "Türk'üm",
+              "gloss": {
+                "en": "I am Turkish"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-26",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "şeker",
+              "gloss": {
+                "en": "sugar"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-27",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "göz / güz",
+              "gloss": {
+                "en": "eye / autumn — ö vs ü"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-28",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "çocuk → çocuğum",
+              "gloss": {
+                "en": "child → my child"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-29",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "doktorum",
+              "gloss": {
+                "en": "I am a doctor"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-30",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "ılık / ilik",
+              "gloss": {
+                "en": "lukewarm / buttonhole (ı vs i)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-31",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "O öğrenci.",
+              "gloss": {
+                "en": "He/She is a student."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-32",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "Geliyor musun?",
+              "gloss": {
+                "en": "Are you coming? (no stress on musun)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-33",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Öğretmeniz.",
+              "gloss": {
+                "en": "We are teachers."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-34",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "Türkiye'den",
+              "gloss": {
+                "en": "from Türkiye"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-35",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Bu çay mı?",
+              "gloss": {
+                "en": "Is this tea?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-36",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "sol / söl",
+              "gloss": {
+                "en": "left / (non-word) — o vs ö"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-37",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "kitapçı",
+              "gloss": {
+                "en": "bookseller"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-38",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "öğretmen",
+              "gloss": {
+                "en": "teacher (öö-retmen)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-39",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Türk müsünüz?",
+              "gloss": {
+                "en": "Are you Turkish? (polite)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-40",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Hasta değil misin?",
+              "gloss": {
+                "en": "Aren't you ill?"
+              },
+              "audio": true,
+              "mode": "recall"
+            }
+          ]
+        },
+        {
+          "kind": "new",
+          "minutes": 7.5,
+          "nodes": [
+            {
+              "nodeId": "tr.a1.grammar.demonstratives",
+              "title": {
+                "en": "Demonstratives bu / şu / o and burası / şurası / orası"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "bu (this, near), şu (that, pointed at), o (that, far); place forms burada/şurada/orada (here/there) and burası (this place).",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "What is this?"
+                  },
+                  "target": "Bu ne?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "Whose is that book?"
+                  },
+                  "target": "Şu kitap kimin?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "The toilet is over there."
+                  },
+                  "target": "Tuvalet orada."
+                }
+              ],
+              "items": []
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-words",
+              "title": {
+                "en": "Question words"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "ne, kim, nerede, nereden, nereye, nasıl, kaç, ne zaman, neden/niçin, hangi; they sit right before the verb or predicate and never combine with mi.",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "What's your name?"
+                  },
+                  "target": "Adın ne?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "Where are you from?"
+                  },
+                  "target": "Nerelisin?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "How old are you?"
+                  },
+                  "target": "Kaç yaşındasın?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "When are you coming?"
+                  },
+                  "target": "Ne zaman geliyorsun?"
+                }
+              ],
+              "items": []
+            },
+            {
+              "nodeId": "tr.a1.grammar.plural-ler",
+              "title": {
+                "en": "Plural -ler / -lar"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "Add -lEr for plural; it is NOT used after numbers or quantity words (iki kitap, çok insan).",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "friends"
+                  },
+                  "target": "arkadaşlar"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "three apples (no plural suffix)"
+                  },
+                  "target": "üç elma"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "The children are at school."
+                  },
+                  "target": "Çocuklar okulda."
+                }
+              ],
+              "items": []
+            }
+          ]
+        },
+        {
+          "kind": "talk",
+          "minutes": 3,
+          "nodes": [
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "title": {
+                "en": "Two-way vowel harmony (e/a)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "title": {
+                "en": "Four-way vowel harmony (ı/i/u/ü)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "title": {
+                "en": "Consonant assimilation (d→t, c→ç)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "title": {
+                "en": "Consonant softening (p→b, ç→c, t→d, k→ğ)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "title": {
+                "en": "Personal pronouns and pro-drop"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.copula-present",
+              "title": {
+                "en": "'To be' — personal endings (-(y)Im, -sIn, -(y)Iz, -sInIz, -lAr)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "title": {
+                "en": "Yes/no questions with mi"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "title": {
+                "en": "Nominal negation with değil"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "b1": {
+    "plans": [
+      {
+        "id": "id-0",
+        "name": "Turkish",
+        "customName": null,
+        "archived": false,
+        "subject": "turkish",
+        "language": "tr",
+        "targetLevel": "B1",
+        "minutesPerDay": 30,
+        "explanationLocale": "ar",
+        "startMode": "known",
+        "startLevel": "A1",
+        "nativeLanguage": "ar",
+        "purpose": null,
+        "interests": [
+          "food",
+          "travel"
+        ],
+        "targetDate": null,
+        "progress": {
+          "mastered": 12,
+          "total": 173,
+          "currentLevel": "A1"
+        },
+        "active": true,
+        "guru": {
+          "id": "id-1",
+          "name": "Ahmet",
+          "face": "A",
+          "color": "a",
+          "role": "Turkish language teacher"
+        }
+      },
+      {
+        "id": "id-2",
+        "name": "Turkish",
+        "customName": null,
+        "archived": false,
+        "subject": "turkish",
+        "language": "tr",
+        "targetLevel": "A2",
+        "minutesPerDay": 20,
+        "explanationLocale": "ar",
+        "startMode": "new",
+        "startLevel": null,
+        "nativeLanguage": null,
+        "purpose": null,
+        "interests": [],
+        "targetDate": null,
+        "progress": {
+          "mastered": 12,
+          "total": 116,
+          "currentLevel": "A1"
+        },
+        "active": false,
+        "guru": {
+          "id": "id-1",
+          "name": "Ahmet",
+          "face": "A",
+          "color": "a",
+          "role": "Turkish language teacher"
+        }
+      }
+    ],
+    "roadmap": {
+      "targetLevel": "B1",
+      "levels": [
+        {
+          "level": "A1",
+          "nodes": [
+            {
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "title": {
+                "en": "Turkish alphabet and letter-sound mapping"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "title": {
+                "en": "The eight vowels (front/back, rounded/unrounded)"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "title": {
+                "en": "Yumuşak g (ğ)"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "title": {
+                "en": "Word stress basics"
+              },
+              "type": "pronunciation",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "title": {
+                "en": "Two-way vowel harmony (e/a)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "title": {
+                "en": "Four-way vowel harmony (ı/i/u/ü)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "title": {
+                "en": "Consonant assimilation (d→t, c→ç)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "title": {
+                "en": "Consonant softening (p→b, ç→c, t→d, k→ğ)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "title": {
+                "en": "Personal pronouns and pro-drop"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.copula-present",
+              "title": {
+                "en": "'To be' — personal endings (-(y)Im, -sIn, -(y)Iz, -sInIz, -lAr)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "title": {
+                "en": "Yes/no questions with mi"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "title": {
+                "en": "Nominal negation with değil"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "mastered",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.demonstratives",
+              "title": {
+                "en": "Demonstratives bu / şu / o and burası / şurası / orası"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-words",
+              "title": {
+                "en": "Question words"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.plural-ler",
+              "title": {
+                "en": "Plural -ler / -lar"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.locative-de",
+              "title": {
+                "en": "Locative case -de / -da / -te / -ta"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.var-yok",
+              "title": {
+                "en": "Existence: var / yok"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.possessive-suffixes",
+              "title": {
+                "en": "Possessive suffixes (-(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.genitive-possessive-compound",
+              "title": {
+                "en": "Genitive + possessive (Ali'nin arabası) and noun compounds (Türk kahvesi)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.postpositions-location",
+              "title": {
+                "en": "Location words (önünde, arkasında, yanında, içinde, üstünde, altında, karşısında)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.present-continuous-iyor",
+              "title": {
+                "en": "Present continuous -(I)yor (positive, negative, question)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.dative-e",
+              "title": {
+                "en": "Dative case -(y)A (to/towards)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.ablative-den",
+              "title": {
+                "en": "Ablative case -den / -dan / -ten / -tan (from)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.accusative-i",
+              "title": {
+                "en": "Accusative case -(y)I (definite object)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.instrumental-ile",
+              "title": {
+                "en": "ile / -(y)lA (with, by)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.infinitive-istemek",
+              "title": {
+                "en": "Infinitive -mAk and 'want to' (istemek)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.imperative-requests",
+              "title": {
+                "en": "Imperative and polite requests (-(y)In, -(y)InIz, lütfen)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.past-di",
+              "title": {
+                "en": "Simple past -DI (witnessed past)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.future-ecek",
+              "title": {
+                "en": "Future -(y)AcAk"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.adjectives-quantity",
+              "title": {
+                "en": "Adjectives, çok/biraz/hiç, and 'bir' as article"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.arabic-loanwords",
+              "title": {
+                "en": "Arabic loanwords you already know (and false friends)"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.numbers",
+              "title": {
+                "en": "Numbers 0–1,000,000 and prices"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.grammar.clock-time",
+              "title": {
+                "en": "Telling the time (saat kaç? / saat kaçta?)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.family-people",
+              "title": {
+                "en": "Family and people"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.food-drink",
+              "title": {
+                "en": "Food and drink"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.time-days-months",
+              "title": {
+                "en": "Days, months, time expressions"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.city-places",
+              "title": {
+                "en": "City places and directions"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.countries-jobs",
+              "title": {
+                "en": "Countries, nationalities, languages, jobs"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.home-rooms",
+              "title": {
+                "en": "Home, rooms, furniture"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.daily-verbs",
+              "title": {
+                "en": "High-frequency daily verbs"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.shopping-clothes-colors",
+              "title": {
+                "en": "Shopping, clothes, colours, basic adjectives"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.transport",
+              "title": {
+                "en": "Transport"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.vocab_set.body-health",
+              "title": {
+                "en": "Body and basic health"
+              },
+              "type": "vocab_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.greetings-politeness",
+              "title": {
+                "en": "Greetings, thanks, apologies"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.introductions",
+              "title": {
+                "en": "Introducing yourself"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.cafe-restaurant",
+              "title": {
+                "en": "At the café / restaurant"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.shopping-market",
+              "title": {
+                "en": "Shopping and the pazar"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.directions-transport",
+              "title": {
+                "en": "Asking the way and using transport"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.communication-repair",
+              "title": {
+                "en": "Communication repair (when you don't understand)"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.phrase_set.pharmacy-emergency",
+              "title": {
+                "en": "Pharmacy, doctor, emergencies"
+              },
+              "type": "phrase_set",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.culture.courtesy-formulas",
+              "title": {
+                "en": "Situational courtesy formulas"
+              },
+              "type": "culture",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.listening-slow-speech",
+              "title": {
+                "en": "Listening: follow slow, clear speech on familiar topics"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.reading-short-texts",
+              "title": {
+                "en": "Reading: signs, menus, notices and short messages"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.spoken-interaction",
+              "title": {
+                "en": "Speaking (interaction): simple Q&A on familiar topics"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.transactions",
+              "title": {
+                "en": "Speaking (transactions): buy things and get services"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.spoken-production",
+              "title": {
+                "en": "Speaking (production): describe yourself and where you live"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a1.can_do.writing-forms-messages",
+              "title": {
+                "en": "Writing: forms and short personal messages"
+              },
+              "type": "can_do",
+              "level": "A1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            }
+          ]
+        },
+        {
+          "level": "A2",
+          "nodes": [
+            {
+              "nodeId": "tr.a2.pronunciation.consonant-alternation",
+              "title": {
+                "en": "Consonant softening and suffix assimilation"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.pronunciation.soft-g-long-vowels",
+              "title": {
+                "en": "Yumuşak ğ, vowel length and circumflex (â)"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.pronunciation.stress-and-intonation",
+              "title": {
+                "en": "Word stress exceptions and question intonation"
+              },
+              "type": "pronunciation",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.imperative",
+              "title": {
+                "en": "Imperative (emir kipi): plain and polite"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.optative-let-us",
+              "title": {
+                "en": "Optative (istek kipi): 'let me / let's / shall I?'"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.adjective-suffixes",
+              "title": {
+                "en": "Adjective/noun-forming suffixes -lI, -sIz, -CI, -lIk"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.instrumental-ile",
+              "title": {
+                "en": "Instrumental/comitative ile and -(y)lA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.past-definite-di",
+              "title": {
+                "en": "Definite past -DI (full paradigm) and past copula -(y)DI"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.future-acak",
+              "title": {
+                "en": "Future tense -(y)AcAk"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.past-reported-mis",
+              "title": {
+                "en": "Reported/inferential past -mIş"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.intensive-adjectives",
+              "title": {
+                "en": "Intensive (reduplicated) adjectives"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.diminutives",
+              "title": {
+                "en": "Diminutive suffixes -CIk and -CAğIz"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.direct-speech",
+              "title": {
+                "en": "Direct speech with dedi / dedi ki"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.conjunctions",
+              "title": {
+                "en": "Basic connectors: ve, ama, çünkü, ya da, hem...hem, ne...ne, de/da, bu yüzden"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.aorist-genis-zaman",
+              "title": {
+                "en": "Aorist (geniş zaman) -(A/I)r and negative -mAz"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.progressive-makta",
+              "title": {
+                "en": "Formal continuous -mAktA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.generalizing-dir",
+              "title": {
+                "en": "-DIr: formal statement and probability"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "available",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ability-abil",
+              "title": {
+                "en": "Ability and permission -(y)Abil / inability -(y)AmA"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.converbs-ip-madan",
+              "title": {
+                "en": "Converbs -(y)Ip 'and then' and -mAdAn 'without/before'"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.arabic-loanwords",
+              "title": {
+                "en": "Arabic loanwords: shortcuts and false friends"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.travel-transport",
+              "title": {
+                "en": "Travel and transport"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.weather-nature",
+              "title": {
+                "en": "Weather, seasons and nature"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.health-body",
+              "title": {
+                "en": "Health, body and symptoms"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.shopping-clothes",
+              "title": {
+                "en": "Shopping, clothes and payment"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.food-cooking",
+              "title": {
+                "en": "Food, taste and cooking"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.home-renting",
+              "title": {
+                "en": "Home and renting in Türkiye"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.work-office",
+              "title": {
+                "en": "Work, jobs and remote work"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.free-time",
+              "title": {
+                "en": "Free time and hobbies"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.feelings-character",
+              "title": {
+                "en": "Feelings and character"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.time-sequence",
+              "title": {
+                "en": "Time expressions and sequencers"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.city-services",
+              "title": {
+                "en": "City services and paperwork in Türkiye"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.vocab_set.media-tech",
+              "title": {
+                "en": "News, media and technology"
+              },
+              "type": "vocab_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.doctor-pharmacy",
+              "title": {
+                "en": "At the pharmacy and clinic"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.market-shopping",
+              "title": {
+                "en": "Pazar and shop phrases"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.restaurant",
+              "title": {
+                "en": "Restaurant and café"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.transport",
+              "title": {
+                "en": "Getting around: bus, metro, taxi, intercity"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.phone-messages",
+              "title": {
+                "en": "Phone calls and messages"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.invitations-plans",
+              "title": {
+                "en": "Invitations and making plans"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.social-formulas",
+              "title": {
+                "en": "Social formulas (hazır kalıplar)"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.home-repairs",
+              "title": {
+                "en": "Landlord and home problems"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.phrase_set.communication-repair",
+              "title": {
+                "en": "Checking understanding and asking for help"
+              },
+              "type": "phrase_set",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.culture.everyday-customs",
+              "title": {
+                "en": "Everyday customs: hospitality, address terms, bayram"
+              },
+              "type": "culture",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.comparative-superlative",
+              "title": {
+                "en": "Comparatives and superlatives (daha, -DAn daha, en)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.gibi-kadar",
+              "title": {
+                "en": "Postpositions gibi and kadar (like, as...as, until)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ki-daki",
+              "title": {
+                "en": "Adjectival -DAki / -ki and pronominal -ki (evdeki, benimki)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.ordinals-distributives",
+              "title": {
+                "en": "Ordinal and distributive numbers (-(I)ncI, -(ş)Ar)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.grammar.participle-an",
+              "title": {
+                "en": "Subject participle -(y)An (gelen adam, çalışan kadın)"
+              },
+              "type": "grammar",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.listening-announcements",
+              "title": {
+                "en": "Understand announcements, forecasts and directions"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.listening-conversations",
+              "title": {
+                "en": "Follow the topic of slow everyday conversations"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.reading-everyday-texts",
+              "title": {
+                "en": "Find information in menus, ads, timetables and notices"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.reading-messages-stories",
+              "title": {
+                "en": "Read short personal messages, emails and simple stories"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.speaking-describe-life",
+              "title": {
+                "en": "Describe routine, people, job and past experiences"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.speaking-plans-arrangements",
+              "title": {
+                "en": "Make plans, suggestions and arrangements"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.transactions-goods-services",
+              "title": {
+                "en": "Handle shopping, eating out, transport and pharmacy"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.social-exchanges",
+              "title": {
+                "en": "Short social exchanges and polite small talk"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.online-interaction",
+              "title": {
+                "en": "Basic online interaction and messaging"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.writing-notes-messages",
+              "title": {
+                "en": "Write short notes and messages"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.writing-connected-text",
+              "title": {
+                "en": "Write a short connected account or personal email"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.a2.can_do.mediation-relay",
+              "title": {
+                "en": "Relay simple Turkish information (to Arabic/English)"
+              },
+              "type": "can_do",
+              "level": "A2",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            }
+          ]
+        },
+        {
+          "level": "B1",
+          "nodes": [
+            {
+              "nodeId": "tr.b1.grammar.converb-yarak",
+              "title": {
+                "en": "Manner converb -(y)ArAk"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.converb-reduplicated-ya-ya",
+              "title": {
+                "en": "Repeated converb -(y)A -(y)A"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.past-continuous-iyordu",
+              "title": {
+                "en": "Past continuous -(I)yordu"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.converb-yken",
+              "title": {
+                "en": "'While/when' converb -(y)ken"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.verbal-noun-mak-ma",
+              "title": {
+                "en": "Verbal nouns -mAk and -mA"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.ma-possessive-indirect-command",
+              "title": {
+                "en": "-mA + possessive and reported requests"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.verbal-noun-yis",
+              "title": {
+                "en": "Verbal noun -(y)Iş"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.necessity-mali-gerek-lazim",
+              "title": {
+                "en": "Necessity: -mAlI, gerek, lazım, zorunda"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.necessity-negative",
+              "title": {
+                "en": "Negative necessity"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.necessity-past-maliydi",
+              "title": {
+                "en": "Past necessity -mAlIydI / gerekiyordu"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.purpose-mak-icin-uzere",
+              "title": {
+                "en": "Purpose: -mAk için, -mAsI için, -mAk üzere"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.concession-ragmen-maktansa",
+              "title": {
+                "en": "Concession and preference: rağmen, -mAktAnsA"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.wish-mood-sa",
+              "title": {
+                "en": "Wish/optative mood -sA (keşke, -sA mI)"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.wish-past-saydi",
+              "title": {
+                "en": "Past wish -sAydI"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.converb-ince-ir-maz",
+              "title": {
+                "en": "'When/as soon as': -(y)IncA, -(I/A)r -mAz"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.conditional-sa",
+              "title": {
+                "en": "Conditional: -(I)rsA, varsa, -sA"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.conditional-past-counterfactual",
+              "title": {
+                "en": "Past counterfactual -sAydI ... -(I)rdI"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.connectors-linking",
+              "title": {
+                "en": "Linking words for connected discourse"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.pronunciation.long-vowels-loanwords",
+              "title": {
+                "en": "Long vowels and ^ in Arabic loanwords"
+              },
+              "type": "pronunciation",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.new-life-housing-bureaucracy",
+              "title": {
+                "en": "New life: housing and paperwork"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.work-world",
+              "title": {
+                "en": "Work and the job market"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.health-body-clinic",
+              "title": {
+                "en": "Health, symptoms and the clinic"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.education-learning",
+              "title": {
+                "en": "Education and learning"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.feelings-dreams",
+              "title": {
+                "en": "Feelings, hopes and dreams"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.culture-media-opinion",
+              "title": {
+                "en": "Culture, media and current events"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.travel-problems",
+              "title": {
+                "en": "Travel and things going wrong"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.arabic-false-friends",
+              "title": {
+                "en": "Arabic loanwords: false friends"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.vocab_set.idioms-proverbs",
+              "title": {
+                "en": "Common idioms (deyimler)"
+              },
+              "type": "vocab_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.opinions-agreeing",
+              "title": {
+                "en": "Giving opinions, agreeing, disagreeing"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.problems-complaints",
+              "title": {
+                "en": "Explaining problems and complaining politely"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.social-formulas",
+              "title": {
+                "en": "Social formulas for life events"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.storytelling-fillers",
+              "title": {
+                "en": "Storytelling and conversation management"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.workplace-messages",
+              "title": {
+                "en": "Workplace emails and messages"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.phrase_set.advice-suggestions",
+              "title": {
+                "en": "Advice, suggestions and plans"
+              },
+              "type": "phrase_set",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.culture.everyday-etiquette-bureaucracy",
+              "title": {
+                "en": "Etiquette and everyday systems"
+              },
+              "type": "culture",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.culture.stories-and-media",
+              "title": {
+                "en": "Turkish stories, folk tales and dizi"
+              },
+              "type": "culture",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.participle-dik-acak",
+              "title": {
+                "en": "Object participles -DIk / -AcAk + possessive (okuduğum kitap)"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.since-digindan-beri-yali",
+              "title": {
+                "en": "'Since': -DIğIndAn beri, -(y)AlI"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.adverbial-clauses-dik",
+              "title": {
+                "en": "Adverbial clauses built on -DIk/-mA: -DIğI zaman, -DIktAn sonra, -mAdAn önce, -DIğI için"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.passive-voice",
+              "title": {
+                "en": "Passive voice -(I)l / -(I)n"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.causative-voice",
+              "title": {
+                "en": "Causative voice -DIr / -t / -Ir / -Ar"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.grammar.reflexive-reciprocal",
+              "title": {
+                "en": "Reflexive and reciprocal: kendi, -(I)n, -(I)ş, birbiri"
+              },
+              "type": "grammar",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.pronunciation.intonation-complex-sentences",
+              "title": {
+                "en": "Intonation in clause chains"
+              },
+              "type": "pronunciation",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.listening.main-points-familiar-topics",
+              "title": {
+                "en": "Understand main points of clear speech"
+              },
+              "type": "listening",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.listening.media-news-announcements",
+              "title": {
+                "en": "Follow radio/TV news and announcements"
+              },
+              "type": "listening",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.reading.factual-texts",
+              "title": {
+                "en": "Read straightforward factual texts"
+              },
+              "type": "reading",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.reading.narratives-opinion",
+              "title": {
+                "en": "Read stories, letters and opinion pieces"
+              },
+              "type": "reading",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.speaking.narrate-experiences",
+              "title": {
+                "en": "Narrate experiences and describe feelings"
+              },
+              "type": "speaking",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.speaking.give-reasons-short-presentation",
+              "title": {
+                "en": "Give reasons and a short prepared talk"
+              },
+              "type": "speaking",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.everyday-interaction-services",
+              "title": {
+                "en": "Handle less routine service situations"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.conversation-familiar-topics",
+              "title": {
+                "en": "Enter unprepared conversations"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.discuss-films-books-abstract",
+              "title": {
+                "en": "Discuss films, books and cultural topics"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.goal-oriented-cooperation",
+              "title": {
+                "en": "Plan and decide together"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.writing.connected-text-experience",
+              "title": {
+                "en": "Write connected texts and short reports"
+              },
+              "type": "writing",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.writing.opinion-paragraph",
+              "title": {
+                "en": "Write a short opinion text"
+              },
+              "type": "writing",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.written-correspondence",
+              "title": {
+                "en": "Write personal and semi-formal messages"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            },
+            {
+              "nodeId": "tr.b1.can_do.mediation-relay-summarise",
+              "title": {
+                "en": "Relay and summarise information"
+              },
+              "type": "can_do",
+              "level": "B1",
+              "verified": false,
+              "status": "locked",
+              "clips": 0
+            }
+          ]
+        }
+      ]
+    },
+    "progress": {
+      "pace": {
+        "status": "no_deadline",
+        "requiredPerWeek": null,
+        "actualPerWeek": 3,
+        "remaining": 161,
+        "projectedFinish": "2027-11-23T01:00:00.000Z"
+      },
+      "mastered": 12,
+      "inGoal": 173,
+      "achievements": [],
+      "newlyUnlocked": []
+    },
+    "session": {
+      "id": "id-41",
+      "totalMinutes": 23.75,
+      "goalMinutes": 30,
+      "empty": null,
+      "steps": [
+        {
+          "kind": "reviews",
+          "minutes": 9.25,
+          "cards": [
+            {
+              "cardId": "id-9",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Öğrenci misin?",
+              "gloss": {
+                "en": "Are you a student?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-16",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "dağ",
+              "gloss": {
+                "en": "mountain (daa)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-6",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "kız / kiz",
+              "gloss": {
+                "en": "girl / (non-word) — ı vs i"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-17",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "parkta",
+              "gloss": {
+                "en": "in the park"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-27",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "göz / güz",
+              "gloss": {
+                "en": "eye / autumn — ö vs ü"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-4",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "ev → evler",
+              "gloss": {
+                "en": "house → houses"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-35",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Bu çay mı?",
+              "gloss": {
+                "en": "Is this tea?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-7",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Suriyeliyim.",
+              "gloss": {
+                "en": "I am Syrian."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-15",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Türk değilim, Suriyeliyim.",
+              "gloss": {
+                "en": "I'm not Turkish, I'm Syrian."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-39",
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "target": "Türk müsünüz?",
+              "gloss": {
+                "en": "Are you Turkish? (polite)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-5",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "cami",
+              "gloss": {
+                "en": "mosque (c = j, from Arabic جامع)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-14",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "kitap → kitaplar → kitaplarım",
+              "gloss": {
+                "en": "book → books → my books (stress moves right)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-20",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "çay",
+              "gloss": {
+                "en": "tea"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-23",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "değil",
+              "gloss": {
+                "en": "not (deyil)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-12",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "Ben Mahmut.",
+              "gloss": {
+                "en": "I'm Mahmut."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-19",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Yorgunsun.",
+              "gloss": {
+                "en": "You are tired."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-36",
+              "nodeId": "tr.a1.pronunciation.eight-vowels",
+              "target": "sol / söl",
+              "gloss": {
+                "en": "left / (non-word) — o vs ö"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-34",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "Türkiye'den",
+              "gloss": {
+                "en": "from Türkiye"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-21",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Bu kahve değil, çay.",
+              "gloss": {
+                "en": "This isn't coffee, it's tea."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-11",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "kız mı? / ev mi? / okul mu? / göz mü?",
+              "gloss": {
+                "en": "a girl? / a house? / a school? / an eye?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-10",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "kitap → kitabım",
+              "gloss": {
+                "en": "book → my book"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-26",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "şeker",
+              "gloss": {
+                "en": "sugar"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-24",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "Ankara",
+              "gloss": {
+                "en": "Ankara (stress on AN)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-30",
+              "nodeId": "tr.a1.pronunciation.alphabet-letters",
+              "target": "ılık / ilik",
+              "gloss": {
+                "en": "lukewarm / buttonhole (ı vs i)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-37",
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "target": "kitapçı",
+              "gloss": {
+                "en": "bookseller"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-18",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "Siz nasılsınız?",
+              "gloss": {
+                "en": "How are you? (polite)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-8",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "okul → okullar",
+              "gloss": {
+                "en": "school → schools"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-40",
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "target": "Hasta değil misin?",
+              "gloss": {
+                "en": "Aren't you ill?"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-25",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "Türk'üm",
+              "gloss": {
+                "en": "I am Turkish"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-32",
+              "nodeId": "tr.a1.pronunciation.word-stress",
+              "target": "Geliyor musun?",
+              "gloss": {
+                "en": "Are you coming? (no stress on musun)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-29",
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "target": "doktorum",
+              "gloss": {
+                "en": "I am a doctor"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-33",
+              "nodeId": "tr.a1.grammar.copula-present",
+              "target": "Öğretmeniz.",
+              "gloss": {
+                "en": "We are teachers."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-38",
+              "nodeId": "tr.a1.pronunciation.soft-g",
+              "target": "öğretmen",
+              "gloss": {
+                "en": "teacher (öö-retmen)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-31",
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "target": "O öğrenci.",
+              "gloss": {
+                "en": "He/She is a student."
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-22",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "ağaç → ağacı",
+              "gloss": {
+                "en": "tree → its tree / the tree (acc.)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-13",
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "target": "kitap → kitaplar",
+              "gloss": {
+                "en": "book → books (Arabic كتاب, Turkish harmony)"
+              },
+              "audio": true,
+              "mode": "recall"
+            },
+            {
+              "cardId": "id-28",
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "target": "çocuk → çocuğum",
+              "gloss": {
+                "en": "child → my child"
+              },
+              "audio": true,
+              "mode": "recall"
+            }
+          ]
+        },
+        {
+          "kind": "new",
+          "minutes": 10,
+          "nodes": [
+            {
+              "nodeId": "tr.a1.grammar.demonstratives",
+              "title": {
+                "en": "Demonstratives bu / şu / o and burası / şurası / orası"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "bu (this, near), şu (that, pointed at), o (that, far); place forms burada/şurada/orada (here/there) and burası (this place).",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "What is this?"
+                  },
+                  "target": "Bu ne?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "Whose is that book?"
+                  },
+                  "target": "Şu kitap kimin?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "The toilet is over there."
+                  },
+                  "target": "Tuvalet orada."
+                }
+              ],
+              "items": []
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-words",
+              "title": {
+                "en": "Question words"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "ne, kim, nerede, nereden, nereye, nasıl, kaç, ne zaman, neden/niçin, hangi; they sit right before the verb or predicate and never combine with mi.",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "What's your name?"
+                  },
+                  "target": "Adın ne?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "Where are you from?"
+                  },
+                  "target": "Nerelisin?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "How old are you?"
+                  },
+                  "target": "Kaç yaşındasın?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "When are you coming?"
+                  },
+                  "target": "Ne zaman geliyorsun?"
+                }
+              ],
+              "items": []
+            },
+            {
+              "nodeId": "tr.a1.grammar.plural-ler",
+              "title": {
+                "en": "Plural -ler / -lar"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "Add -lEr for plural; it is NOT used after numbers or quantity words (iki kitap, çok insan).",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "friends"
+                  },
+                  "target": "arkadaşlar"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "three apples (no plural suffix)"
+                  },
+                  "target": "üç elma"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "The children are at school."
+                  },
+                  "target": "Çocuklar okulda."
+                }
+              ],
+              "items": []
+            },
+            {
+              "nodeId": "tr.a1.grammar.locative-de",
+              "title": {
+                "en": "Locative case -de / -da / -te / -ta"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false,
+              "explanation": {
+                "text": "Marks location 'in/at/on'; combines with personal endings (evdeyim = I'm at home) and with kaç for time (saat kaçta? = at what time?).",
+                "lang": "en",
+                "fallback": true,
+                "source": "node"
+              },
+              "examples": [
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "I'm at home."
+                  },
+                  "target": "Evdeyim."
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "Are you at the office?"
+                  },
+                  "target": "Ofiste misin?"
+                },
+                {
+                  "audio": true,
+                  "gloss": {
+                    "en": "I live in Istanbul."
+                  },
+                  "target": "İstanbul'da yaşıyorum."
+                }
+              ],
+              "items": []
+            }
+          ]
+        },
+        {
+          "kind": "talk",
+          "minutes": 4.5,
+          "nodes": [
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-2way",
+              "title": {
+                "en": "Two-way vowel harmony (e/a)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.vowel-harmony-4way",
+              "title": {
+                "en": "Four-way vowel harmony (ı/i/u/ü)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-assimilation",
+              "title": {
+                "en": "Consonant assimilation (d→t, c→ç)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.consonant-softening",
+              "title": {
+                "en": "Consonant softening (p→b, ç→c, t→d, k→ğ)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.personal-pronouns",
+              "title": {
+                "en": "Personal pronouns and pro-drop"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.copula-present",
+              "title": {
+                "en": "'To be' — personal endings (-(y)Im, -sIn, -(y)Iz, -sInIz, -lAr)"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.question-particle-mi",
+              "title": {
+                "en": "Yes/no questions with mi"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            },
+            {
+              "nodeId": "tr.a1.grammar.negation-degil",
+              "title": {
+                "en": "Nominal negation with değil"
+              },
+              "type": "grammar",
+              "level": "A1",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

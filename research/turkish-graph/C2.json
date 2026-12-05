@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "tr.c2.grammar.formal-mekte-dir-register",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Formal -mAktA(dIr) and generalizing -DIr",
+    "description": "Recognize and produce the formal progressive -mAktA and the generalizing/assertive -DIr used in news, academic and official prose, and know when they sound stiff in speech.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Enflasyon oranı yükselmektedir.", "en": "The inflation rate is rising. (formal/news)", "audio": true },
+      { "tr": "Bu konu henüz yeterince araştırılmamıştır.", "en": "This subject has not yet been sufficiently researched.", "audio": true },
+      { "tr": "Sigara sağlığa zararlıdır.", "en": "Smoking is harmful to health. (general truth)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C2: appreciates sociolinguistic and sociocultural implications of language", "CEFR CV 2020 General linguistic range C2"],
+    "tasks": ["Rewrite a casual WhatsApp message about rising prices as a two-sentence news bulletin using -mAktA and -DIr", "Read a news paragraph and convert it back to everyday spoken Turkish"],
+    "sources": ["Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.presumptive-modality",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Presumptive and epistemic modality stacks",
+    "description": "Use fine-grained certainty markers: -mIş olmalı, -mIş olsa gerek, -mIş olacak, -DIr (presumptive), -AbIlIr...-mIş, and contrast their degree of confidence.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Toplantı bitmiş olmalı, herkes çıkıyor.", "en": "The meeting must have ended; everyone is leaving.", "audio": true },
+      { "tr": "Yolda kalmış olsa gerek.", "en": "He must have got stuck on the way (I suppose).", "audio": true },
+      { "tr": "Şimdiye kadar varmışlardır.", "en": "They have probably arrived by now.", "audio": true },
+      { "tr": "Yanlış anlamış olabilirim.", "en": "I may have misunderstood.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction C2: can convey finer shades of meaning precisely by using, with reasonable accuracy, a wide range of modification devices"],
+    "tasks": ["Given 5 clues about a missing colleague, rank hypotheses aloud from 'certain' to 'barely possible' using different modal forms", "AI detective role-play: speculate about what happened using at least four presumptive forms"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)"]
+  },
+  {
+    "id": "tr.c2.grammar.counterfactual-conditionals",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Counterfactual and concessive conditionals",
+    "description": "Master past counterfactuals (-sAydI ... -rdI / -AcAktI), mixed-time counterfactuals, concessives (-sA bile, -sA dA, ne ... -sA -sIn) and the hypothetical 'olsa olsa'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Erken çıksaydık treni kaçırmazdık.", "en": "If we had left early, we wouldn't have missed the train.", "audio": true },
+      { "tr": "Ne derseniz deyin, kararımı verdim.", "en": "Whatever you say, I've made my decision.", "audio": true },
+      { "tr": "Olsa olsa iki saat sürer.", "en": "It will take two hours at most.", "audio": true },
+      { "tr": "Bilseydim söylerdim.", "en": "Had I known, I would have told you.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C2: maintains consistent grammatical control of complex language"],
+    "tasks": ["Write a 6-sentence 'regret chain' about a past decision using -sAydI forms", "Debate with the AI: answer each counter-argument with a concessive conditional"],
+    "sources": ["pedagogy-standard (unverified)", "Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)"]
+  },
+  {
+    "id": "tr.c2.grammar.literary-converbs",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Literary and low-frequency converbs",
+    "description": "Understand and use less common adverbial verb forms: -cAsInA / -mIşçAsInA (as if), -AsIyA (to the point of), -mAksIzIn (without), -IncAyA dek/kadar, -DIğIncA (as much as), -mAdIkçA (unless).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Hiçbir şey olmamışçasına gülümsedi.", "en": "She smiled as if nothing had happened.", "audio": true },
+      { "tr": "Bayılasıya çalıştık.", "en": "We worked until we nearly fainted.", "audio": true },
+      { "tr": "Kimseye haber vermeksizin ayrıldı.", "en": "He left without telling anyone.", "audio": true },
+      { "tr": "Sen istemedikçe kimse gelmez.", "en": "Nobody will come unless you want them to.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading for pleasure (literature) C2", "CEFR CV 2020 General linguistic range C2"],
+    "tasks": ["Spot and translate all converbs in a short Sait Faik paragraph", "Rewrite five plain sentences in a literary style using one rare converb each"],
+    "sources": ["Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.complex-nominalization-chains",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Long nominalization and relative-clause chains",
+    "description": "Parse and build academic sentences with stacked -DIK/-AcAK/-mA/-(y)An clauses and left-branching modifiers, tracking which noun each clause modifies.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Araştırmacıların geçen yıl yayımladığı raporda yer alan veriler, beklenenden farklı sonuçlar ortaya koydu.", "en": "The data in the report that the researchers published last year revealed results different from those expected.", "audio": true },
+      { "tr": "Kararın ertelenmesinin ekonomiyi nasıl etkileyeceği belirsizdir.", "en": "How postponing the decision will affect the economy is unclear.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C2: can understand virtually all types of texts including abstract, structurally complex or highly colloquial literary and non-literary writings"],
+    "tasks": ["Bracket the clauses in three academic sentences and draw the head noun of each", "Compress a 4-sentence paragraph into one academic sentence, then check with the AI tutor"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)"]
+  },
+  {
+    "id": "tr.c2.grammar.voice-stacking",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Stacked voice: causative-passive chains",
+    "description": "Handle double causatives and causative+passive combinations (yaptırılmak, öldürtülmek, düzelttirilmek) and their meaning in legal and news language.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Bina müteahhide yıktırıldı.", "en": "The building was had demolished by the contractor.", "audio": true },
+      { "tr": "Belgeler noterde onaylatılmalıdır.", "en": "The documents must be had certified at a notary.", "audio": true },
+      { "tr": "Çocuğa ödevi yeniden yazdırttı.", "en": "She made (someone make) the child rewrite the homework.", "audio": false }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C2"],
+    "tasks": ["Explain who did what to whom in five official-notice sentences", "Turn an active story ('the landlord had the plumber fix the pipe') into a passive official report"],
+    "sources": ["Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.ottoman-arabic-persian-structures",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Ottoman-origin Arabic and Persian structures",
+    "description": "Recognize fossilized Persian izafet (-ı/-i), Arabic broken plurals, Arabic definite-article compounds and adverbial -en that survive in formal, legal and literary Turkish. Arabic-speaker advantage: most of these are transparent from Arabic (ahval = أحوال, bilakis = بالعكس, resmen = رسمًا), but meanings and spelling often drift.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Ahval-i şahsiye mahkemesi", "en": "Personal status court (archaic/legal)", "audio": true },
+      { "tr": "Bilakis, bu karar herkesin yararına.", "en": "On the contrary, this decision benefits everyone.", "audio": true },
+      { "tr": "Kısmen haklısın.", "en": "You're partly right.", "audio": true },
+      { "tr": "Aşk-ı Memnu", "en": "Forbidden Love (novel title, Persian izafet)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C2", "CEFR CV 2020 Plurilingual comprehension: can exploit knowledge of other languages to understand texts"],
+    "tasks": ["Sort 20 Ottoman-flavoured words into 'same as Arabic', 'shifted meaning', 'false friend'", "Read a 1930s newspaper excerpt (modern script) and paraphrase it in modern Turkish"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) plurilingual/pluricultural competence https://rm.coe.int/16809ea0d4", "TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.discourse-particles",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Discourse particles and attitude markers",
+    "description": "Use particles that carry stance and emotion: ki (emphatic/exclamative), ya, hani, işte, bari, meğer(se), sakın, de/da emphatic, and their intonation.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Meğer o da biliyormuş!", "en": "Turns out he knew it too!", "audio": true },
+      { "tr": "Bari bir telefon açsaydın.", "en": "You could at least have called.", "audio": true },
+      { "tr": "Hani bana kitap getirecektin?", "en": "Weren't you going to bring me a book? (reproach)", "audio": true },
+      { "tr": "Öyle güzel konuştu ki herkes ağladı.", "en": "He spoke so beautifully that everyone cried.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C2: can mediate effectively and naturally, taking account of sociocultural and sociolinguistic differences", "CEFR CV 2020 Flexibility C2"],
+    "tasks": ["Listen to 6 short TV-series clips and label the speaker's attitude signalled by the particle", "AI role-play: complain gently to a friend who forgot your birthday using hani, bari, ya"],
+    "sources": ["pedagogy-standard (unverified)", "Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)"]
+  },
+  {
+    "id": "tr.c2.grammar.reduplication-intensifiers",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Reduplication, m-doublets and intensive adjectives",
+    "description": "Produce emphatic reduplication (bembeyaz, kapkara, yepyeni), m-reduplication (kitap mitap), doublets (eş dost, çoluk çocuk) and onomatopoeic pairs (şırıl şırıl, pırıl pırıl).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Masmavi bir deniz.", "en": "A deep-blue sea.", "audio": true },
+      { "tr": "Çay may içelim mi?", "en": "Shall we have tea or something?", "audio": true },
+      { "tr": "Ev pırıl pırıl olmuş.", "en": "The house is sparkling clean.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C2: good command of a very broad lexical repertoire including idiomatic expressions and colloquialisms"],
+    "tasks": ["Describe a photo of a bazaar using at least 6 intensive or onomatopoeic forms", "Fill-in drill: build intensive forms from 15 adjectives (the -p/-m/-s/-r rule)"],
+    "sources": ["TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.word-order-focus-inversion",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Word order, focus and inverted sentences (devrik cümle)",
+    "description": "Exploit flexible word order for focus (pre-verbal position), backgrounding (post-verbal position) and literary inverted sentences, and read the matching intonation.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Kitabı Ali aldı.", "en": "It was Ali who took the book.", "audio": true },
+      { "tr": "Gördüm onu dün akşam.", "en": "I saw him, last night. (afterthought)", "audio": true },
+      { "tr": "Bir garip yolcuyum, gidiyorum yalnız.", "en": "I am a strange traveller, going alone. (poetic inversion)", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.pronunciation.focus-intonation"],
+    "can_do_refs": ["CEFR CV 2020 Thematic development C2", "CEFR CV 2020 Coherence and cohesion C2"],
+    "tasks": ["Say the same sentence four ways to answer four different questions (who/what/when/did)", "Identify inverted lines in three folk-song lyrics and restore canonical order"],
+    "sources": ["Göksel & Kerslake, Turkish: A Comprehensive Grammar (Routledge, 2005) (reference, not fetched)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.evidential-narration",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Evidential -mIş in narrative, irony and storytelling",
+    "description": "Control -mIş for hearsay, inference, surprise and irony, and switch between -DI and -mIş narration in tales (masal), history and gossip.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Evvel zaman içinde, kalbur saman içinde, bir padişah varmış.", "en": "Once upon a time there was a sultan. (fairy-tale opening)", "audio": true },
+      { "tr": "Çok çalışkanmış(!) — bütün gün uyudu.", "en": "So hardworking, apparently! — he slept all day. (irony)", "audio": true },
+      { "tr": "Sen ne kadar da büyümüşsün!", "en": "How much you've grown! (surprise)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sustained monologue: describing experience C2", "CEFR CV 2020 Creative writing C2"],
+    "tasks": ["Retell a news story you heard as gossip (-mIş) and then as an eyewitness (-DI)", "Write a 150-word masal using the traditional opening and closing formulas"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.officialese-connectors",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Officialese and academic connectors",
+    "description": "Use high-register linking devices: -Ip (olup), -mAk suretiyle, -DIğI üzere, itibarıyla, söz konusu, ilgili, binaen, mütevellit, hasebiyle, -mAsI hâlinde.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Başvurunuz değerlendirilmiş olup sonuç e-posta ile bildirilecektir.", "en": "Your application has been evaluated and the result will be notified by e-mail.", "audio": true },
+      { "tr": "Yukarıda belirtildiği üzere, süre uzatılmıştır.", "en": "As stated above, the deadline has been extended.", "audio": true },
+      { "tr": "Belgenin eksik olması hâlinde başvuru reddedilir.", "en": "If the document is missing, the application is rejected.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.grammar.formal-mekte-dir-register"],
+    "can_do_refs": ["CEFR CV 2020 Coherence and cohesion C2: can create coherent and cohesive text making full and appropriate use of a variety of organisational patterns"],
+    "tasks": ["Decode a real e-Devlet or residence-permit notice sentence by sentence", "Write a formal dilekçe (petition) to a municipality using 5 connectors"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.grammar.ellipsis-nominal-style",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Ellipsis, headline and nominal style",
+    "description": "Understand verbless headlines, elliptical answers and -mA/-Iş nominal style in news headlines, slogans and notes.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Benzine yeni zam!", "en": "New price hike on petrol! (headline)", "audio": true },
+      { "tr": "İstanbul'da sağanak alarmı", "en": "Heavy-rain alert in Istanbul", "audio": true },
+      { "tr": "Bakan açıklama yapmadı, yapmayacak da.", "en": "The minister made no statement, and won't either.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C2"],
+    "tasks": ["Expand 10 headlines into full sentences", "Write 5 headlines summarizing today's AI-generated news briefs"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.pronunciation.focus-intonation",
+    "level": "C2",
+    "type": "pronunciation",
+    "title": "Focus stress and attitudinal intonation",
+    "description": "Place nuclear stress on the focused constituent before the verb and use rising/falling contours for irony, surprise and doubt.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "BEN söylemedim.", "en": "It wasn't ME who said it.", "audio": true },
+      { "tr": "Sahi mi?", "en": "Really? (doubtful vs. delighted intonation)", "audio": true },
+      { "tr": "Ne güzel...", "en": "How nice... (sincere vs. sarcastic)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Phonological control: prosodic features C2: can exploit prosodic features (stress, rhythm and intonation) appropriately and effectively to convey finer shades of meaning"],
+    "tasks": ["Shadow 10 lines from a dizi, matching intonation; app scores contour", "Say 'Ne güzel' in three attitudes; AI guesses which"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020), Phonological control scale https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.pronunciation.loanword-length-circumflex",
+    "level": "C2",
+    "type": "pronunciation",
+    "title": "Long vowels and palatal l/k in Arabic-Persian loans",
+    "description": "Pronounce long vowels and palatalized k/g/l in loanwords marked (or once marked) with a circumflex: hâlâ vs hala, kâr vs kar, kâğıt, mekân. Arabic-speaker advantage: vowel length is intuitive, but Turkish often shortens it, so avoid over-lengthening.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Hâlâ bekliyorum.", "en": "I'm still waiting.", "audio": true },
+      { "tr": "Halam geldi.", "en": "My paternal aunt came.", "audio": true },
+      { "tr": "Bu işten kâr etmedik.", "en": "We made no profit from this.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Phonological control: sound articulation C2"],
+    "tasks": ["Minimal-pair listening quiz: hâlâ/hala, kâr/kar, âdet/adet, aşık/âşık", "Record 10 loanwords; app compares to native audio"],
+    "sources": ["TDK Yazım Kılavuzu (reference, not fetched)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.pronunciation.regional-accents-perception",
+    "level": "C2",
+    "type": "pronunciation",
+    "title": "Perceiving regional and social accents",
+    "description": "Recognize major accent features (Black Sea vowel shifts, Eastern/Southeastern ğ and q, Aegean intonation, Istanbul urban youth speech) well enough to follow speakers effortlessly.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Ne yapaysun? (Karadeniz)", "en": "What are you doing? (Black Sea accent)", "audio": true },
+      { "tr": "Napıyon kanka?", "en": "What's up, bro? (urban colloquial)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Understanding conversation between other speakers C2", "CEFR CV 2020 Overall oral comprehension C2: can understand with ease virtually any kind of language, live or broadcast, delivered at fast natural speed"],
+    "tasks": ["Listen to 6 speakers and tag each region; then transcribe one sentence in standard Turkish"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.academic-abstract",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Academic and abstract vocabulary",
+    "description": "High-frequency academic verbs and nouns for argument, analysis and theory. Many are Arabic-derived (tahlil, istisna, ihtimal) and transparent to Arabic speakers, alongside Öztürkçe doublets (çözümleme).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bulgular hipotezi desteklemektedir.", "en": "The findings support the hypothesis.", "audio": true },
+      { "tr": "Bu yaklaşım bazı varsayımlara dayanır.", "en": "This approach rests on certain assumptions.", "audio": true }
+    ],
+    "items": [
+      { "tr": "varsayım", "en": "assumption" },
+      { "tr": "kavram", "en": "concept" },
+      { "tr": "bulgu", "en": "finding" },
+      { "tr": "çözümleme / tahlil", "en": "analysis" },
+      { "tr": "kuram", "en": "theory" },
+      { "tr": "olgu", "en": "phenomenon, fact" },
+      { "tr": "ihtimal / olasılık", "en": "probability" },
+      { "tr": "istisna", "en": "exception" },
+      { "tr": "çıkarım", "en": "inference" },
+      { "tr": "gerekçe", "en": "justification, rationale" },
+      { "tr": "ölçüt", "en": "criterion" },
+      { "tr": "kapsam", "en": "scope" },
+      { "tr": "tutarlılık", "en": "consistency" },
+      { "tr": "çelişki", "en": "contradiction" },
+      { "tr": "eleştirel", "en": "critical" },
+      { "tr": "ele almak", "en": "to address, deal with" },
+      { "tr": "ortaya koymak", "en": "to reveal, put forward" },
+      { "tr": "göz ardı etmek", "en": "to disregard" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C2", "CEFR CV 2020 Writing reports and essays C2"],
+    "tasks": ["Summarize an academic abstract using at least 8 items from this set"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.law-bureaucracy",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Law, contracts and bureaucracy",
+    "description": "Legal and administrative vocabulary for contracts, courts, residence permits and official notices; heavily Arabic-origin (dava, hüküm, mahkeme, akit) and largely guessable for Arabic speakers.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Sözleşme feshedildi.", "en": "The contract was terminated.", "audio": true },
+      { "tr": "Davaya itiraz etme hakkınız vardır.", "en": "You have the right to object to the case.", "audio": true }
+    ],
+    "items": [
+      { "tr": "sözleşme / akit", "en": "contract" },
+      { "tr": "feshetmek", "en": "to terminate (a contract)" },
+      { "tr": "dava", "en": "lawsuit" },
+      { "tr": "mahkeme", "en": "court" },
+      { "tr": "hüküm", "en": "ruling, provision" },
+      { "tr": "yönetmelik", "en": "regulation" },
+      { "tr": "mevzuat", "en": "legislation" },
+      { "tr": "tebligat", "en": "official notification" },
+      { "tr": "itiraz", "en": "objection, appeal" },
+      { "tr": "vekâlet", "en": "power of attorney" },
+      { "tr": "noter", "en": "notary" },
+      { "tr": "ikamet izni", "en": "residence permit" },
+      { "tr": "tazminat", "en": "compensation" },
+      { "tr": "yükümlülük", "en": "obligation" },
+      { "tr": "madde", "en": "article (of law)" },
+      { "tr": "yürürlüğe girmek", "en": "to come into force" }
+    ],
+    "prerequisites": ["tr.c2.grammar.ottoman-arabic-persian-structures"],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C2", "CEFR CV 2020 Overall reading comprehension C2"],
+    "tasks": ["Read a sample rental contract and list your three main obligations", "Explain a tebligat letter to an AI 'neighbour' in plain Turkish"],
+    "sources": ["TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.economy-finance",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Economy, finance and business",
+    "description": "Vocabulary for economic news, invoices, taxes, freelancing and negotiation.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Merkez Bankası faizi sabit tuttu.", "en": "The Central Bank kept the interest rate unchanged.", "audio": true },
+      { "tr": "Fatura KDV dahil mi?", "en": "Is the invoice VAT-inclusive?", "audio": true }
+    ],
+    "items": [
+      { "tr": "faiz", "en": "interest (rate)" },
+      { "tr": "enflasyon", "en": "inflation" },
+      { "tr": "döviz kuru", "en": "exchange rate" },
+      { "tr": "vergi", "en": "tax" },
+      { "tr": "KDV (katma değer vergisi)", "en": "VAT" },
+      { "tr": "gelir / gider", "en": "income / expense" },
+      { "tr": "bütçe açığı", "en": "budget deficit" },
+      { "tr": "yatırım", "en": "investment" },
+      { "tr": "durgunluk", "en": "recession, stagnation" },
+      { "tr": "piyasa", "en": "market" },
+      { "tr": "hisse senedi", "en": "share, stock" },
+      { "tr": "kâr marjı", "en": "profit margin" },
+      { "tr": "teklif", "en": "offer, proposal" },
+      { "tr": "pazarlık", "en": "bargaining" },
+      { "tr": "serbest meslek", "en": "self-employment, freelancing" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Understanding audio media and recordings C2", "CEFR CV 2020 Vocabulary range C2"],
+    "tasks": ["Listen to a 2-minute economy news segment and note 5 figures with their context", "Negotiate a freelance project price with the AI client"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.media-politics-society",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Media, politics and society",
+    "description": "Vocabulary for political debate, opinion columns and social issues.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Muhalefet yasa tasarısına karşı çıktı.", "en": "The opposition opposed the bill.", "audio": true },
+      { "tr": "Kamuoyu bu konuda ikiye bölündü.", "en": "Public opinion is split on this issue.", "audio": true }
+    ],
+    "items": [
+      { "tr": "iktidar / muhalefet", "en": "ruling party / opposition" },
+      { "tr": "kamuoyu", "en": "public opinion" },
+      { "tr": "seçmen", "en": "voter" },
+      { "tr": "yasa tasarısı", "en": "bill (draft law)" },
+      { "tr": "Meclis", "en": "Parliament (TBMM)" },
+      { "tr": "köşe yazısı", "en": "opinion column" },
+      { "tr": "gündem", "en": "agenda, current affairs" },
+      { "tr": "eşitsizlik", "en": "inequality" },
+      { "tr": "göç / göçmen", "en": "migration / migrant" },
+      { "tr": "sığınmacı", "en": "asylum seeker" },
+      { "tr": "kutuplaşma", "en": "polarization" },
+      { "tr": "ifade özgürlüğü", "en": "freedom of expression" },
+      { "tr": "sivil toplum", "en": "civil society" },
+      { "tr": "eleştiri", "en": "criticism" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C2", "CEFR CV 2020 Formal discussion and meetings C2"],
+    "tasks": ["Compare two columns on the same issue and identify each author's stance and hedges"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.literature-arts",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Literature, arts and criticism",
+    "description": "Terms for discussing novels, poetry, film and visual art, including literary-criticism vocabulary.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Romanın kurgusu doğrusal değil.", "en": "The novel's plot isn't linear.", "audio": true },
+      { "tr": "Şiirde ayrılık izleği öne çıkıyor.", "en": "The theme of separation stands out in the poem.", "audio": true }
+    ],
+    "items": [
+      { "tr": "kurgu", "en": "plot, fiction" },
+      { "tr": "anlatıcı", "en": "narrator" },
+      { "tr": "izlek / tema", "en": "theme" },
+      { "tr": "üslup", "en": "style" },
+      { "tr": "imge", "en": "image (poetic)" },
+      { "tr": "mecaz", "en": "metaphor, figurative sense" },
+      { "tr": "dize / mısra", "en": "line of verse" },
+      { "tr": "uyak / kafiye", "en": "rhyme" },
+      { "tr": "eleştirmen", "en": "critic" },
+      { "tr": "yapıt / eser", "en": "work (of art)" },
+      { "tr": "başyapıt", "en": "masterpiece" },
+      { "tr": "yönetmen", "en": "director" },
+      { "tr": "senaryo", "en": "screenplay" },
+      { "tr": "çağrışım", "en": "connotation, association" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading as a leisure activity C2", "CEFR CV 2020 Analysis and criticism of creative texts (mediation) C2"],
+    "tasks": ["Write a 200-word review of a Turkish film using 8 items"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.science-technology",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Science, technology and AI",
+    "description": "Terms for tech news, software work and science popularization, including Turkish equivalents of common English tech terms.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Yapay zekâ modelleri büyük veriyle eğitiliyor.", "en": "AI models are trained on big data.", "audio": true },
+      { "tr": "Uygulama güncellemesi veri gizliliği sorunlarını giderdi.", "en": "The app update fixed data-privacy issues.", "audio": true }
+    ],
+    "items": [
+      { "tr": "yapay zekâ", "en": "artificial intelligence" },
+      { "tr": "veri", "en": "data" },
+      { "tr": "yazılım / donanım", "en": "software / hardware" },
+      { "tr": "veri gizliliği", "en": "data privacy" },
+      { "tr": "algoritma", "en": "algorithm" },
+      { "tr": "arayüz", "en": "interface" },
+      { "tr": "kullanıcı deneyimi", "en": "user experience" },
+      { "tr": "güncelleme", "en": "update" },
+      { "tr": "siber güvenlik", "en": "cybersecurity" },
+      { "tr": "deney", "en": "experiment" },
+      { "tr": "iklim değişikliği", "en": "climate change" },
+      { "tr": "sürdürülebilirlik", "en": "sustainability" },
+      { "tr": "geliştirici", "en": "developer" },
+      { "tr": "girişim", "en": "startup, initiative" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C2", "CEFR CV 2020 Sustained monologue: addressing audiences C2"],
+    "tasks": ["Explain your own professional work to a non-technical Turkish client in 2 minutes"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.arabic-loan-false-friends",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Arabic loans: shifted meanings and false friends",
+    "description": "Arabic-origin words whose Turkish meaning differs from Modern Standard Arabic, a key trap for Arabic speakers at high levels.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Çok kibar bir insan.", "en": "A very polite person. (Arabic kibār = 'great/elders')", "audio": true },
+      { "tr": "Rahat ol, misafirsin.", "en": "Make yourself comfortable, you're a guest.", "audio": true }
+    ],
+    "items": [
+      { "tr": "kibar", "en": "polite (Ar. كبار = great/elders)" },
+      { "tr": "mektep", "en": "school (archaic) (Ar. مكتب = office/desk)" },
+      { "tr": "kalem", "en": "pen; also office/department (Ar. قلم = pen)" },
+      { "tr": "hayvan", "en": "animal; also 'idiot' as insult (Ar. حيوان)" },
+      { "tr": "mahsus", "en": "on purpose (colloquial); specific to (Ar. مخصوص = specific)" },
+      { "tr": "maruz kalmak", "en": "to be exposed to (Ar. معروض = displayed)" },
+      { "tr": "terbiye", "en": "upbringing, manners (Ar. تربية = education)" },
+      { "tr": "kâfi", "en": "enough (formal)" },
+      { "tr": "mesai", "en": "working hours (Ar. مساعي = efforts)" },
+      { "tr": "hamile", "en": "pregnant (Ar. حاملة)" },
+      { "tr": "cami", "en": "mosque (Ar. جامع)" },
+      { "tr": "memnun", "en": "pleased (Ar. ممنون = grateful)" },
+      { "tr": "rezil", "en": "disgraced, shameful (Ar. رذيل = vile)" },
+      { "tr": "acayip", "en": "weird; also 'awesome' in slang (Ar. عجائب = wonders)" },
+      { "tr": "muhabbet", "en": "friendly chat (Ar. محبة = love)" },
+      { "tr": "hikâye", "en": "story (Ar. حكاية)" }
+    ],
+    "prerequisites": ["tr.c2.grammar.ottoman-arabic-persian-structures"],
+    "can_do_refs": ["CEFR CV 2020 Plurilingual comprehension", "CEFR CV 2020 Vocabulary control C2: consistently correct and appropriate use of vocabulary"],
+    "tasks": ["Translate 10 Arabic sentences into Turkish avoiding false-friend traps; AI flags misuses"],
+    "sources": ["TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.idioms-deyimler",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "High-frequency idioms (deyimler)",
+    "description": "Common body-part and everyday idioms that native speakers use constantly in conversation and media.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu işin içinden çıkamadım, kafayı yiyeceğim.", "en": "I couldn't sort this out; I'm going to lose my mind.", "audio": true },
+      { "tr": "Ağzı kulaklarında.", "en": "He's grinning from ear to ear.", "audio": true }
+    ],
+    "items": [
+      { "tr": "gözden düşmek", "en": "to fall out of favour" },
+      { "tr": "eli açık", "en": "generous" },
+      { "tr": "burnu havada", "en": "arrogant" },
+      { "tr": "kulak asmamak", "en": "to pay no attention" },
+      { "tr": "ağzı kulaklarında olmak", "en": "to be overjoyed" },
+      { "tr": "içi rahat etmek", "en": "to feel at ease" },
+      { "tr": "gözü tutmak", "en": "to take a liking to" },
+      { "tr": "dili tutulmak", "en": "to be speechless" },
+      { "tr": "kafayı yemek", "en": "to go crazy" },
+      { "tr": "pabucu dama atılmak", "en": "to be cast aside, replaced" },
+      { "tr": "etekleri zil çalmak", "en": "to be overjoyed" },
+      { "tr": "nabzına göre şerbet vermek", "en": "to tell people what they want to hear" },
+      { "tr": "kılı kırk yarmak", "en": "to split hairs" },
+      { "tr": "ipe un sermek", "en": "to make lame excuses" },
+      { "tr": "hapı yutmak", "en": "to be done for" },
+      { "tr": "çam devirmek", "en": "to put one's foot in it" },
+      { "tr": "göz yummak", "en": "to turn a blind eye" },
+      { "tr": "ayağını denk almak", "en": "to watch one's step" },
+      { "tr": "tepesi atmak", "en": "to lose one's temper" },
+      { "tr": "kulağına küpe olmak", "en": "to be a lesson learned" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C2: including idiomatic expressions and colloquialisms; shows awareness of levels of connotative meaning"],
+    "tasks": ["Watch a dizi scene and catch every idiom; explain two to the AI tutor", "Tell a 1-minute story using 5 idioms"],
+    "sources": ["TDK Atasözleri ve Deyimler Sözlüğü https://sozluk.gov.tr (reference)", "CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.vocab_set.proverbs-atasozleri",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Proverbs (atasözleri)",
+    "description": "Widely quoted proverbs used in speeches, columns and everyday advice; many have close Arabic equivalents.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Damlaya damlaya göl olur.", "en": "Drop by drop, a lake forms.", "audio": true },
+      { "tr": "Sabreden derviş muradına ermiş.", "en": "The patient dervish attained his wish. (cf. Ar. الصبر مفتاح الفرج)", "audio": true }
+    ],
+    "items": [
+      { "tr": "Damlaya damlaya göl olur.", "en": "Many a little makes a mickle." },
+      { "tr": "Sabreden derviş muradına ermiş.", "en": "Patience pays off." },
+      { "tr": "Komşu komşunun külüne muhtaçtır.", "en": "Neighbours always need each other." },
+      { "tr": "Ayağını yorganına göre uzat.", "en": "Cut your coat according to your cloth." },
+      { "tr": "Bir elin nesi var, iki elin sesi var.", "en": "Two hands are needed to clap / teamwork." },
+      { "tr": "Dost acı söyler.", "en": "A true friend tells bitter truths." },
+      { "tr": "Ne ekersen onu biçersin.", "en": "You reap what you sow." },
+      { "tr": "Sakla samanı, gelir zamanı.", "en": "Keep things; their time will come." },
+      { "tr": "Üzüm üzüme baka baka kararır.", "en": "People pick up habits from those around them." },
+      { "tr": "Su uyur, düşman uyumaz.", "en": "Never let your guard down." },
+      { "tr": "Acele işe şeytan karışır.", "en": "Haste makes waste. (cf. Ar. العجلة من الشيطان)" },
+      { "tr": "Bin bilsen de bir bilene danış.", "en": "However much you know, consult someone who knows." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C2", "CEFR CV 2020 Vocabulary range C2"],
+    "tasks": ["Match proverbs to 8 short real-life situations, then use one naturally in an AI chat"],
+    "sources": ["TDK Atasözleri ve Deyimler Sözlüğü https://sozluk.gov.tr (reference)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.emotion-psychology-nuance",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Emotional and psychological nuance",
+    "description": "Fine-grained feeling words including culturally specific ones (hüzün, gurbet, içerlemek) and wellbeing vocabulary.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Gurbette insanın içi daralıyor.", "en": "Abroad, far from home, one feels heavy-hearted.", "audio": true },
+      { "tr": "Bana içerledi ama bir şey demedi.", "en": "She resented me but said nothing.", "audio": true }
+    ],
+    "items": [
+      { "tr": "hüzün", "en": "melancholy (Ar. حزن)" },
+      { "tr": "gurbet", "en": "being far from home (Ar. غربة)" },
+      { "tr": "özlem", "en": "longing" },
+      { "tr": "içerlemek", "en": "to resent silently" },
+      { "tr": "kırılmak / gücenmek", "en": "to be hurt / offended" },
+      { "tr": "içi daralmak", "en": "to feel oppressed, anxious" },
+      { "tr": "bunalmak", "en": "to feel overwhelmed" },
+      { "tr": "kaygı", "en": "anxiety, worry" },
+      { "tr": "huzur", "en": "peace of mind (Ar. حضور)" },
+      { "tr": "mahcup olmak", "en": "to be embarrassed" },
+      { "tr": "imrenmek", "en": "to admire with mild envy" },
+      { "tr": "hayal kırıklığı", "en": "disappointment" },
+      { "tr": "vicdan azabı", "en": "pangs of conscience" },
+      { "tr": "tedirgin", "en": "uneasy" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C2: shows awareness of levels of connotative meaning", "CEFR CV 2020 Expressing personal response to creative texts C2"],
+    "tasks": ["Describe a song's emotional arc using 6 nuance words"],
+    "sources": ["TDK Güncel Türkçe Sözlük https://sozluk.gov.tr (reference)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.vocab_set.colloquial-slang",
+    "level": "C2",
+    "type": "vocab_set",
+    "title": "Colloquial speech and contemporary slang",
+    "description": "Informal and youth vocabulary heard in streets, social media and series, with register warnings.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kanka, bu iş yaş.", "en": "Bro, this isn't going to work.", "audio": true },
+      { "tr": "Film baya iyiydi ya.", "en": "The film was pretty good, you know.", "audio": true }
+    ],
+    "items": [
+      { "tr": "kanka", "en": "buddy, bro" },
+      { "tr": "baya(ğı)", "en": "quite, pretty" },
+      { "tr": "iş yaş", "en": "it's hopeless" },
+      { "tr": "kafa dengi", "en": "like-minded" },
+      { "tr": "trip atmak", "en": "to sulk, act up" },
+      { "tr": "kafayı takmak", "en": "to obsess about" },
+      { "tr": "geyik yapmak", "en": "to chit-chat, banter" },
+      { "tr": "sıkıntı yok", "en": "no problem" },
+      { "tr": "efsane", "en": "legendary, awesome" },
+      { "tr": "çakmak (bir şeyi)", "en": "to catch on, understand" },
+      { "tr": "ayar olmak", "en": "to get annoyed" },
+      { "tr": "kıl olmak", "en": "to be irritated by someone" },
+      { "tr": "eyvallah", "en": "thanks / fine (Ar. origin)" },
+      { "tr": "yok artık!", "en": "no way!" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C2: highly colloquial writing", "CEFR CV 2020 Watching TV, film and video C2"],
+    "tasks": ["Rewrite a slang-heavy tweet thread into neutral Turkish", "Decide for 10 situations whether a slang item is acceptable"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.phrase_set.hedging-diplomacy",
+    "level": "C2",
+    "type": "phrase_set",
+    "title": "Hedging, softening and diplomatic disagreement",
+    "description": "Formulas to disagree, criticize and refuse politely without losing face, essential for professional and family contexts.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Yanlış anlamayın ama bu konuda farklı düşünüyorum.", "en": "Don't get me wrong, but I see this differently.", "audio": true },
+      { "tr": "Bir öneride bulunabilir miyim?", "en": "May I make a suggestion?", "audio": true }
+    ],
+    "items": [
+      { "tr": "Yanlış anlamayın ama...", "en": "Don't misunderstand me, but..." },
+      { "tr": "Bence de öyle, yalnız...", "en": "I agree, only..." },
+      { "tr": "Haklısınız bir yere kadar.", "en": "You're right up to a point." },
+      { "tr": "Bu konuyu bir de şöyle düşünelim.", "en": "Let's look at it another way." },
+      { "tr": "Açıkçası pek emin değilim.", "en": "Frankly, I'm not quite sure." },
+      { "tr": "Size katılmakla birlikte...", "en": "While I agree with you..." },
+      { "tr": "Belki de gözden kaçırdığımız bir nokta var.", "en": "Perhaps there's a point we've missed." },
+      { "tr": "Müsaadenizle bir ekleme yapayım.", "en": "With your permission, let me add something." },
+      { "tr": "Kusura bakmayın, bunu kabul edemem.", "en": "I'm sorry, I can't accept this." },
+      { "tr": "Şimdilik bir şey diyemem.", "en": "I can't say anything for now." },
+      { "tr": "Ne demek istediğinizi anlıyorum, ancak...", "en": "I understand what you mean, however..." },
+      { "tr": "Bir düşüneyim, size dönerim.", "en": "Let me think and get back to you." }
+    ],
+    "prerequisites": ["tr.c2.grammar.presumptive-modality"],
+    "can_do_refs": ["CEFR CV 2020 Formal discussion and meetings C2: can hold his/her own in formal discussion of complex issues", "CEFR CV 2020 Overall spoken interaction C2: can backtrack and restructure around a difficulty so smoothly the interlocutor is hardly aware of it"],
+    "tasks": ["AI role-play: reject a client's scope creep politely in three turns", "Turn 5 blunt statements into diplomatic ones"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.phrase_set.formal-correspondence",
+    "level": "C2",
+    "type": "phrase_set",
+    "title": "Formal letters, e-mails and petitions",
+    "description": "Opening, closing and stock formulas for formal e-mails, dilekçe (petitions) and business correspondence.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Gereğinin yapılmasını arz ederim.", "en": "I respectfully request that the necessary action be taken. (petition close)", "audio": true },
+      { "tr": "İlginiz için şimdiden teşekkür ederim.", "en": "Thank you in advance for your attention.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Sayın ... Hanım / Bey,", "en": "Dear Ms/Mr ...," },
+      { "tr": "İlgili makama,", "en": "To whom it may concern," },
+      { "tr": "... konusunda bilginize sunarım.", "en": "I submit for your information regarding..." },
+      { "tr": "Ekte ... sunulmuştur.", "en": "Please find ... attached." },
+      { "tr": "Gereğinin yapılmasını arz ederim.", "en": "I request the necessary action (to superiors)." },
+      { "tr": "Gereğini rica ederim.", "en": "I request the necessary action (to peers)." },
+      { "tr": "Bilgilerinize sunar, iyi çalışmalar dilerim.", "en": "For your information; have a good day at work." },
+      { "tr": "Dönüşünüzü rica ederim.", "en": "I look forward to your reply." },
+      { "tr": "Saygılarımla,", "en": "Respectfully / Kind regards," },
+      { "tr": "Herhangi bir sorunuz olursa çekinmeden ulaşabilirsiniz.", "en": "Please don't hesitate to contact me with any questions." }
+    ],
+    "prerequisites": ["tr.c2.grammar.officialese-connectors"],
+    "can_do_refs": ["CEFR CV 2020 Correspondence C2: can write virtually any type of correspondence necessary in professional life", "CEFR CV 2020 Overall written production C2"],
+    "tasks": ["Write a dilekçe to the göç idaresi requesting an appointment change"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.phrase_set.rhetoric-argument",
+    "level": "C2",
+    "type": "phrase_set",
+    "title": "Rhetoric, debate and presentation signposting",
+    "description": "Phrases to structure presentations, concede, rebut and conclude persuasively.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Öncelikle şunu belirtmek isterim ki...", "en": "First of all, I'd like to point out that...", "audio": true },
+      { "tr": "Sözlerimi şöyle bağlamak istiyorum.", "en": "I'd like to conclude as follows.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Öncelikle şunu belirtmek isterim ki...", "en": "First, let me point out that..." },
+      { "tr": "Bu bağlamda...", "en": "In this context..." },
+      { "tr": "Bir başka deyişle...", "en": "In other words..." },
+      { "tr": "Buna karşın / Öte yandan...", "en": "However / On the other hand..." },
+      { "tr": "Kabul etmek gerekir ki...", "en": "It must be admitted that..." },
+      { "tr": "Ne var ki...", "en": "Yet, however..." },
+      { "tr": "Sözün özü...", "en": "In a nutshell..." },
+      { "tr": "Bu iddia temelsizdir, çünkü...", "en": "This claim is unfounded because..." },
+      { "tr": "Konuyu biraz açmak gerekirse...", "en": "To elaborate a little..." },
+      { "tr": "Son olarak / Sözlerimi bağlarken...", "en": "Finally / In concluding..." },
+      { "tr": "Sorularınızı memnuniyetle yanıtlarım.", "en": "I'd be glad to answer your questions." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Addressing audiences C2: can present a complex topic confidently and articulately to an audience unfamiliar with it", "CEFR CV 2020 Thematic development C2"],
+    "tasks": ["Record a 3-minute structured presentation on a topic from your field"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.phrase_set.ceremonial-social-formulas",
+    "level": "C2",
+    "type": "phrase_set",
+    "title": "Ceremonial and life-event formulas",
+    "description": "Fixed social formulas for condolences, illness, weddings, births, holidays and new homes, and their correct responses. Arabic-speaker advantage: many are religious and close to Arabic (Allah rahmet eylesin ≈ الله يرحمه).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Başınız sağ olsun.", "en": "My condolences. (reply: Dostlar sağ olsun.)", "audio": true },
+      { "tr": "Geçmiş olsun.", "en": "Get well soon / sorry for your trouble.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Başınız sağ olsun. — Dostlar sağ olsun.", "en": "Condolences. — Thank you (lit. may friends be well)." },
+      { "tr": "Allah rahmet eylesin.", "en": "May God have mercy on him/her." },
+      { "tr": "Mekânı cennet olsun.", "en": "May his/her place be paradise." },
+      { "tr": "Geçmiş olsun.", "en": "Get well soon." },
+      { "tr": "Allah analı babalı büyütsün.", "en": "May he grow up with mother and father (new baby)." },
+      { "tr": "Bir yastıkta kocayın.", "en": "May you grow old on one pillow (wedding)." },
+      { "tr": "Güle güle oturun.", "en": "Enjoy your new home." },
+      { "tr": "Hayırlı olsun.", "en": "May it be auspicious (new job, purchase)." },
+      { "tr": "Bayramınız mübarek olsun.", "en": "Happy (religious) holiday." },
+      { "tr": "Kolay gelsin.", "en": "May it be easy (to someone working)." },
+      { "tr": "Eline sağlık.", "en": "Bless your hands (for food/work)." },
+      { "tr": "Ellerinize sağlık. — Afiyet olsun.", "en": "Thanks for the meal. — Enjoy." },
+      { "tr": "Allah kavuştursun.", "en": "May God reunite you (to someone missing a loved one)." },
+      { "tr": "Nur içinde yatsın.", "en": "May he/she rest in light." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C2", "CEFR CV 2020 Building on pluricultural repertoire C2"],
+    "tasks": ["Audio drill: hear a life-event, respond with the correct formula within 3 seconds", "AI role-play: visit a neighbour's taziye (condolence) home"],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.phrase_set.mediation-reformulation",
+    "level": "C2",
+    "type": "phrase_set",
+    "title": "Mediation, paraphrase and clarification",
+    "description": "Phrases for explaining, paraphrasing and bridging between speakers, e.g. when mediating between Arabic and Turkish speakers.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Kendisinin demek istediği şu:", "en": "What he means is this:", "audio": true },
+      { "tr": "Daha basit bir ifadeyle...", "en": "To put it more simply...", "audio": true }
+    ],
+    "items": [
+      { "tr": "Kendisinin demek istediği şu:", "en": "What he/she means is:" },
+      { "tr": "Yani kısacası...", "en": "So, in short..." },
+      { "tr": "Daha basit bir ifadeyle...", "en": "To put it more simply..." },
+      { "tr": "Doğru anladıysam...", "en": "If I understood correctly..." },
+      { "tr": "Şöyle özetleyebilirim:", "en": "I can summarize it like this:" },
+      { "tr": "Arapçada bunun tam karşılığı yok ama...", "en": "There's no exact equivalent in Arabic, but..." },
+      { "tr": "Burada kültürel bir fark var.", "en": "There's a cultural difference here." },
+      { "tr": "İki tarafın da ortak noktası şu:", "en": "What both sides share is:" },
+      { "tr": "Bunu açar mısınız?", "en": "Could you elaborate on that?" },
+      { "tr": "Bir yanlış anlaşılma olmasın.", "en": "Let's avoid any misunderstanding." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall mediation C2: can mediate effectively and naturally, taking on different roles according to the needs of the people and situation involved", "CEFR CV 2020 Facilitating pluricultural space C2"],
+    "tasks": ["Mediate between an AI Arabic-speaking tenant and an AI Turkish landlord about a deposit dispute"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020), Mediation scales https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.listening.fast-natural-speech-media",
+    "level": "C2",
+    "type": "listening",
+    "title": "Fast natural speech, films and talk shows",
+    "description": "Follow films, dizi, talk shows and podcasts at native speed including overlap, slang, jokes and implicit meaning, without subtitles.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Abi bi' dakka ya, ne diyosun sen?", "en": "Bro, hang on a sec, what are you saying? (reduced speech)", "audio": true },
+      { "tr": "Napcaz şimdi?", "en": "What are we going to do now? (= Ne yapacağız şimdi?)", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.vocab_set.colloquial-slang", "tr.c2.grammar.discourse-particles"],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension C2: can understand with ease virtually any kind of language, whether live or broadcast, delivered at fast natural speed", "CEFR CV 2020 Watching TV, film and video C2"],
+    "tasks": ["Watch a 10-minute dizi scene without subtitles and summarize plot, subtext and jokes", "Decode 15 reduced-speech forms into standard spelling"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.listening.lectures-debates",
+    "level": "C2",
+    "type": "listening",
+    "title": "Specialist lectures and multi-party debates",
+    "description": "Understand academic lectures and TV debates with technical terms, interruptions and unfamiliar accents, tracking each speaker's argument.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Sözümü kesmeyin lütfen, cümlemi tamamlayayım.", "en": "Please don't interrupt me, let me finish my sentence.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.vocab_set.media-politics-society", "tr.c2.pronunciation.regional-accents-perception"],
+    "can_do_refs": ["CEFR CV 2020 Understanding as a member of a live audience C2: can follow specialised lectures and presentations employing a high degree of colloquialism, regional usage or unfamiliar terminology", "CEFR CV 2020 Understanding conversation between other speakers C2"],
+    "tasks": ["Listen to a 15-minute panel debate and map each speaker's position and evidence"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.reading.literary-texts",
+    "level": "C2",
+    "type": "reading",
+    "title": "Reading modern and classic Turkish literature",
+    "description": "Read unabridged novels, short stories and poetry (e.g. Sait Faik, Sabahattin Ali, Orhan Pamuk, Nazım Hikmet), appreciating style, implied meaning and register shifts.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Bir insanı sevmekle başlar her şey.", "en": "Everything begins with loving a person. (Sait Faik)", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.grammar.literary-converbs", "tr.c2.vocab_set.literature-arts", "tr.c2.grammar.word-order-focus-inversion"],
+    "can_do_refs": ["CEFR CV 2020 Reading as a leisure activity C2: can read virtually all forms of the written language including classical or colloquial literary and non-literary writings in different genres, appreciating subtle distinctions of style and implicit as well as explicit meaning"],
+    "tasks": ["Read Sabahattin Ali's 'Kürk Mantolu Madonna' chapter 1 and discuss the narrator's voice with the AI", "Annotate a Nazım Hikmet poem for imagery and inversion"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.reading.legal-academic-texts",
+    "level": "C2",
+    "type": "reading",
+    "title": "Reading legal, academic and official texts",
+    "description": "Understand contracts, regulations, academic articles and official notices with dense nominalizations and Ottoman-origin terminology.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "İşbu sözleşme, imza tarihinden itibaren yürürlüğe girer.", "en": "This contract enters into force from the date of signature.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.grammar.complex-nominalization-chains", "tr.c2.vocab_set.law-bureaucracy", "tr.c2.grammar.officialese-connectors"],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C2", "CEFR CV 2020 Reading for information and argument C2: can understand finer subtleties of meaning, rhetorical effect and stylistic use of language in critical or satirical forms"],
+    "tasks": ["Read a freelance service contract and flag 3 risky clauses", "Summarize a DergiPark article abstract in 3 plain sentences"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "DergiPark (Turkish academic journals platform) https://dergipark.org.tr"]
+  },
+  {
+    "id": "tr.c2.reading.satire-columns",
+    "level": "C2",
+    "type": "reading",
+    "title": "Satire, humour and opinion columns",
+    "description": "Detect irony, allusion and satire in columns, caricature magazines and social-media humour.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Maşallah, trafik yine su gibi akıyor!", "en": "Wow, the traffic is flowing like water again! (ironic)", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.grammar.evidential-narration", "tr.c2.vocab_set.idioms-deyimler"],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C2: critical or satirical forms"],
+    "tasks": ["Explain why 3 short satirical posts are funny, including the cultural reference"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.speaking.sustained-presentation",
+    "level": "C2",
+    "type": "speaking",
+    "title": "Sustained presentation on complex topics",
+    "description": "Deliver a clear, smoothly flowing, well-structured presentation and handle difficult questions spontaneously.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Bu sunumda tasarım sistemlerinin ekip verimliliğine etkisini ele alacağım.", "en": "In this presentation I'll address the impact of design systems on team productivity.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.phrase_set.rhetoric-argument", "tr.c2.pronunciation.focus-intonation", "tr.c2.vocab_set.science-technology"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production C2: can produce clear, smoothly flowing, well-structured speech with an effective logical structure which helps the recipient to notice and remember significant points", "CEFR CV 2020 Addressing audiences C2"],
+    "tasks": ["Record a 5-minute talk on your profession; AI audience asks 3 hostile questions", "Present the same content to an expert and to a beginner"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.speaking.nuanced-interaction",
+    "level": "C2",
+    "type": "speaking",
+    "title": "Nuanced spontaneous interaction",
+    "description": "Converse effortlessly with idioms, humour and fine modal shades, backtracking around difficulties so smoothly that listeners hardly notice.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Yani, nasıl desem, tam olarak öyle değil de...", "en": "Well, how should I put it, it's not exactly like that, but...", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.phrase_set.hedging-diplomacy", "tr.c2.grammar.discourse-particles", "tr.c2.vocab_set.idioms-deyimler"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction C2: has a good command of idiomatic expressions and colloquialisms with awareness of connotative levels of meaning", "CEFR CV 2020 Conversation C2: can converse comfortably and appropriately, unhampered by any linguistic limitations"],
+    "tasks": ["20-minute open AI conversation on a controversial topic; review transcript for unnatural phrasing", "Tell a joke or anecdote and get the AI to laugh"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.writing.complex-reports-essays",
+    "level": "C2",
+    "type": "writing",
+    "title": "Complex reports, essays and reviews",
+    "description": "Write well-structured, stylistically appropriate reports, essays and critical reviews that help the reader find the key points.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Bu raporun amacı, mevcut sürecin zayıf yönlerini ortaya koymak ve çözüm önerileri sunmaktır.", "en": "The purpose of this report is to reveal the weaknesses of the current process and offer solutions.", "audio": false }
+    ],
+    "prerequisites": ["tr.c2.vocab_set.academic-abstract", "tr.c2.grammar.complex-nominalization-chains", "tr.c2.grammar.officialese-connectors"],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C2: can produce clear, smoothly flowing, complex texts in an appropriate and effective style and a logical structure", "CEFR CV 2020 Reports and essays C2"],
+    "tasks": ["Write a 500-word critical review of a Turkish book or film", "Write a 1-page project proposal for a Turkish client"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.writing.creative-register-shifting",
+    "level": "C2",
+    "type": "writing",
+    "title": "Creative writing and register shifting",
+    "description": "Write stories, personal essays and social-media pieces with a personal voice, shifting deliberately between literary, formal and colloquial registers.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Gurbette geçen ilk kışımı hiç unutmayacağım.", "en": "I will never forget my first winter far from home.", "audio": false }
+    ],
+    "prerequisites": ["tr.c2.grammar.evidential-narration", "tr.c2.grammar.reduplication-intensifiers", "tr.c2.vocab_set.emotion-psychology-nuance"],
+    "can_do_refs": ["CEFR CV 2020 Creative writing C2: can relate clear, smoothly flowing and engrossing stories and descriptions of experience in a style appropriate to the genre adopted"],
+    "tasks": ["Write a 400-word personal essay on living in Türkiye, then rewrite one paragraph as a casual Instagram caption"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.can_do.listening-c2",
+    "level": "C2",
+    "type": "can_do",
+    "title": "C2 listening: understand virtually anything",
+    "description": "Understand with ease virtually any kind of spoken Turkish, live or broadcast, at fast native speed, given time to adjust to an accent.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Haberlerde ne dediklerini kelimesi kelimesine anladım.", "en": "I understood the news word for word.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.listening.fast-natural-speech-media", "tr.c2.listening.lectures-debates"],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension C2"],
+    "tasks": ["Benchmark: summarize an unscripted 20-minute Turkish podcast with ≥90% key-point accuracy", "Follow a live phone-in radio show and note each caller's issue"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.can_do.reading-c2",
+    "level": "C2",
+    "type": "can_do",
+    "title": "C2 reading: all text types, subtle meaning",
+    "description": "Understand and critically interpret virtually all forms of written Turkish, including abstract, structurally complex, colloquial and literary texts.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Yazarın alaycı üslubu ilk paragraftan belli oluyor.", "en": "The author's sarcastic style is evident from the first paragraph.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.reading.literary-texts", "tr.c2.reading.legal-academic-texts", "tr.c2.reading.satire-columns"],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C2"],
+    "tasks": ["Benchmark: read a contemporary novel chapter and a regulation, answer inference questions on both"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.can_do.speaking-c2",
+    "level": "C2",
+    "type": "can_do",
+    "title": "C2 speaking: precise, fluent and natural",
+    "description": "Express yourself spontaneously, very fluently and precisely, distinguishing finer shades of meaning even in complex situations.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Mesele bundan ibaret değil; işin bir de vicdani boyutu var.", "en": "The issue isn't just that; there's also a moral dimension.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.speaking.sustained-presentation", "tr.c2.speaking.nuanced-interaction", "tr.c2.phrase_set.ceremonial-social-formulas"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction C2", "CEFR CV 2020 Overall spoken production C2", "CEFR CV 2020 Spoken fluency C2"],
+    "tasks": ["Benchmark: 15-minute AI-led interview mixing small talk, a formal negotiation and a condolence visit; rated on CEFR C2 qualitative grid"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.can_do.writing-c2",
+    "level": "C2",
+    "type": "can_do",
+    "title": "C2 writing: complex texts in any register",
+    "description": "Write clear, smoothly flowing, complex texts in an appropriate and effective style, including formal correspondence and creative pieces.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Konuya ilişkin görüşlerimi aşağıda maddeler hâlinde sunuyorum.", "en": "I present my views on the matter below in bullet points.", "audio": false }
+    ],
+    "prerequisites": ["tr.c2.writing.complex-reports-essays", "tr.c2.writing.creative-register-shifting", "tr.c2.phrase_set.formal-correspondence"],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C2", "CEFR CV 2020 Correspondence C2"],
+    "tasks": ["Benchmark: write a formal complaint, a critical review and a short story in one week; AI grades register and accuracy"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.can_do.mediation-c2",
+    "level": "C2",
+    "type": "can_do",
+    "title": "C2 mediation: Arabic–Turkish bridge",
+    "description": "Mediate naturally between Arabic, English and Turkish speakers, conveying meaning, tone and cultural implications rather than words.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Arkadaşım 'inşallah' derken aslında kibarca hayır diyor.", "en": "When my friend says 'inşallah', he's actually politely saying no.", "audio": true }
+    ],
+    "prerequisites": ["tr.c2.phrase_set.mediation-reformulation", "tr.c2.vocab_set.arabic-loan-false-friends"],
+    "can_do_refs": ["CEFR CV 2020 Overall mediation C2", "CEFR CV 2020 Relaying specific information C2", "CEFR CV 2020 Facilitating pluricultural space C2"],
+    "tasks": ["Translate a Gulf client's Arabic brief into a Turkish brief for a Turkish developer, preserving tone", "Interpret live between AI personas at a doctor's appointment"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020), Mediation scales https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c2.culture.literary-canon-and-allusion",
+    "level": "C2",
+    "type": "culture",
+    "title": "Cultural allusions: literature, song and history",
+    "description": "Recognize allusions to the literary canon, Nasreddin Hoca, Yunus Emre, Karagöz, Turkish folk and Arabesk music, and Republic-era history that natives drop into speech and writing.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Ya tutarsa! (Nasreddin Hoca)", "en": "What if it works! (Nasreddin Hoca, yogurt in the lake)", "audio": true },
+      { "tr": "Gel, gel, ne olursan ol yine gel.", "en": "Come, come, whoever you are, come again. (attributed to Mevlânâ)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Building on pluricultural repertoire C2", "CEFR CV 2020 Sociolinguistic appropriateness C2"],
+    "tasks": ["Learn 10 Nasreddin Hoca punchlines and recognize them in modern columns", "Explain one Arabesk song's themes and compare to Arabic tarab"],
+    "sources": ["Yunus Emre Enstitüsü, Yedi İklim Türkçe series (A1–C2, 2015) — cultural content analysed in Hacettepe thesis https://openaccess.hacettepe.edu.tr/handle/11655/8140", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c2.culture.politeness-and-taboo",
+    "level": "C2",
+    "type": "culture",
+    "title": "Politeness systems, indirectness and taboo",
+    "description": "Navigate siz/sen shifts, Hanım/Bey/Hocam/Abi/Abla titles, indirect refusals, swearing levels and topics to avoid, in line with Turkish social norms.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Hocam, bir dakikanızı alabilir miyim?", "en": "Hocam (teacher/sir), may I take a minute of your time?", "audio": true },
+      { "tr": "Bakarız.", "en": "We'll see. (often a polite no)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C2: appreciates fully the sociolinguistic and sociocultural implications of language used by proficient speakers and can react accordingly"],
+    "tasks": ["Choose correct address forms in 10 scenarios (doctor, plumber, older neighbour, client)", "Decode 5 indirect refusals in role-play"],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  }
+]

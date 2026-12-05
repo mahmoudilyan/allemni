@@ -1,0 +1,33 @@
+{
+  "paceHeading": "الوتيرة",
+  "pace": {
+    "ahead": "وتيرتك تسبق موعدك النهائي",
+    "on_track": "وتيرتك مناسبة لبلوغ موعدك النهائي",
+    "behind": "وتيرتك أبطأ من المطلوب: يلزم إتقان نحو {required} أسبوعيًا، ومعدّلك الحالي {actual}",
+    "no_deadline": "لم يُحدَّد موعد نهائي"
+  },
+  "projectedFinish": "بهذه الوتيرة، يُتوقَّع الانتهاء نحو {date}",
+  "mastered": "تم إتقان {mastered} من أصل {inGoal}",
+  "achievementsHeading": "الإنجازات",
+  "achievementsEmpty": "تظهر الإنجازات عند إثبات إتقان مهارة، لا لمجرّد فتح التطبيق.",
+  "achievement": {
+    "level_complete": "اكتمل المستوى {level}",
+    "can_do": "مهارة مُثبَتة: <name>{title}</name>",
+    "task_done": "مهمة واقعية أُنجزت: <name>{title}</name>"
+  },
+  "weekly": {
+    "heading": "هذا الأسبوع",
+    "actual": "معدّل الإتقان الأسبوعي",
+    "required": "المطلوب أسبوعيًا",
+    "remaining": "الموضوعات المتبقية",
+    "suggestion": "{minutes, plural, zero {تدرّب # دقيقة يوميًا} one {تدرّب دقيقة واحدة يوميًا} two {تدرّب دقيقتين يوميًا} few {تدرّب # دقائق يوميًا} many {تدرّب # دقيقة يوميًا} other {تدرّب # دقيقة يوميًا}}",
+    "accept": "قبول",
+    "dismiss": "تجاهل",
+    "accepted": "تم القبول",
+    "dismissed": "تم التجاهل",
+    "decideError": "تعذّر حفظ اختيارك. حاول مرة أخرى.",
+    "loadError": "تعذّر تحميل مراجعة هذا الأسبوع."
+  },
+  "levels": "المستويات",
+  "levelProgress": "{level}: تم إتقان {mastered} من أصل {total}"
+}

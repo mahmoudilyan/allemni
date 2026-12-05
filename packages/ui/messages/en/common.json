@@ -1,0 +1,167 @@
+{
+  "appName": "Allemni",
+  "nav": {
+    "label": "Main",
+    "today": "Today",
+    "todayDue": "Today, {count, plural, one {# card due} other {# cards due}}",
+    "learning": "Learning",
+    "watch": "Watch",
+    "gurus": "Gurus",
+    "library": "Library",
+    "talk": "Talk",
+    "plan": "Roadmap",
+    "guru": "Guru",
+    "progress": "Progress",
+    "settings": "Settings",
+    "session": "Today’s session",
+    "menu": "Menu",
+    "search": "Search",
+    "yourPlans": "Your plans",
+    "planProgress": "{level} · {percent}%"
+  },
+  "languageSwitch": {
+    "label": "Language",
+    "error": "Couldn’t change the language. Try again."
+  },
+  "status": {
+    "locked": "Locked",
+    "available": "Available",
+    "learning": "Learning",
+    "mastered": "Mastered"
+  },
+  "badge": {
+    "unverified": "Unverified"
+  },
+  "error": {
+    "generic": "Something went wrong."
+  },
+  "action": {
+    "retry": "Try again",
+    "dismiss": "Dismiss",
+    "close": "Close"
+  },
+  "minutes": "{count, plural, one {# minute} other {# minutes}}",
+  "documentTitle": "{screen} · {appName}",
+  "skipToContent": "Skip to content",
+  "audio": {
+    "play": "Play pronunciation",
+    "playShort": "Play",
+    "stopShort": "Stop",
+    "speak": "Speak",
+    "hint": "Hold to talk, or press once to start and again to stop.",
+    "recording": "Recording… <time>{seconds} s</time>",
+    "transcribing": "Turning your speech into text…",
+    "error": {
+      "denied": "Microphone access is off. Allow it in your system or browser settings, then try again.",
+      "not_ready": "Speech input isn’t set up on your Mac yet. You can type instead.",
+      "empty": "Didn’t catch that. Try again, a little closer to the microphone.",
+      "failed": "Couldn’t turn your speech into text. Try again, or type instead.",
+      "quota": "Speech input is over its ElevenLabs limit. Your recording is kept: try again later, or type instead.",
+      "offline": "Couldn’t reach ElevenLabs. Your recording is kept: check your connection and try again.",
+      "bad_key": "ElevenLabs didn’t accept your key, so speech input can’t run. Check the key in Settings."
+    },
+    "setUp": "Set up speech input",
+    "handsFree": {
+      "label": "Hands-free speaking",
+      "state": {
+        "listening": "Listening",
+        "hearing": "Hearing you",
+        "transcribing": "Got it",
+        "waiting": "<bdi>{guru}</bdi> is replying…",
+        "speaking": "<bdi>{guru}</bdi> speaking",
+        "paused": "Paused",
+        "error": "Hands-free stopped"
+      },
+      "heard": "You said",
+      "pause": "Pause",
+      "resume": "Resume",
+      "skip": "Skip reply",
+      "stop": "Stop",
+      "typeInstead": "Type instead",
+      "pushToTalk": "Push-to-talk",
+      "start": "Talk hands-free",
+      "space": "Space",
+      "escape": "Esc",
+      "error": {
+        "quota": "Speech input is over its ElevenLabs limit. Try again later, or type instead.",
+        "offline": "Couldn’t reach ElevenLabs. Check your connection and try again, or type instead."
+      }
+    },
+    "autoListen": {
+      "listening": "Listening…",
+      "heard": "Got it. Checking…",
+      "stop": "Stop listening",
+      "again": "Again",
+      "hint": "The mic opens by itself after the audio. Just speak."
+    }
+  },
+  "leaveSession": "Leave session",
+  "loadError": {
+    "title": "Couldn’t load your data",
+    "body": "Try again. If this keeps happening, restart the app."
+  },
+  "statusIcon": {
+    "mastered": "Mastered",
+    "learning": "Learning",
+    "next": "Up next",
+    "assumed": "Known (placement)",
+    "locked": "Later"
+  },
+  "newPlan": "New plan",
+  "palette": {
+    "title": "Command palette",
+    "placeholder": "Search or jump to…",
+    "empty": "No matches",
+    "startSession": "Start session",
+    "sessionKeywords": "review cards lesson practice",
+    "switchLanguage": "Switch to {language}"
+  },
+  "voiceFallback": {
+    "quota": "Using the Mac voice: ElevenLabs quota reached",
+    "offline": "Using the Mac voice: ElevenLabs can’t be reached",
+    "bad_key": "Using the Mac voice: ElevenLabs key not accepted",
+    "failed": "Using the Mac voice: ElevenLabs couldn’t make this clip",
+    "google": {
+      "quota": "Using the Mac voice: Google quota or billing limit reached",
+      "offline": "Using the Mac voice: Google can’t be reached",
+      "bad_key": "Using the Mac voice: Google key not accepted",
+      "failed": "Using the Mac voice: Google couldn’t make this clip"
+    },
+    "dismiss": "Dismiss"
+  },
+  "rung": {
+    "name": {
+      "A1": "Beginner",
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper intermediate",
+      "C1": "Advanced",
+      "C2": "Mastery"
+    },
+    "stage": {
+      "basics": "Basics",
+      "core": "Core",
+      "applied": "Applied",
+      "mastery": "Mastery"
+    },
+    "line": {
+      "basics": "Words, ideas and the map of the field",
+      "core": "The 20% you use 80% of the time",
+      "applied": "Build real things with feedback",
+      "mastery": "Edge cases, depth, teaching it back"
+    }
+  },
+  "days": {
+    "last": "A plan needs at least one day.",
+    "every": "Every day",
+    "range": "{from}–{to}"
+  },
+  "update": {
+    "label": "New version",
+    "ready": "{appName} <v>{version}</v> is ready",
+    "download": "Download",
+    "notes": "What’s new",
+    "dismiss": "Hide until the next version",
+    "failed": "Couldn’t open the page. Try again."
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "greeting": "{part, select, morning {صباح الخير يا {name}} afternoon {مساء الخير يا {name}} other {مساء الخير يا {name}}}",
+  "start": "ابدأ الجلسة",
+  "header": "{weekday} · {count, plural, zero {لا خطط اليوم} one {خطة واحدة اليوم} two {خطتان اليوم} few {<n>#</n> خطط اليوم} many {<n>#</n> خطة اليوم} other {<n>#</n> خطة اليوم}} · نحو <n>{minutes, number}</n> دقيقة",
+  "headerNone": "{weekday} · لا شيء مجدول اليوم",
+  "headerDone": "{weekday} · أنجزت كل شيء اليوم",
+  "heavy": "نحو <n>{minutes, number}</n> دقيقة اليوم كثير. يمكنك نقل خطة إلى يوم آخر.",
+  "heavyAction": "غيّر الأيام",
+  "rhythm": {
+    "title": "إيقاع هذا الأسبوع",
+    "change": "غيّر الأيام",
+    "on": "نعم",
+    "off": "لا"
+  },
+  "list": {
+    "title": "اليوم",
+    "sub": "ابدأ بالأولى، والبقية تنتظرك.",
+    "none": "لا شيء مجدول اليوم. ما زال بإمكانك بدء أي خطة أدناه."
+  },
+  "card": {
+    "start": "ابدأ",
+    "byline": "مع <g>{guru}</g> · <n>{minutes, number}</n> دقيقة · التالي: <t>{next}</t>",
+    "bylineShort": "مع <g>{guru}</g> · <n>{minutes, number}</n> دقيقة",
+    "steps": "خطوات اليوم",
+    "done": "أُنجزت اليوم",
+    "finished": "أنهيت هذه الخطة.",
+    "nothing": "انتهيت الآن. تُفتح مواضيع جديدة حين يحين موعد المراجعات.",
+    "empty": "تعذّر تجهيز جلسة هذه الخطة."
+  },
+  "chip": {
+    "kind": {
+      "reviews": "مراجعة",
+      "new": "موضوع جديد",
+      "practice": "تمرين",
+      "talk": "محادثة",
+      "task": "مهمة"
+    },
+    "reviews": "مراجعة · <n>{count, number}</n> مستحقة",
+    "practice": "تمرين · {count, plural, zero {لا مواضيع} one {موضوع واحد} two {موضوعان} few {<n>#</n> مواضيع} many {<n>#</n> موضوعًا} other {<n>#</n> موضوع}}",
+    "titled": "{kind} · <t>{title}</t>"
+  },
+  "notToday": {
+    "title": "ليس اليوم",
+    "line": "{days} · {count, plural, zero {لا بطاقات تنتظر} one {بطاقة واحدة تنتظر} two {بطاقتان تنتظران} few {<n>#</n> بطاقات تنتظر} many {<n>#</n> بطاقة تنتظر} other {<n>#</n> بطاقة تنتظر}}",
+    "tomorrow": "غدًا",
+    "start": "ابدأ {plan}",
+    "extra": "تريد المزيد؟ يمكنك بدء أي خطة في أي يوم."
+  },
+  "weekly": {
+    "title": "مراجعة هذا الأسبوع جاهزة",
+    "body": "اطّلع على وتيرتك واقتراحات مرشديك.",
+    "open": "افتح المراجعة الأسبوعية"
+  },
+  "empty": {
+    "noPlan": {
+      "title": "أنشئ خطتك الأولى",
+      "body": "اختر لغة وحدّد مستواك الآن. تُبنى جلستك اليومية من خطتك.",
+      "action": "خطة جديدة"
+    }
+  },
+  "setup": {
+    "title": "تجهيز خطتك",
+    "intro": "نضيف مقاطع حقيقية وجملًا أمثلة إلى كل درس. يمكنك الدراسة في هذه الأثناء.",
+    "retry": "حاول مجددًا",
+    "finished": "صارت دروسك تتضمّن مقاطع حقيقية",
+    "finishedPlain": "خطتك جاهزة",
+    "waiting": "بانتظار البدء",
+    "status": {
+      "pending": "في الانتظار",
+      "running": "قيد التنفيذ",
+      "done": "تمّ",
+      "failed": "تعذّر",
+      "skipped": "متخطّى"
+    },
+    "ytdlp": {
+      "title": "أداة يوتيوب",
+      "running": "تنزيل yt-dlp الذي يقرأ ترجمات يوتيوب",
+      "done": "جاهزة",
+      "failed": "تعذّر الحصول على أداة يوتيوب ({reason})"
+    },
+    "channels": {
+      "title": "القنوات المقترحة",
+      "runningStart": "فهرسة القنوات المقترحة",
+      "running": "فهرسة {total, plural, zero {# قناة} one {قناة واحدة} two {قناتين} few {# قنوات} many {# قناة} other {# قناة}} · {done, number} من {total, number} جاهزة",
+      "done": "{done, plural, zero {لا قنوات جاهزة} one {قناة واحدة جاهزة} two {قناتان جاهزتان} few {# قنوات جاهزة} many {# قناة جاهزة} other {# قناة جاهزة}}",
+      "failed": "تعذّرت فهرسة القنوات ({reason})"
+    },
+    "tatoeba": {
+      "title": "جمل أمثلة",
+      "running": "تنزيل جمل Tatoeba",
+      "done": "جمل Tatoeba جاهزة",
+      "failed": "تعذّر الحصول على جمل Tatoeba ({reason})"
+    },
+    "match": {
+      "title": "مقاطع لدروسك",
+      "runningStart": "مطابقة المقاطع مع دروسك",
+      "running": "مطابقة المقاطع مع {total, plural, zero {# درس} one {درس واحد} two {درسين} few {# دروس} many {# درسًا} other {# درس}}",
+      "done": "{done, plural, =0 {لم تُطابَق مقاطع بعد} one {طُوبقت المقاطع مع درس واحد} two {طُوبقت المقاطع مع درسين} few {طُوبقت المقاطع مع # دروس} many {طُوبقت المقاطع مع # درسًا} other {طُوبقت المقاطع مع # درس}}",
+      "failed": "تعذّرت مطابقة المقاطع ({reason})"
+    },
+    "skipped": {
+      "off": "متوقّف في هذه الخطة",
+      "no_channels_for_language": "لا قنوات مقترحة لهذه اللغة بعد",
+      "no_sentences_for_language": "لا جمل أمثلة لهذه اللغة بعد",
+      "other": "متخطّى"
+    },
+    "reason": {
+      "network": "الشبكة",
+      "checksum": "الملف الذي نُزّل لا يطابق",
+      "cancelled": "أُلغي",
+      "yt_dlp_missing": "لا توجد أداة يوتيوب",
+      "no_captions": "لا ترجمات",
+      "interrupted": "انقطع",
+      "other": "حدث خطأ"
+    }
+  },
+  "phrase": {
+    "title": "عبارة اليوم"
+  },
+  "draft": {
+    "title": "<bdi>{guru}</bdi> يكتب خطتك <bdi>{plan}</bdi>",
+    "ready": "خطتك <bdi>{plan}</bdi> جاهزة للمراجعة",
+    "failed": "توقفت كتابة خطتك <bdi>{plan}</bdi>",
+    "open": "افتح"
+  }
+}

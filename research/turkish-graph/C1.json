@@ -1,0 +1,1188 @@
+[
+  {
+    "id": "tr.c1.grammar.concessive-clauses",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Concessive clauses (even if / although)",
+    "description": "Choose between -sA dA, -sA bile, -mAsInA rağmen, -DIğI hâlde and -mAsInA karşın to express concession, and know their register: -mAsInA karşın is formal and -sA bile is emphatic. The Arabic loan 'rağmen' (رغم) is a quick win for Arabic speakers.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Yağmur yağsa da yürüyüşe çıkacağız.", "en": "Even if it rains, we'll go for a walk.", "audio": true },
+      { "tr": "Çok çalışmasına rağmen sınavı geçemedi.", "en": "Despite working hard, he couldn't pass the exam.", "audio": true },
+      { "tr": "Doğruyu bildiği hâlde söylemedi.", "en": "Although he knew the truth, he didn't say it.", "audio": true },
+      { "tr": "Bana para versen bile oraya gitmem.", "en": "I wouldn't go there even if you paid me.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C1: 'Consistently maintains a high degree of grammatical accuracy; errors are rare and difficult to spot.'"],
+    "tasks": ["Rewrite 6 'ama' sentences using four different concessive forms, then have the AI rate how formal each one sounds."],
+    "sources": ["pedagogy-standard (unverified)", "CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4"]
+  },
+  {
+    "id": "tr.c1.grammar.dikca-proportional",
+    "level": "C1",
+    "type": "grammar",
+    "title": "-DIkçA: the more..., the more...",
+    "description": "Use -DIkçA for proportional or repeated action ('the more X, the more Y', 'whenever'), and recognise lexicalised forms such as gittikçe (increasingly) and oldukça (quite).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Okudukça daha çok merak ediyorum.", "en": "The more I read, the more curious I get.", "audio": true },
+      { "tr": "Türkçe konuştukça akıcılığın artar.", "en": "The more you speak Turkish, the more fluent you become.", "audio": true },
+      { "tr": "Hava gittikçe soğuyor.", "en": "The weather is getting colder and colder.", "audio": true },
+      { "tr": "Tükettikçe tükenen insan.", "en": "The human who wears out the more he consumes (Gazi TÖMER C1 text title).", "audio": false }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Coherence and cohesion C1: controlled use of organisational patterns, connectors and cohesive devices"],
+    "tasks": ["Finish 8 prompts like 'Şehir büyüdükçe...' and get AI feedback on the vowel and consonant harmony of the suffix."],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Farkında mısınız?' text 'Tükettikçe Tükenen İnsan'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.casina-as-if",
+    "level": "C1",
+    "type": "grammar",
+    "title": "-cAsInA / -mIşçAsInA: as if",
+    "description": "Use -cAsInA and -mIşçAsInA to describe manner as if something were the case. These are a more literary alternative to 'sanki ... gibi' and '-mIş gibi'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Hiçbir şey olmamışçasına gülümsedi.", "en": "She smiled as if nothing had happened.", "audio": true },
+      { "tr": "Delicesine çalışıyor.", "en": "He works like mad.", "audio": true },
+      { "tr": "Çocukçasına sevindi.", "en": "He was happy like a child.", "audio": true },
+      { "tr": "Beni hiç tanımıyormuşçasına davrandı.", "en": "He acted as if he didn't know me at all.", "audio": false }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 General linguistic range C1: 'Can select an appropriate formulation from a broad range of language to express themselves clearly, without having to restrict what they want to say.'"],
+    "tasks": ["Convert 5 'sanki ... gibi' sentences into -cAsInA / -mIşçAsInA and say which version sounds more literary."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.ir-maz-immediacy",
+    "level": "C1",
+    "type": "grammar",
+    "title": "-(I)r -mAz and -DIğI gibi: as soon as",
+    "description": "Express immediate succession with the doubled aorist (-(A/I)r -mAz) or with -DIğI gibi, and contrast both with -DIktAn sonra.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Eve gelir gelmez uyudu.", "en": "He fell asleep as soon as he got home.", "audio": true },
+      { "tr": "Haberi duyar duymaz beni aradı.", "en": "She called me the moment she heard the news.", "audio": true },
+      { "tr": "Kapıyı açtığı gibi içeri daldı.", "en": "As soon as he opened the door, he burst in.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C1"],
+    "tasks": ["Tell the AI a 60-second story about your morning that uses -Ir -mAz at least twice."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.compound-verbs-aspect",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Aspectual compound verbs (-Ivermek, -Adurmak, -Akalmak, -Ayazmak, -Agelmek)",
+    "description": "Recognise and use the descriptive compound verbs that show suddenness or casualness (-Ivermek), continuation while waiting (-Adurmak), being frozen in place (-Akalmak), nearly doing something (-Ayazmak), and long-standing custom (-Agelmek).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Şu kapıyı açıver, lütfen.", "en": "Just open that door, please.", "audio": true },
+      { "tr": "Sen yemeğe başlayadur, ben hemen geliyorum.", "en": "You go ahead and start eating, I'm coming.", "audio": true },
+      { "tr": "Haberi duyunca öylece kalakaldı.", "en": "When she heard the news, she just stood there frozen.", "audio": true },
+      { "tr": "Merdivenden düşeyazdım.", "en": "I almost fell down the stairs.", "audio": true },
+      { "tr": "Bu gelenek yüzyıllardır süregelmektedir.", "en": "This tradition has continued for centuries.", "audio": false }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C1: 'Has a good command of a broad lexical repertoire including idiomatic expressions and colloquialisms.'"],
+    "tasks": ["Listen to 6 audio clips and tag each compound verb with its meaning (suddenness, continuation, frozen, almost, custom)."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.past-counterfactual",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Past counterfactuals (-sAydI / -mIş olsaydı ... -Irdı / -mIş olurdu)",
+    "description": "Form unreal past conditionals and mixed conditionals, including the perfect forms -mIş olsaydı and -mIş olurdu, to express regret and alternative outcomes.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Erken çıksaydık treni kaçırmazdık.", "en": "If we had left early, we wouldn't have missed the train.", "audio": true },
+      { "tr": "Bilseydim sana söylerdim.", "en": "If I had known, I would have told you.", "audio": true },
+      { "tr": "O teklifi kabul etmiş olsaydım şimdi İstanbul'da yaşıyor olurdum.", "en": "If I had accepted that offer, I'd be living in Istanbul now.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.concessive-clauses"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C1"],
+    "tasks": ["Talk with the AI for 3 minutes about a decision you regret using 'Keşke...' and '-sAydI ... -IrdI'."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.epistemic-modality",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Epistemic modality: -mIş olmalı, -sA gerek, -AbIlIr, -DIr",
+    "description": "Express degrees of certainty about present and past situations with -(I)yor olmalı, -mIş olmalı, -sA gerek, -mIş olabilir and assumptive -DIr.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Çok yorgun görünüyor; bütün gece çalışmış olmalı.", "en": "He looks very tired; he must have worked all night.", "audio": true },
+      { "tr": "Toplantı iptal edilmiş olsa gerek.", "en": "The meeting must have been cancelled.", "audio": true },
+      { "tr": "Şu anda yolda olabilir.", "en": "She may be on the way right now.", "audio": true },
+      { "tr": "Herhâlde eve varmıştır.", "en": "He has probably arrived home by now.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.past-counterfactual"],
+    "can_do_refs": ["CEFR CV 2020 Thematic development C1: 'qualifying their statements ... appropriately'"],
+    "tasks": ["Look at 5 picture or situation prompts and give three guesses for each, each at a different certainty level."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.dir-generalizing",
+    "level": "C1",
+    "type": "grammar",
+    "title": "-DIr in formal and generalising statements",
+    "description": "Use -DIr to mark general truths, definitions, official certainty and duration (yıllardır). It is common in academic texts, news and signage, and it sounds stiff in casual speech.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Sigara sağlığa zararlıdır.", "en": "Smoking is harmful to health.", "audio": true },
+      { "tr": "Bu konu yıllardır tartışılıyor.", "en": "This issue has been debated for years.", "audio": true },
+      { "tr": "Başvurular 15 Mart tarihinde sona ermiştir.", "en": "Applications closed on 15 March.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.epistemic-modality"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1: recognising register shifts"],
+    "tasks": ["Sort 10 sentences into 'news/academic' and 'chat' by their use of -DIr, then rewrite two chat sentences in a formal register."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.ki-conjunction",
+    "level": "C1",
+    "type": "grammar",
+    "title": "The conjunction ki (öyle ... ki, sanıyorum ki, -AcAktI ki)",
+    "description": "Use the Persian-origin conjunction ki for result clauses (öyle/o kadar ... ki), object clauses after verbs of thinking and saying, purpose with the optative, and the narrative interruption pattern '-AcAktIm ki...'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Öyle yorgunum ki ayakta duramıyorum.", "en": "I'm so tired that I can't stand up.", "audio": true },
+      { "tr": "Biliyorum ki haklısın.", "en": "I know that you're right.", "audio": true },
+      { "tr": "Tam çıkacaktım ki telefon çaldı.", "en": "I was just about to leave when the phone rang.", "audio": true },
+      { "tr": "Erken yat ki sabah yorgun olmayasın.", "en": "Go to bed early so that you won't be tired in the morning.", "audio": false }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Coherence and cohesion C1"],
+    "tasks": ["Narrate a surprising moment using 'tam ...-AcAktIm ki' and 'öyle ... ki', then have the AI check your word order."],
+    "sources": ["Bandırma TÖMER Öğretim Programı, C1 theme 'Öyle bir geçer zaman ki'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.reported-speech-advanced",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Advanced reported speech (diye, -DIğInI / -AcAğInI, -DIğI bildirildi)",
+    "description": "Report statements, questions and commands with nominalised clauses, 'diye' and evidential -mIş, and recognise the impersonal reporting formulas used in the news (açıklandı, bildirildi, belirtildi).",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Bakan, vergilerin artırılmayacağını açıkladı.", "en": "The minister announced that taxes would not be raised.", "audio": true },
+      { "tr": "Yarın gelecekmiş.", "en": "Apparently he's coming tomorrow.", "audio": true },
+      { "tr": "'Geç kalmayın' diye uyardı.", "en": "He warned, 'Don't be late.'", "audio": true },
+      { "tr": "Toplantının ertelendiği bildirildi.", "en": "It was reported that the meeting had been postponed.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.ki-conjunction"],
+    "can_do_refs": ["CEFR CV 2020 Mediation – Relaying specific information in speech/writing (C1)"],
+    "tasks": ["Listen to a 90-second news clip and report its three main claims with -DIğInI / -AcAğInI."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.nominalization-academic",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Nominalisation for academic and formal style",
+    "description": "Package whole propositions as noun phrases with -mA, -Iş and -DIk/-AcAk plus case (e.g. -mAsI gerekir, -mAsI bakımından, -DIğI için, -mAsIyla), the way reports and essays do.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Sorunun çözülmesi için iş birliği gerekmektedir.", "en": "Cooperation is required to solve the problem.", "audio": true },
+      { "tr": "Bu kararın alınması kaçınılmazdı.", "en": "Taking this decision was inevitable.", "audio": true },
+      { "tr": "Nüfusun hızla artması, kaynakların azalmasına yol açmaktadır.", "en": "Rapid population growth is leading to a decline in resources.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.reported-speech-advanced"],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C1"],
+    "tasks": ["Turn 5 spoken-style sentences into one nominalised academic sentence each, then have the AI compare them with a model answer."],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 writing kazanım 'karmaşık konularda bir kompozisyon veya rapor yazar'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.impersonal-passive-mektedir",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Impersonal passive and formal -mAktAdIr",
+    "description": "Use impersonal passives (görüşülmüştür, görülmektedir) and the formal continuous -mAktA(dIr) in reports, research and official texts, and switch back to -(I)yor in speech.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Araştırmada 500 kişiyle görüşülmüştür.", "en": "500 people were interviewed in the study.", "audio": false },
+      { "tr": "Bu yöntemin etkili olduğu görülmektedir.", "en": "This method is seen to be effective.", "audio": true },
+      { "tr": "Konu hâlâ tartışılmaktadır.", "en": "The issue is still being discussed.", "audio": true },
+      { "tr": "Türkiye'de günde ortalama üç bardak çay içilir.", "en": "In Türkiye, people drink three glasses of tea a day on average.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.nominalization-academic", "tr.c1.grammar.dir-generalizing"],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C1"],
+    "tasks": ["Rewrite a 120-word informal blog paragraph as a report paragraph using impersonal passives and -mAktAdIr."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.causative-passive-stacking",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Stacked voice: causative + passive",
+    "description": "Build and parse stacked voice suffixes (yap-tır-ıl-, oku-t-ul-, yık-tır-ıl-) to say who had something done and by whom.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Arabamı tamir ettirdim.", "en": "I had my car repaired.", "audio": true },
+      { "tr": "Eski bina belediye tarafından yıktırıldı.", "en": "The old building was demolished on the municipality's orders.", "audio": true },
+      { "tr": "Öğrencilere her hafta bir kitap okutuluyor.", "en": "Students are made to read a book every week.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.impersonal-passive-mektedir"],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C1"],
+    "tasks": ["Morphology drill: split 10 stacked verbs into root and suffixes, then use 3 of them to explain a home-repair situation to the AI landlord."],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 vocab 'yaptırmak, tamir ettirmek'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.participle-chains",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Nested participles and -AsI / -mAyA değer",
+    "description": "Process long left-branching relative clauses (yazdığı kitabın çevrildiği diller) and use the evaluative participle -AsI and '-mAyA değer'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Yazdığı kitabın çevrildiği dillerin sayısı yirmiyi geçti.", "en": "The number of languages his book has been translated into passed twenty.", "audio": false },
+      { "tr": "Okunası bir roman.", "en": "A novel that deserves to be read.", "audio": true },
+      { "tr": "Kapadokya kesinlikle görülmeye değer.", "en": "Cappadocia is definitely worth seeing.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.nominalization-academic"],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C1: 'Can understand in detail lengthy, complex texts...'"],
+    "tasks": ["Parse 5 long newspaper noun phrases from right to left and translate them into English or Arabic."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.formal-converbs",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Formal converbs and comparison (-mAksIzIn, -mAklA birlikte, -mAktansA, -mAktAn ziyade, suretiyle)",
+    "description": "Use the formal converbs and comparative structures of written Turkish to add nuance: 'without', 'while also', 'rather than', and 'by means of'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Hiçbir şey söylemeksizin odadan çıktı.", "en": "He left the room without saying a word.", "audio": true },
+      { "tr": "Pahalı olmakla birlikte oldukça kaliteli.", "en": "Although expensive, it is quite high-quality.", "audio": true },
+      { "tr": "Beklemektense şimdi gidelim.", "en": "Rather than waiting, let's go now.", "audio": true },
+      { "tr": "Eleştirmekten ziyade çözüm önermeliyiz.", "en": "Rather than criticising, we should propose solutions.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.concessive-clauses", "tr.c1.grammar.nominalization-academic"],
+    "can_do_refs": ["CEFR CV 2020 General linguistic range C1"],
+    "tasks": ["In an AI debate on remote work, use at least three of these converbs and get a score for range."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.discourse-connectors",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Discourse connectors (oysa, hâlbuki, nitekim, ne var ki, kaldı ki, dolayısıyla)",
+    "description": "Signal contrast, confirmation, concession, escalation and consequence with the connectors used in argument. Several of them come from Arabic, which helps Arabic speakers: hâlbuki (حال), nitekim, dolayısıyla.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Herkes geleceğini söyledi; oysa kimse gelmedi.", "en": "Everyone said they'd come; yet nobody did.", "audio": true },
+      { "tr": "Nitekim sonuçlar da bunu doğruladı.", "en": "Indeed, the results confirmed this.", "audio": true },
+      { "tr": "Proje iyiydi, ne var ki bütçe yetersizdi.", "en": "The project was good; however, the budget was insufficient.", "audio": true },
+      { "tr": "Kaldı ki bu konuda uzman da değil.", "en": "Besides, he isn't even an expert on this.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.ki-conjunction"],
+    "can_do_refs": ["CEFR CV 2020 Coherence and cohesion C1: 'Can produce clear, smoothly flowing, well-structured speech, showing controlled use of organisational patterns, connectors and cohesive devices.'"],
+    "tasks": ["Fill in the missing connectors in a 200-word op-ed, then explain your choices to the AI."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.correlative-conjunctions",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Correlatives (ne...ne, ya...ya, hem...hem, gerek...gerekse, ...olsun ...olsun)",
+    "description": "Use paired conjunctions correctly, including the verb-polarity rule with ne...ne (the verb stays positive) and the formal gerek...gerekse.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Ne parası var ne zamanı.", "en": "He has neither money nor time.", "audio": true },
+      { "tr": "Ya şimdi ya hiç.", "en": "Now or never.", "audio": true },
+      { "tr": "Gerek öğrenciler gerekse öğretmenler bu karara itiraz etti.", "en": "Both students and teachers objected to this decision.", "audio": false },
+      { "tr": "Zengin olsun fakir olsun, herkes eşittir.", "en": "Rich or poor, everyone is equal.", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Grammatical accuracy C1"],
+    "tasks": ["Correct 8 sentences that contain common correlative errors, such as a negative verb after ne...ne."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.emphatic-particles-word-order",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Focus, inverted word order and emphatic particles (bile, dahi, hele, ya, işte)",
+    "description": "Control focus with the pre-verbal position and with inverted sentences (devrik cümle) used in speech and poetry, and add attitude with the particles bile, dahi, hele, ya and işte.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Kitabı Ali okudu.", "en": "It was Ali who read the book.", "audio": true },
+      { "tr": "Annem bile anladı.", "en": "Even my mother understood.", "audio": true },
+      { "tr": "Hele bir gel, konuşuruz.", "en": "Just come over first, then we'll talk.", "audio": true },
+      { "tr": "Söylemiştim ya!", "en": "I told you so!", "audio": true },
+      { "tr": "Gel buraya!", "en": "Come here! (inverted, colloquial)", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Phonological control – Prosodic features C1: 'Can vary intonation and place sentence stress correctly in order to express precisely what they mean to say.'"],
+    "tasks": ["Say the same sentence 4 ways, moving the focus each time, and have the AI identify which element you emphasised."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.abstract-derivation",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Abstract word formation (-sAl, -lIk, -CIlIk, -mIşlIk, -ImsI, -gAn)",
+    "description": "Derive and decode abstract nouns and adjectives (toplumsal, gönüllülük, vurdumduymazlık, ekşimsi, çalışkan) so that unknown academic words can be guessed from their roots.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "toplum → toplumsal", "en": "society → social", "audio": true },
+      { "tr": "gönüllü → gönüllülük", "en": "volunteer → volunteerism", "audio": true },
+      { "tr": "yaşanmışlık", "en": "lived experience", "audio": true },
+      { "tr": "ekşi → ekşimsi", "en": "sour → sourish", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading – Identifying cues and inferring C1"],
+    "tasks": ["Guess the meanings of 10 unseen derived words from an article, then check them in the TDK dictionary."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.grammar.hedging",
+    "level": "C1",
+    "type": "grammar",
+    "title": "Hedging and stance (-DIğI söylenebilir, görünen o ki, bildiğim kadarıyla)",
+    "description": "Soften and qualify claims the way academic and professional Turkish does, using modal passives, stance phrases and attribution with '-A göre'.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "Sonuçların olumlu olduğu söylenebilir.", "en": "It can be said that the results are positive.", "audio": true },
+      { "tr": "Görünen o ki toplantı uzayacak.", "en": "It seems the meeting is going to run long.", "audio": true },
+      { "tr": "Bildiğim kadarıyla başvuru süresi uzatıldı.", "en": "As far as I know, the application period was extended.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.epistemic-modality", "tr.c1.grammar.impersonal-passive-mektedir"],
+    "can_do_refs": ["CEFR CV 2020 Formal discussion C1: 'Can ... argue a formal position convincingly, responding to questions and comments ...'"],
+    "tasks": ["Take 5 blunt claims and rewrite each in a hedged academic version and a hedged meeting version."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.vocab_set.culture-arts",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Culture, arts and architecture",
+    "description": "Vocabulary for talking about Turkish architecture, folk dance, festivals and the arts, from the Gazi TÖMER C1 theme 'Kültür ve Sanat'. Many terms are Arabic loans (mimar, sanat, inşaat, kültür is French), which helps Arabic speakers.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Mimar Sinan'ın eserleri Osmanlı mimarisinin zirvesidir.", "en": "Mimar Sinan's works are the peak of Ottoman architecture.", "audio": true },
+      { "tr": "Nevruz, birçok ülkede bahar şenliği olarak kutlanır.", "en": "Nowruz is celebrated in many countries as a spring festival.", "audio": true }
+    ],
+    "items": [
+      { "tr": "mimari", "en": "architecture" },
+      { "tr": "inşa etmek", "en": "to construct" },
+      { "tr": "eser", "en": "work (of art)" },
+      { "tr": "motif", "en": "motif, pattern" },
+      { "tr": "simge / sembol", "en": "symbol" },
+      { "tr": "şölen", "en": "feast, festival" },
+      { "tr": "şenlik", "en": "festivity" },
+      { "tr": "halk oyunları", "en": "folk dances" },
+      { "tr": "geleneksel", "en": "traditional" },
+      { "tr": "gösteri", "en": "performance, show" },
+      { "tr": "miras", "en": "heritage" },
+      { "tr": "sergi", "en": "exhibition" },
+      { "tr": "çağdaş", "en": "contemporary" },
+      { "tr": "estetik", "en": "aesthetic" },
+      { "tr": "hat sanatı", "en": "calligraphy" },
+      { "tr": "çini", "en": "glazed tile" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Kültür ve Sanat' söz varlığı"]
+  },
+  {
+    "id": "tr.c1.vocab_set.health-science",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Health, genetics and science",
+    "description": "Vocabulary for genetics, disease, treatment and research, from the Gazi TÖMER C1 theme 'Sağlığım'. Arabic loans include tedavi (تداوي), tahlil (تحليل) and teşhis (تشخيص).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bulaşıcı hastalıklar aşıyla önlenebilir.", "en": "Infectious diseases can be prevented with vaccines.", "audio": true },
+      { "tr": "Araştırmacılar yeni bir tedavi yöntemi geliştirdi.", "en": "Researchers developed a new treatment method.", "audio": true }
+    ],
+    "items": [
+      { "tr": "genetik şifre", "en": "genetic code" },
+      { "tr": "tedavi", "en": "treatment" },
+      { "tr": "teşhis", "en": "diagnosis" },
+      { "tr": "tahlil", "en": "medical test, analysis" },
+      { "tr": "bulaşıcı", "en": "contagious" },
+      { "tr": "bulaşmak", "en": "to be transmitted, spread" },
+      { "tr": "aşı", "en": "vaccine" },
+      { "tr": "bağışıklık", "en": "immunity" },
+      { "tr": "mutasyon", "en": "mutation" },
+      { "tr": "evrim", "en": "evolution" },
+      { "tr": "araştırma", "en": "research" },
+      { "tr": "bulgu", "en": "finding" },
+      { "tr": "yan etki", "en": "side effect" },
+      { "tr": "doğurganlık oranı", "en": "fertility rate" },
+      { "tr": "nüfus patlaması", "en": "population explosion" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Sağlığım' söz varlığı"]
+  },
+  {
+    "id": "tr.c1.vocab_set.technology-environment",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Technology, consumption and environment",
+    "description": "Vocabulary for technology, consumer culture, waste and sustainability, from the Gazi TÖMER C1 theme 'Farkında mısınız?'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Elektronik atıklar çevre için ciddi bir tehdit oluşturuyor.", "en": "Electronic waste poses a serious threat to the environment.", "audio": true },
+      { "tr": "Sosyal medyanın faydaları kadar zararları da var.", "en": "Social media has as many harms as benefits.", "audio": true }
+    ],
+    "items": [
+      { "tr": "atık", "en": "waste" },
+      { "tr": "geri dönüşüm", "en": "recycling" },
+      { "tr": "sürdürülebilir", "en": "sustainable" },
+      { "tr": "tüketim", "en": "consumption" },
+      { "tr": "icat etmek", "en": "to invent" },
+      { "tr": "yapay zekâ", "en": "artificial intelligence" },
+      { "tr": "veri", "en": "data" },
+      { "tr": "zehirli", "en": "toxic" },
+      { "tr": "iklim değişikliği", "en": "climate change" },
+      { "tr": "kaynak", "en": "resource, source" },
+      { "tr": "medeniyet", "en": "civilisation" },
+      { "tr": "facia", "en": "disaster, tragedy" },
+      { "tr": "kullanım kılavuzu", "en": "user manual" },
+      { "tr": "planlı eskitme", "en": "planned obsolescence" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Farkında mısınız?' söz varlığı", "pedagogy-standard (unverified) for 'planlı eskitme', 'yapay zekâ'"]
+  },
+  {
+    "id": "tr.c1.vocab_set.society-relationships",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Society, family and relationships",
+    "description": "Abstract vocabulary for family, marriage, trust and social change, from the Gazi TÖMER C1 text 'Karşı Cinsi Anlama Kılavuzu'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Güven, her ilişkinin temelidir.", "en": "Trust is the foundation of every relationship.", "audio": true },
+      { "tr": "Boşanma oranları son yıllarda arttı.", "en": "Divorce rates have risen in recent years.", "audio": true }
+    ],
+    "items": [
+      { "tr": "güven", "en": "trust" },
+      { "tr": "sadakat", "en": "loyalty, fidelity" },
+      { "tr": "evlilik", "en": "marriage" },
+      { "tr": "boşanma", "en": "divorce" },
+      { "tr": "akraba", "en": "relative" },
+      { "tr": "kuşak çatışması", "en": "generation gap" },
+      { "tr": "toplumsal cinsiyet", "en": "gender" },
+      { "tr": "önyargı", "en": "prejudice" },
+      { "tr": "eşitlik", "en": "equality" },
+      { "tr": "dayanışma", "en": "solidarity" },
+      { "tr": "göç", "en": "migration" },
+      { "tr": "uyum sağlamak", "en": "to adapt, integrate" },
+      { "tr": "hoşgörü", "en": "tolerance" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Vocabulary range C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Farkında mısınız?' 2. metin söz varlığı", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.vocab_set.literature",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Literature and literary emotion",
+    "description": "Vocabulary for genres, narrative technique and the emotional vocabulary of Turkish literature (hüzün, gurbet, hasret), from the Gazi TÖMER theme 'Edebiyat Dünyasından'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Gurbette olmak insana hüzün verir.", "en": "Being far from home makes a person melancholic.", "audio": true },
+      { "tr": "Romanın anlatıcısı olayları geriye dönüşlerle aktarıyor.", "en": "The novel's narrator relates events through flashbacks.", "audio": true }
+    ],
+    "items": [
+      { "tr": "öykü / hikâye", "en": "short story" },
+      { "tr": "roman", "en": "novel" },
+      { "tr": "şiir / dize / mısra", "en": "poem / line / verse" },
+      { "tr": "anlatıcı", "en": "narrator" },
+      { "tr": "kahraman", "en": "protagonist, hero" },
+      { "tr": "olay örgüsü", "en": "plot" },
+      { "tr": "mecaz", "en": "metaphor, figurative meaning" },
+      { "tr": "hüzün", "en": "melancholy" },
+      { "tr": "keder", "en": "grief" },
+      { "tr": "ayrılık", "en": "separation" },
+      { "tr": "gurbet", "en": "being away from one's homeland (غربة)" },
+      { "tr": "hasret", "en": "longing (حسرة)" },
+      { "tr": "özlem", "en": "yearning" },
+      { "tr": "yolculuk", "en": "journey" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Reading as a leisure activity C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Edebiyat Dünyasından' söz varlığı"]
+  },
+  {
+    "id": "tr.c1.vocab_set.academic-argument",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Academic and argument vocabulary",
+    "description": "Core words for building and evaluating arguments in essays, reports and debates. Many are Arabic loans (iddia ادعاء, delil دليل, netice نتيجة, tahlil تحليل) that Arabic speakers can recognise immediately.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu iddiayı destekleyen yeterli kanıt yok.", "en": "There isn't enough evidence to support this claim.", "audio": true },
+      { "tr": "Varsayımlarımızı yeniden gözden geçirmeliyiz.", "en": "We should reconsider our assumptions.", "audio": true }
+    ],
+    "items": [
+      { "tr": "iddia", "en": "claim" },
+      { "tr": "tez", "en": "thesis" },
+      { "tr": "kanıt / delil", "en": "evidence / proof" },
+      { "tr": "varsayım", "en": "assumption" },
+      { "tr": "sonuç / netice", "en": "conclusion, result" },
+      { "tr": "çıkarım", "en": "inference" },
+      { "tr": "çelişki", "en": "contradiction" },
+      { "tr": "karşı görüş", "en": "counter-argument" },
+      { "tr": "gerekçe", "en": "justification" },
+      { "tr": "değerlendirmek", "en": "to evaluate" },
+      { "tr": "ele almak", "en": "to address, deal with" },
+      { "tr": "göz ardı etmek", "en": "to overlook" },
+      { "tr": "vurgulamak", "en": "to emphasise" },
+      { "tr": "kaçınılmaz", "en": "inevitable" },
+      { "tr": "nesnel / öznel", "en": "objective / subjective" },
+      { "tr": "çözümleme", "en": "analysis" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C1", "CEFR CV 2020 Formal discussion C1"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 kazanım 'Bir ana tez etrafında farklı bilgi ve verileri bir araya getirerek ... metinler yazar'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.vocab_set.economy-work",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Economy, business and freelance work",
+    "description": "Vocabulary for contracts, invoicing, negotiation and economic news, chosen for a remote professional living in Türkiye.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Sözleşmede ödeme koşulları açıkça belirtilmeli.", "en": "Payment terms should be stated clearly in the contract.", "audio": true },
+      { "tr": "Enflasyon alım gücünü düşürüyor.", "en": "Inflation is reducing purchasing power.", "audio": true }
+    ],
+    "items": [
+      { "tr": "sözleşme", "en": "contract" },
+      { "tr": "fatura kesmek", "en": "to issue an invoice" },
+      { "tr": "teklif", "en": "offer, proposal, quote" },
+      { "tr": "pazarlık", "en": "bargaining, negotiation" },
+      { "tr": "vergi", "en": "tax" },
+      { "tr": "serbest çalışan", "en": "freelancer" },
+      { "tr": "müşteri", "en": "client" },
+      { "tr": "enflasyon", "en": "inflation" },
+      { "tr": "alım gücü", "en": "purchasing power" },
+      { "tr": "döviz kuru", "en": "exchange rate" },
+      { "tr": "yatırım", "en": "investment" },
+      { "tr": "kâr / zarar", "en": "profit / loss" },
+      { "tr": "vade", "en": "term, due date" },
+      { "tr": "teslim tarihi", "en": "delivery deadline" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Goal-oriented co-operation C1"],
+    "tasks": [],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.vocab_set.media-politics",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "News, media and public affairs",
+    "description": "High-frequency words from Turkish news and political reporting, needed to follow TV news and newspapers in detail.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Meclis yeni yasayı kabul etti.", "en": "Parliament passed the new law.", "audio": true },
+      { "tr": "Açıklamaya göre görüşmeler olumlu geçti.", "en": "According to the statement, the talks went positively.", "audio": true }
+    ],
+    "items": [
+      { "tr": "meclis", "en": "parliament (مجلس)" },
+      { "tr": "yasa / kanun", "en": "law" },
+      { "tr": "seçim", "en": "election" },
+      { "tr": "muhalefet", "en": "opposition (مخالفة)" },
+      { "tr": "iktidar", "en": "ruling power (اقتدار)" },
+      { "tr": "açıklama", "en": "statement" },
+      { "tr": "gündem", "en": "agenda, current affairs" },
+      { "tr": "kamuoyu", "en": "public opinion" },
+      { "tr": "anlaşma", "en": "agreement" },
+      { "tr": "eleştiri", "en": "criticism" },
+      { "tr": "iddia edilen", "en": "alleged" },
+      { "tr": "kaynak", "en": "source" },
+      { "tr": "yetkili", "en": "official, authorised person" },
+      { "tr": "tepki", "en": "reaction" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Watching TV, film and video C1"],
+    "tasks": [],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.vocab_set.arabic-loans-formal",
+    "level": "C1",
+    "type": "vocab_set",
+    "title": "Arabic loans in formal Turkish (and false friends)",
+    "description": "Formal Turkish draws heavily on Arabic-origin words, so an Arabic speaker can raise their register quickly. Watch for meaning shifts: merak (Turkish 'curiosity' vs Arabic 'melancholy') and nefis (Turkish 'delicious, exquisite').",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Bu ihtimali göz ardı etmemek lazım.", "en": "We shouldn't overlook this possibility.", "audio": true },
+      { "tr": "Merak etme, hallederiz.", "en": "Don't worry, we'll sort it out.", "audio": true },
+      { "tr": "Yemek nefisti!", "en": "The food was delicious!", "audio": true }
+    ],
+    "items": [
+      { "tr": "ihtimal", "en": "possibility (احتمال)" },
+      { "tr": "ihtiyaç", "en": "need (احتياج)" },
+      { "tr": "itibar", "en": "reputation, credit (اعتبار)" },
+      { "tr": "tesir", "en": "influence, effect (تأثير)" },
+      { "tr": "mesele", "en": "issue, matter (مسألة)" },
+      { "tr": "tecrübe", "en": "experience (تجربة)" },
+      { "tr": "tahammül etmek", "en": "to tolerate (تحمّل)" },
+      { "tr": "müracaat", "en": "application (مراجعة)" },
+      { "tr": "tavsiye", "en": "recommendation (توصية)" },
+      { "tr": "mütevazı", "en": "humble, modest (متواضع)" },
+      { "tr": "muhtemelen", "en": "probably (محتمل)" },
+      { "tr": "mecbur", "en": "obliged (مجبور)" },
+      { "tr": "istikbal", "en": "the future, formal (استقبال)" },
+      { "tr": "merak", "en": "curiosity; 'merak etme' = don't worry (FALSE FRIEND)" },
+      { "tr": "nefis", "en": "delicious / exquisite; also 'self' (FALSE FRIEND)" },
+      { "tr": "münasebet", "en": "relation, connection; 'ne münasebet!' = no way! (مناسبة, meaning shift)" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Plurilingual comprehension C1: 'Can use their knowledge of contrasting genre conventions and textual patterns in languages in their plurilingual repertoire...'"],
+    "tasks": [],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) – plurilingual comprehension scale", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.idioms-deyimler",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "High-frequency idioms (deyimler)",
+    "description": "Recognise and use common body-part and everyday idioms that come up in films, conversation and columns. CEFR C1 expects learners to recognise a wide range of idiomatic expressions.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Uyarılarıma hiç kulak asmadı.", "en": "He paid no attention to my warnings.", "audio": true },
+      { "tr": "Haberi duyunca ağzı kulaklarına vardı.", "en": "When she heard the news, she grinned from ear to ear.", "audio": true }
+    ],
+    "items": [
+      { "tr": "kulak asmamak", "en": "to ignore, not heed" },
+      { "tr": "ağzı kulaklarına varmak", "en": "to grin from ear to ear" },
+      { "tr": "etekleri zil çalmak", "en": "to be overjoyed" },
+      { "tr": "dili tutulmak", "en": "to be speechless" },
+      { "tr": "göz yummak", "en": "to turn a blind eye" },
+      { "tr": "kılı kırk yarmak", "en": "to split hairs" },
+      { "tr": "ipe un sermek", "en": "to make excuses to avoid something" },
+      { "tr": "eli kulağında olmak", "en": "to be imminent" },
+      { "tr": "burnundan solumak", "en": "to be fuming" },
+      { "tr": "pabucu dama atılmak", "en": "to fall out of favour" },
+      { "tr": "kafa yormak", "en": "to rack one's brains" },
+      { "tr": "gözden düşmek", "en": "to lose favour" },
+      { "tr": "ateş pahası", "en": "extremely expensive" },
+      { "tr": "işi yokuşa sürmek", "en": "to make things difficult deliberately" },
+      { "tr": "nabzına göre şerbet vermek", "en": "to tell people what they want to hear" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension C1: 'Can recognise a wide range of idiomatic expressions and colloquialisms, appreciating register shifts.'", "Gazi TÖMER C1 kazanım: 'Görüşlerini fıkra, anekdot ve deyimler aracılığıyla esprili bir biçimde aktarır.'"],
+    "tasks": [],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Edebiyat Dünyasından' 3. metin", "pedagogy-standard (unverified) for idiom selection"]
+  },
+  {
+    "id": "tr.c1.phrase_set.proverbs-atasozleri",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Common proverbs (atasözleri)",
+    "description": "Know the proverbs Turks quote in everyday advice and debate, and be able to use one aptly to close an argument.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Acele etme, acele işe şeytan karışır.", "en": "Don't rush; haste is the devil's work.", "audio": true },
+      { "tr": "Az az biriktir, damlaya damlaya göl olur.", "en": "Save little by little; drop by drop, a lake forms.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Damlaya damlaya göl olur.", "en": "Many drops make a lake (small things add up)." },
+      { "tr": "Acele işe şeytan karışır.", "en": "Haste is from the devil." },
+      { "tr": "Ayağını yorganına göre uzat.", "en": "Stretch your legs according to your quilt (live within your means)." },
+      { "tr": "Sakla samanı, gelir zamanı.", "en": "Keep the straw; its time will come." },
+      { "tr": "Bin bilsen de bir bilene danış.", "en": "Even if you know a thousand things, consult someone who knows." },
+      { "tr": "Dost acı söyler.", "en": "A true friend tells bitter truths." },
+      { "tr": "Bir elin nesi var, iki elin sesi var.", "en": "One hand can't clap (teamwork)." },
+      { "tr": "Üzüm üzüme baka baka kararır.", "en": "A grape darkens by looking at another grape (people influence each other)." },
+      { "tr": "İşleyen demir ışıldar.", "en": "Iron that is worked shines." },
+      { "tr": "Ak akçe kara gün içindir.", "en": "White coins are for black days (save for hard times)." },
+      { "tr": "Komşu komşunun külüne muhtaçtır.", "en": "Neighbours need even each other's ashes." },
+      { "tr": "Su testisi su yolunda kırılır.", "en": "The water jug breaks on the way to the water (risk comes with habit)." }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.idioms-deyimler"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1: 'Can use language flexibly and effectively for social purposes, including emotional, allusive and joking usage.'"],
+    "tasks": [],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.debate-turn-taking",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Debate and turn-taking",
+    "description": "Phrases for agreeing in part, disagreeing politely, interrupting, holding the floor and steering a discussion back on topic, from the Gazi TÖMER C1 theme 'Kim Haklı?'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Sözünüzü kesiyorum ama burada önemli bir nokta var.", "en": "Sorry to interrupt, but there's an important point here.", "audio": true },
+      { "tr": "Haklısınız, ama şunu da göz ardı etmemek lazım.", "en": "You're right, but we shouldn't overlook this either.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Bu konuda size katılmıyorum.", "en": "I disagree with you on this." },
+      { "tr": "Kısmen katılıyorum, ancak...", "en": "I partly agree, however..." },
+      { "tr": "Sözünüzü kesiyorum ama...", "en": "Sorry to interrupt, but..." },
+      { "tr": "İzin verirseniz sözümü bitireyim.", "en": "If you'll allow me to finish..." },
+      { "tr": "Bir şey eklemek istiyorum.", "en": "I'd like to add something." },
+      { "tr": "Meseleye başka bir açıdan bakarsak...", "en": "If we look at the issue from another angle..." },
+      { "tr": "Bunu destekleyen veriler var mı?", "en": "Is there data supporting this?" },
+      { "tr": "Ne demek istediğinizi tam anlayamadım.", "en": "I didn't quite get what you mean." },
+      { "tr": "Konuya dönecek olursak...", "en": "Getting back to the topic..." },
+      { "tr": "Her iki tarafın da haklı olduğu noktalar var.", "en": "Both sides have valid points." },
+      { "tr": "Açıkçası ben farklı düşünüyorum.", "en": "Frankly, I think differently." },
+      { "tr": "Kısacası...", "en": "In short..." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Formal discussion C1: 'Can easily keep up with the debate, even on abstract, complex unfamiliar topics.'"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 kazanım 'Sorulara ve yorumlara uygun karşılıklar vererek ikna edici bir biçimde tartışır'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.presentation-signposting",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Presentation signposting",
+    "description": "Fixed phrases for opening, structuring, pointing to data, concluding and handling questions in a spoken presentation.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Grafikte de görüldüğü gibi satışlar ikinci çeyrekte düştü.", "en": "As the chart shows, sales dropped in the second quarter.", "audio": true },
+      { "tr": "Özetlemek gerekirse, üç temel sorun var.", "en": "To sum up, there are three main problems.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Bugün size ... hakkında bilgi vereceğim.", "en": "Today I'll tell you about..." },
+      { "tr": "Sunumumu üç bölüme ayırdım.", "en": "I've divided my presentation into three parts." },
+      { "tr": "Öncelikle...", "en": "First of all..." },
+      { "tr": "İkinci olarak...", "en": "Secondly..." },
+      { "tr": "Bu noktada şuna dikkat çekmek istiyorum:", "en": "At this point I'd like to draw attention to this:" },
+      { "tr": "Grafikte de görüldüğü gibi...", "en": "As can be seen in the chart..." },
+      { "tr": "Bir örnek vermek gerekirse...", "en": "To give an example..." },
+      { "tr": "Son olarak...", "en": "Finally..." },
+      { "tr": "Özetlemek gerekirse...", "en": "To sum up..." },
+      { "tr": "Sorularınızı alabilirim.", "en": "I'm happy to take your questions." },
+      { "tr": "Güzel bir soru, teşekkür ederim.", "en": "Good question, thank you." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Addressing audiences C1: 'Can give a clear, well-structured presentation on a complex subject...'"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 kazanım 'Kişisel veya mesleki ilgi alanlarına ilişkin bir konuda iyi geliştirilmiş bir sunum yapar'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.formal-correspondence",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Formal correspondence and petitions (dilekçe)",
+    "description": "Formulas for official letters, petitions to state offices and professional emails, including the hierarchical closings 'arz ederim' (to a superior) and 'rica ederim'.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Gereğinin yapılmasını saygılarımla arz ederim.", "en": "I respectfully request that the necessary action be taken.", "audio": true },
+      { "tr": "Ekte talep ettiğiniz belgeler sunulmuştur.", "en": "The documents you requested are attached.", "audio": false }
+    ],
+    "items": [
+      { "tr": "Sayın ...", "en": "Dear ... (formal)" },
+      { "tr": "İlgili makama", "en": "To whom it may concern" },
+      { "tr": "Konu:", "en": "Subject:" },
+      { "tr": "... tarihli başvuruma istinaden", "en": "With reference to my application dated ..." },
+      { "tr": "Bilgilerinize sunarım.", "en": "I submit this for your information." },
+      { "tr": "Gereğinin yapılmasını arz ederim.", "en": "I request the necessary action (to a superior)." },
+      { "tr": "Ekte ... sunulmuştur.", "en": "... is attached." },
+      { "tr": "Dönüşünüzü rica ederim.", "en": "I look forward to your reply." },
+      { "tr": "Saygılarımla", "en": "Respectfully / Kind regards" },
+      { "tr": "İyi çalışmalar dilerim.", "en": "Wishing you a good working day." },
+      { "tr": "Bilgilerinize rica ederim.", "en": "For your kind information." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Correspondence C1: 'Can ... write formal correspondence such as letters of clarification, application, recommendation...'"],
+    "tasks": [],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.colloquial-spoken",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Colloquial reactions and fillers",
+    "description": "Informal reactions, fillers and slang heard in films, TV and among friends. At C1 the learner should understand them and know where they are appropriate. Several are Arabic-derived (vallahi, eyvallah, helal olsun).",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Yok artık! Ciddi misin?", "en": "No way! Are you serious?", "audio": true },
+      { "tr": "Takma kafana, olur böyle şeyler.", "en": "Don't dwell on it, these things happen.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Valla(hi)", "en": "Honestly, I swear" },
+      { "tr": "Hadi ya!", "en": "Really? / No way!" },
+      { "tr": "Aynen", "en": "Exactly" },
+      { "tr": "Yok artık!", "en": "No way!" },
+      { "tr": "Ne alaka?", "en": "What's that got to do with it?" },
+      { "tr": "Boş ver.", "en": "Never mind / forget it." },
+      { "tr": "Takma kafana.", "en": "Don't worry about it." },
+      { "tr": "Abartma!", "en": "Don't exaggerate!" },
+      { "tr": "Kafayı yemek", "en": "to go crazy" },
+      { "tr": "Helal olsun!", "en": "Well done! / Respect!" },
+      { "tr": "Eyvallah", "en": "Thanks / OK (casual)" },
+      { "tr": "Şey...", "en": "Um... / thingy" },
+      { "tr": "Bi' dakka", "en": "Hang on a sec" },
+      { "tr": "Çok fena!", "en": "Awesome! / terrible! (context-dependent)" }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension C1: recognise colloquialisms and register shifts"],
+    "tasks": [],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 kazanım 'Bir ana dili konuşurunun günlük dilde yaptığı konuşmaları anlar'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.phrase_set.diplomatic-softening",
+    "level": "C1",
+    "type": "phrase_set",
+    "title": "Diplomatic softening for work and service",
+    "description": "Polite formulas for requesting, disagreeing and complaining tactfully with clients, landlords and officials, written or spoken.",
+    "knowledge_type": "memory",
+    "examples": [
+      { "tr": "Yanlış anlamadıysam teslim tarihi değişti, öyle mi?", "en": "If I understood correctly, the deadline changed, right?", "audio": true },
+      { "tr": "Kusura bakmayın ama bu fiyat bütçemizi aşıyor.", "en": "Sorry, but this price exceeds our budget.", "audio": true }
+    ],
+    "items": [
+      { "tr": "Müsaitseniz...", "en": "If you're available..." },
+      { "tr": "Rica etsem...", "en": "Could I ask you to..." },
+      { "tr": "Mümkünse...", "en": "If possible..." },
+      { "tr": "Yanlış anlamadıysam...", "en": "If I understood correctly..." },
+      { "tr": "Kusura bakmayın ama...", "en": "Excuse me, but..." },
+      { "tr": "Açık konuşmak gerekirse...", "en": "To be frank..." },
+      { "tr": "Bir önerim olacak.", "en": "I have a suggestion." },
+      { "tr": "Bunu bir daha düşünsek mi?", "en": "Shall we reconsider this?" },
+      { "tr": "Size zahmet olmazsa...", "en": "If it's no trouble..." },
+      { "tr": "Anlayışınız için teşekkür ederim.", "en": "Thank you for your understanding." }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1"],
+    "tasks": [],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.pronunciation.prosody-focus",
+    "level": "C1",
+    "type": "pronunciation",
+    "title": "Prosody: focus stress and attitudinal intonation",
+    "description": "Place sentence stress on the focused element before the verb, use the exceptions to final word stress (place names, some adverbs, the pre-stressing suffixes -mA- and -DIr), and vary intonation to show surprise, irony or reproach.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "ALİ geldi. / Ali GELDİ.", "en": "It was ALI who came. / Ali did COME.", "audio": true },
+      { "tr": "İSTANBUL, ANKARA (place-name stress)", "en": "Place names don't take final stress (İSTanbul, ANkara).", "audio": true },
+      { "tr": "Gelmedi mi?! (surprise) / Gelmedi mi... (reproach)", "en": "He didn't come?! / Didn't he come... (reproachful)", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.emphatic-particles-word-order"],
+    "can_do_refs": ["CEFR CV 2020 Phonological control C1: 'Can employ the full range of phonological features in the target language with sufficient control to ensure intelligibility throughout.'", "Prosodic features C1: 'Can vary intonation and place sentence stress correctly in order to express precisely what they mean to say.'"],
+    "tasks": ["Shadow 10 TV-dialogue lines and have the AI compare the pitch contours.", "Read one sentence three ways (neutral, surprised, ironic) and let the AI identify each."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) – phonological control scale", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.pronunciation.loanword-length-palatal",
+    "level": "C1",
+    "type": "pronunciation",
+    "title": "Loanword vowels: length, circumflex and palatal l/k",
+    "description": "Pronounce long vowels in Arabic and Persian loans (kâtip, millî, hâlâ vs hala) and the palatal k/g/l marked by the circumflex (kâr vs kar, lâzım). Arabic speakers must not reinsert ع or ح: saat, maalesef and tabii have no guttural consonants.",
+    "knowledge_type": "procedure",
+    "examples": [
+      { "tr": "hâlâ / hala", "en": "still / paternal aunt", "audio": true },
+      { "tr": "kâr / kar", "en": "profit / snow", "audio": true },
+      { "tr": "Maalesef saat on ikide kapanıyor.", "en": "Unfortunately it closes at twelve (no ع in maalesef or saat).", "audio": true },
+      { "tr": "Tabii ki geliyorum.", "en": "Of course I'm coming (tabii, not ṭabīʿī).", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Phonological control – Sound articulation C1"],
+    "tasks": ["Minimal-pair listening quiz (20 pairs such as kâr/kar and hâlâ/hala), then record each word and get AI feedback."],
+    "sources": ["pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.pronunciation.fast-speech-reductions",
+    "level": "C1",
+    "type": "pronunciation",
+    "title": "Fast colloquial speech reductions",
+    "description": "Recognise common reductions in natural speech (n'apıyosun, gelcem, bi', şöyle → şööle, -yor → -yo) so that films and street conversations become intelligible. Use them sparingly yourself.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "N'apıyosun? (Ne yapıyorsun?)", "en": "What are you doing?", "audio": true },
+      { "tr": "Yarın gelcem. (geleceğim)", "en": "I'll come tomorrow.", "audio": true },
+      { "tr": "Bi' bakar mısın? (bir)", "en": "Could you take a look?", "audio": true }
+    ],
+    "prerequisites": [],
+    "can_do_refs": ["CEFR CV 2020 Understanding conversation between other people C1: 'Can easily follow complex interactions between third parties in group discussion and debate...'"],
+    "tasks": ["Dictation: write the full standard form of 10 reduced audio clips."],
+    "sources": ["Gazi TÖMER C1 kazanım 'Filmlerde geçen günlük konuşmaları tüm detaylarıyla anlar'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.listening.extended-discourse",
+    "level": "C1",
+    "type": "listening",
+    "title": "Follow extended talks and lectures",
+    "description": "Follow lectures, podcasts and talks on abstract or technical topics even when their structure is not signposted, and summarise them in detail.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Konuşmacı, tüketim alışkanlıklarının çevreye etkilerini üç başlıkta ele aldı.", "en": "The speaker addressed the environmental effects of consumption habits under three headings.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.discourse-connectors", "tr.c1.vocab_set.academic-argument"],
+    "can_do_refs": ["CEFR CV 2020 Overall oral comprehension C1: 'Can understand enough to follow extended discourse on abstract and complex topics beyond their own field...'", "'Can follow extended discourse even when it is not clearly structured and when relationships are only implied and not signalled explicitly.'"],
+    "tasks": ["Listen to a 10-minute Turkish podcast segment on science or technology and write a 150-word summary for AI grading.", "Selective listening: catch every number and statistic in a 5-minute lecture clip."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) https://rm.coe.int/16809ea0d4", "Gazi TÖMER C1 kazanımlar 'Belli bir konudaki konuşmayı bütün ayrıntılarıyla anlar ve özetler', 'Konuşmayı seçici dinleme yöntemiyle dinleyerek anlar'"]
+  },
+  {
+    "id": "tr.c1.listening.film-tv-colloquial",
+    "level": "C1",
+    "type": "listening",
+    "title": "Understand films, series and complex TV programmes",
+    "description": "Understand films and TV series that use slang and idiom, as well as complex discussion programmes, without subtitles.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Dizide karakterler sürekli birbirine laf sokuyor.", "en": "In the series, the characters keep making digs at each other.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.pronunciation.fast-speech-reductions", "tr.c1.phrase_set.colloquial-spoken", "tr.c1.phrase_set.idioms-deyimler"],
+    "can_do_refs": ["CEFR CV 2020 Watching TV, film and video C1: 'Can understand films employing a considerable degree of slang and idiomatic usage.'"],
+    "tasks": ["Watch a 5-minute scene from a Turkish series without subtitles and answer 8 inference questions about attitude and implied meaning.", "Find and explain 3 idioms in the scene."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'İçeriği ve anlatımı karmaşık televizyon programlarını anlar'"]
+  },
+  {
+    "id": "tr.c1.listening.announcements-instructions",
+    "level": "C1",
+    "type": "listening",
+    "title": "Understand announcements and technical instructions",
+    "description": "Understand detailed public announcements, recorded messages and spoken technical instructions, even when the audio is distorted.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Sayın yolcularımız, teknik bir arıza nedeniyle seferimiz yaklaşık kırk dakika gecikecektir.", "en": "Dear passengers, due to a technical fault our departure will be delayed by about forty minutes.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.impersonal-passive-mektedir"],
+    "can_do_refs": ["CEFR CV 2020 Listening to announcements and instructions C1: 'Can extract specific information from poor quality, audibly distorted public announcements...' / 'Can understand complex technical information, such as operating instructions...'"],
+    "tasks": ["Listen to 5 noisy announcements (airport, Marmaray, bank IVR) and fill in the details form."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'Duyuru, ilan, anons gibi ses kayıtlarını ayrıntıları ile anlar'"]
+  },
+  {
+    "id": "tr.c1.reading.long-complex-texts",
+    "level": "C1",
+    "type": "reading",
+    "title": "Read long, complex texts in detail",
+    "description": "Read long opinion pieces, reports and specialist articles in detail, identifying the thesis, the author's stance and how the sections connect.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Yazar, teknolojinin insan ilişkilerini yüzeyselleştirdiğini savunuyor.", "en": "The author argues that technology makes human relationships superficial.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.participle-chains", "tr.c1.grammar.nominalization-academic", "tr.c1.grammar.abstract-derivation"],
+    "can_do_refs": ["CEFR CV 2020 Overall reading comprehension C1: 'Can understand in detail lengthy, complex texts, whether or not these relate to their own area of speciality, provided they can reread difficult sections.'", "Reading for information and argument C1: 'Can understand ... attitudes and implied as well as stated opinions.'"],
+    "tasks": ["Read a 1,000-word column and map its argument: thesis, 3 supports, the counter-argument and the author's stance.", "Explain the author's stance to the AI in your own words."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanımlar 'Metinde öne sürülen tez ve görüşleri kendi cümleleriyle özetler', 'Metinde yazarın/anlatıcının bakış açısını belirler'"]
+  },
+  {
+    "id": "tr.c1.reading.literary-texts",
+    "level": "C1",
+    "type": "reading",
+    "title": "Read contemporary literature",
+    "description": "Read short stories, novel excerpts and poems, grasping theme, figurative language and implied messages.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Şiirdeki 'gurbet' imgesi yalnızlığı ve özlemi simgeliyor.", "en": "The image of 'gurbet' in the poem symbolises loneliness and longing.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.vocab_set.literature", "tr.c1.grammar.casina-as-if", "tr.c1.grammar.compound-verbs-aspect"],
+    "can_do_refs": ["CEFR CV 2020 Reading as a leisure activity C1: 'Can read and appreciate a variety of literary texts provided that they can reread certain sections...'"],
+    "tasks": ["Read a Sait Faik short story and discuss its theme and its narrator with the AI literature tutor.", "Find 5 figurative uses (mecaz) in a poem and paraphrase them."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 'Edebiyat Dünyasından' kazanımlar 'Şiir, roman, hikâye, tiyatro ve düzyazı türlerindeki metinlerin ana konusunu/temasını anlar'"]
+  },
+  {
+    "id": "tr.c1.reading.reports-data",
+    "level": "C1",
+    "type": "reading",
+    "title": "Read research reports and data",
+    "description": "Understand research reports and the role of their tables, charts and figures, and identify the conclusion the data is meant to support.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Tablo 2'den anlaşılacağı üzere katılımcıların yüzde altmışı uzaktan çalışmayı tercih ediyor.", "en": "As Table 2 shows, sixty percent of participants prefer remote work.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.impersonal-passive-mektedir", "tr.c1.grammar.hedging"],
+    "can_do_refs": ["CEFR CV 2020 Reading for information and argument C1", "Mediation – Explaining data in writing C1"],
+    "tasks": ["Read a TÜİK press bulletin and explain its two key charts aloud to the AI in 2 minutes."],
+    "sources": ["Gazi TÖMER C1 'Sağlığım' kazanımlar 'Metinde verilen bilgi ve verilerle (tablo, grafik…) desteklenmek istenen görüşü anlar', 'Verilerle ulaşılmak istenen sonucu anlar'"]
+  },
+  {
+    "id": "tr.c1.speaking.presentation",
+    "level": "C1",
+    "type": "speaking",
+    "title": "Give a structured presentation and handle questions",
+    "description": "Give a clear, well-structured presentation on a complex topic in your own field, leave the script to answer audience questions spontaneously, and round off with a conclusion.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Sunumumu üç bölüme ayırdım: sorun, çözüm önerileri ve sonuç.", "en": "I've divided my presentation into three parts: the problem, proposed solutions and the conclusion.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.presentation-signposting", "tr.c1.grammar.discourse-connectors", "tr.c1.pronunciation.prosody-focus"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken production C1: 'Can produce clear, smoothly flowing, well-structured speech ... rounding off with an appropriate conclusion.'", "Addressing audiences C1: 'Can handle interjections well, responding spontaneously and almost effortlessly.'"],
+    "tasks": ["Record a 5-minute presentation on a design-systems topic; the AI then plays a sceptical audience and asks 3 unscripted questions.", "Present a chart from a report in 90 seconds."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanımlar 'iyi geliştirilmiş bir sunum yapar', 'Hazırlanmış bir metinden uzaklaşarak dinleyicilerden gelen sorulara/yorumlara anında karşılık verir'"]
+  },
+  {
+    "id": "tr.c1.speaking.debate-formal-discussion",
+    "level": "C1",
+    "type": "speaking",
+    "title": "Argue persuasively in a debate",
+    "description": "Keep up with an animated debate, argue a position convincingly, rebut counter-arguments on the spot and concede gracefully when needed.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Kısmen katılıyorum, ne var ki verdiğiniz örnek genel durumu yansıtmıyor.", "en": "I partly agree; however, your example doesn't reflect the general situation.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.debate-turn-taking", "tr.c1.grammar.concessive-clauses", "tr.c1.grammar.hedging", "tr.c1.vocab_set.academic-argument"],
+    "can_do_refs": ["CEFR CV 2020 Formal discussion C1: 'Can easily keep up with the debate ... argue a formal position convincingly, responding to questions and comments and answering complex lines of counter-argument fluently, spontaneously and appropriately.'"],
+    "tasks": ["Debate 'Kim haklı?' with the AI for 6 minutes on 'Should cities ban cars from the centre?', taking an assigned side.", "Rebuttal drill: give a one-sentence reply to 10 rapid AI claims within 5 seconds each."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 'Kim Haklı?' theme; kazanım 'Karşı tarafın iddialarına anında, uygun ve akıcı cevaplar verir'"]
+  },
+  {
+    "id": "tr.c1.speaking.spontaneous-fluency",
+    "level": "C1",
+    "type": "speaking",
+    "title": "Speak fluently and spontaneously, with circumlocution",
+    "description": "Talk fluently and almost effortlessly on most topics, and get around unknown words by paraphrasing without obvious searching.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Adını hatırlayamadım ama hani şu, kapıyı otomatik açan cihaz var ya...", "en": "I can't recall its name, but you know, the device that opens the door automatically...", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.grammar.participle-chains", "tr.c1.pronunciation.prosody-focus"],
+    "can_do_refs": ["CEFR CV 2020 Overall spoken interaction C1: 'Can express themselves fluently and spontaneously, almost effortlessly. Has a good command of a broad lexical repertoire allowing gaps to be readily overcome with circumlocutions.'"],
+    "tasks": ["Taboo game: describe 10 words to the AI without saying them.", "Talk for 3 minutes about a random abstract topic with no pauses longer than 3 seconds; the AI reports your pause metrics."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)"]
+  },
+  {
+    "id": "tr.c1.speaking.humor-anecdote",
+    "level": "C1",
+    "type": "speaking",
+    "title": "Use humour, anecdotes and idioms socially",
+    "description": "Use language flexibly for social purposes, telling a fıkra or anecdote, joking, and using idioms and proverbs at the right moment.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Nasreddin Hoca'nın kazan fıkrasını bilir misin?", "en": "Do you know the Nasreddin Hodja cauldron joke?", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.idioms-deyimler", "tr.c1.phrase_set.proverbs-atasozleri", "tr.c1.phrase_set.colloquial-spoken"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1: 'Can use language flexibly and effectively for social purposes, including emotional, allusive and joking usage.'"],
+    "tasks": ["Retell a Nasreddin Hoca fıkrası to the AI with natural timing.", "Respond to 5 everyday situations with a fitting proverb or idiom."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'Görüşlerini fıkra, anekdot ve deyimler aracılığıyla esprili bir biçimde aktarır'"]
+  },
+  {
+    "id": "tr.c1.writing.argumentative-essay",
+    "level": "C1",
+    "type": "writing",
+    "title": "Write an argumentative essay",
+    "description": "Write a well-structured essay on a complex subject that highlights the key issues, supports a thesis with subsidiary points and examples, and ends with a conclusion.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Sonuç olarak, uzaktan çalışmanın sağladığı esneklik, beraberinde getirdiği yalnızlık riskiyle birlikte değerlendirilmelidir.", "en": "In conclusion, the flexibility of remote work must be weighed together with the risk of isolation it brings.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.nominalization-academic", "tr.c1.grammar.discourse-connectors", "tr.c1.grammar.formal-converbs", "tr.c1.vocab_set.academic-argument"],
+    "can_do_refs": ["CEFR CV 2020 Overall written production C1: 'Can produce clear, well-structured texts of complex subjects, underlining the relevant salient issues, expanding and supporting points of view at some length with subsidiary points, reasons and relevant examples, and rounding off with an appropriate conclusion.'"],
+    "tasks": ["Write a 400-word essay: 'Yapay zekâ dil öğrenmeyi gereksiz kılar mı?' The AI gives feedback on structure, cohesion and accuracy.", "Outline-first drill: write a thesis and 3 topic sentences within 10 minutes."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'Önemli olduğunu düşündüğü noktaları ön plana çıkararak karmaşık konularda bir kompozisyon veya rapor yazar'"]
+  },
+  {
+    "id": "tr.c1.writing.report",
+    "level": "C1",
+    "type": "writing",
+    "title": "Write a report that synthesises data",
+    "description": "Write a report that brings together information and data around a central thesis, using impersonal formal style and hedged conclusions.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Elde edilen veriler, katılımcıların büyük çoğunluğunun esnek çalışma saatlerini tercih ettiğini göstermektedir.", "en": "The data obtained show that the majority of participants prefer flexible working hours.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.grammar.impersonal-passive-mektedir", "tr.c1.grammar.hedging", "tr.c1.reading.reports-data"],
+    "can_do_refs": ["CEFR CV 2020 Reports and essays C1: 'Can write clear, well-structured expositions of complex subjects, underlining the relevant salient issues.'"],
+    "tasks": ["Given a small dataset (a survey of 3 charts), write a 300-word report with an introduction, findings and conclusion."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'Bir ana tez etrafında farklı bilgi ve verileri bir araya getirerek bir bütünlük içinde sunan metinler yazar'"]
+  },
+  {
+    "id": "tr.c1.writing.formal-correspondence",
+    "level": "C1",
+    "type": "writing",
+    "title": "Write formal letters, petitions and professional emails",
+    "description": "Write formal correspondence (dilekçe to a state office, a complaint, a client proposal email) in the right register and format.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "İkamet izni başvurumla ilgili eksik belgeyi ekte sunuyorum. Gereğinin yapılmasını arz ederim.", "en": "I am submitting the missing document for my residence permit application as an attachment. I request the necessary action.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.formal-correspondence", "tr.c1.phrase_set.diplomatic-softening"],
+    "can_do_refs": ["CEFR CV 2020 Correspondence C1: 'Can express themselves with clarity and precision in personal correspondence...' / 'Can write formal correspondence ... with appropriate register and conventions.'"],
+    "tasks": ["Write a dilekçe to the Göç İdaresi requesting an appointment change.", "Write a polite email to a Turkish client renegotiating a deadline."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "Gazi TÖMER C1 kazanım 'Yazışmaların biçimsel özelliklerini fark eder'"]
+  },
+  {
+    "id": "tr.c1.can_do.mediation-summarize-explain",
+    "level": "C1",
+    "type": "can_do",
+    "title": "Mediate: summarise and explain across languages",
+    "description": "Relay and explain in fluent Turkish the main points and arguments of a complex text read in Arabic or English, and do the same in reverse. This draws on the learner's plurilingual repertoire.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Makalede yazar, kısaca şunu savunuyor: ...", "en": "In short, the author of the article argues that...", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.reading.long-complex-texts", "tr.c1.grammar.reported-speech-advanced"],
+    "can_do_refs": ["CEFR CV 2020 Mediating a text – Processing text in speech/writing C1: 'Can summarise in writing (in Language B) long, complex texts (in Language A)...'", "Explaining data C1", "Plurilingual comprehension C1"],
+    "tasks": ["Read a short Arabic news article and explain it to an AI 'Turkish colleague' in 2 minutes.", "Summarise an English design article in 120 Turkish words."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020) – mediation scales"]
+  },
+  {
+    "id": "tr.c1.can_do.note-taking",
+    "level": "C1",
+    "type": "can_do",
+    "title": "Take detailed notes from lectures and meetings",
+    "description": "Take detailed, accurate notes during a lecture or meeting in your field, capturing the information precisely enough for others to use.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Not: Teslim tarihi 15 Aralık'a ertelendi; bütçe onayı bekleniyor.", "en": "Note: deadline postponed to 15 December; budget approval pending.", "audio": false }
+    ],
+    "prerequisites": ["tr.c1.listening.extended-discourse"],
+    "can_do_refs": ["CEFR CV 2020 Note-taking (lectures, seminars, meetings) C1: 'Can take detailed notes during a lecture on topics in their field of interest, recording the information so accurately and so close to the original that the notes could also be used by other people.'"],
+    "tasks": ["Take notes on a 7-minute recorded Turkish meeting, then answer the AI's 10 detail questions using only your notes."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)"]
+  },
+  {
+    "id": "tr.c1.can_do.professional-negotiation",
+    "level": "C1",
+    "type": "can_do",
+    "title": "Negotiate and solve problems in professional settings",
+    "description": "Negotiate scope, price and deadlines with a Turkish-speaking client or partner, explaining positions precisely and reaching an agreement. Remote video or text formats are fine.",
+    "knowledge_type": "skill",
+    "examples": [
+      { "tr": "Teklifimizi revize edebiliriz, ancak bu durumda teslim tarihinin iki hafta uzaması gerekir.", "en": "We can revise our offer, but in that case the deadline would need to be extended by two weeks.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.vocab_set.economy-work", "tr.c1.phrase_set.diplomatic-softening", "tr.c1.grammar.formal-converbs"],
+    "can_do_refs": ["CEFR CV 2020 Goal-oriented co-operation C1", "Information exchange C1", "Overall spoken interaction C1"],
+    "tasks": ["Role-play with an AI agency owner: negotiate a white-label project's scope and rate in Turkish (text chat first, then voice).", "Write the follow-up email summarising the agreed points."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.culture.literary-canon",
+    "level": "C1",
+    "type": "culture",
+    "title": "Turkish literary and cultural references",
+    "description": "Recognise the authors, works and cultural references that educated Turks allude to (Yunus Emre, Nasreddin Hoca, Nazım Hikmet, Sait Faik, Yaşar Kemal, Orhan Pamuk, Mimar Sinan) so that allusions in conversation and media make sense.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Yunus Emre'nin 'Gelin tanış olalım' dizesi hâlâ çok sevilir.", "en": "Yunus Emre's line 'Come, let's be friends' is still much loved.", "audio": true },
+      { "tr": "Bu tam bir Nasreddin Hoca hikâyesi!", "en": "That's a real Nasreddin Hodja story!", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.vocab_set.literature"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1: 'allusive ... usage'", "Building on pluricultural repertoire C1"],
+    "tasks": ["Match 10 famous quotes with their authors, then discuss with the AI which one resonates with you and why."],
+    "sources": ["Gazi TÖMER Türkçe Öğretim Programı (2025), C1 'Kültür ve Sanat' (Mimar Sinan) and 'Edebiyat Dünyasından'", "pedagogy-standard (unverified)"]
+  },
+  {
+    "id": "tr.c1.culture.register-politeness",
+    "level": "C1",
+    "type": "culture",
+    "title": "Register, address forms and politeness norms",
+    "description": "Move appropriately between registers: siz vs sen; address forms such as hocam, abi/abla, efendim and Bey/Hanım after first names; and ritual expressions (Kolay gelsin, Geçmiş olsun, Elinize sağlık). These are central to sounding native at C1.",
+    "knowledge_type": "concept",
+    "examples": [
+      { "tr": "Mehmet Bey, müsaitseniz bir dakika görüşebilir miyiz?", "en": "Mr Mehmet, if you're available, could we talk for a minute?", "audio": true },
+      { "tr": "Kolay gelsin, hocam!", "en": "May it be easy (hello to someone working), teacher/sir!", "audio": true },
+      { "tr": "Elinize sağlık, çok güzel olmuş.", "en": "Bless your hands, it turned out great.", "audio": true }
+    ],
+    "prerequisites": ["tr.c1.phrase_set.diplomatic-softening"],
+    "can_do_refs": ["CEFR CV 2020 Sociolinguistic appropriateness C1: 'Can recognise a wide range of idiomatic expressions and colloquialisms, appreciating register shifts...'"],
+    "tasks": ["The AI presents 8 scenarios (bank clerk, neighbour, client, taxi driver); choose the address form and ritual phrase for each and say it aloud."],
+    "sources": ["CEFR Companion Volume (Council of Europe, 2020)", "pedagogy-standard (unverified)"]
+  }
+]

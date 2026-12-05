@@ -1,0 +1,30 @@
+{
+  "action": {
+    "continue": "Continue"
+  },
+  "placement": {
+    "title": "Where to start",
+    "body": "Take a short check to skip what you already know. Each level has a few quick questions, and you can stop at any time.",
+    "take": "Take the check",
+    "start": "Start from the beginning",
+    "checkTitle": "Placement check",
+    "progress": "{level} · {current} of {total}",
+    "loadError": "Couldn’t load the check. Try again, or start from the beginning.",
+    "saveError": "Couldn’t save your answers. Try again.",
+    "item": {
+      "recognize": "What does this mean?",
+      "produce": "How do you say this in {language}?",
+      "answer": "Your answer in {language}",
+      "options": "Choose the meaning",
+      "dontKnow": "I don’t know",
+      "empty": "Write an answer, or choose I don’t know."
+    },
+    "result": {
+      "title": "Your starting point",
+      "level": "You start at level {level}.",
+      "beginning": "You start from the beginning.",
+      "goalReached": "You already know everything up to your goal level.",
+      "review": "{count, plural, one {# topic you already know is marked to review. It comes back in short reviews, so it stays fresh.} other {# topics you already know are marked to review. They come back in short reviews, so they stay fresh.}}"
+    }
+  }
+}

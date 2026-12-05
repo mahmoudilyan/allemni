@@ -1,0 +1,531 @@
+{
+  "json": {
+    "grade": [
+      {
+        "ok": true
+      }
+    ],
+    "extract": [
+      {
+        "mistakes": [
+          {
+            "nodeId": "tr.a1.pronunciation.alphabet-letters",
+            "kind": "missing",
+            "utterance": "cay",
+            "correction": "çay",
+            "confusedWith": null,
+            "confidence": 0.95
+          }
+        ]
+      }
+    ],
+    "summarize": [
+      {
+        "practiced": [
+          "ordering tea"
+        ],
+        "mistakes": [
+          "c for ç in çay"
+        ],
+        "nextFocus": "Practise the letters ç and ş in short words."
+      }
+    ],
+    "research": [
+      {
+        "name": "German for daily life",
+        "code": "DE",
+        "intro": "Here's your plan: everyday German, from greetings to small talk.",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "CEFR Companion Volume",
+            "publisher": null,
+            "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+            "kind": "framework",
+            "covers": []
+          },
+          {
+            "id": "s2",
+            "title": "Goethe-Institut exam specifications",
+            "publisher": null,
+            "url": "https://www.goethe.de/en/spr/kup/prf.html",
+            "kind": "syllabus",
+            "covers": []
+          },
+          {
+            "id": "s3",
+            "title": "Profile deutsch",
+            "publisher": null,
+            "url": "https://www.profile-deutsch.de/",
+            "kind": "syllabus",
+            "covers": []
+          }
+        ]
+      },
+      {
+        "name": "Backend engineering with Go",
+        "code": "GO",
+        "intro": "Here's your plan: Go from the basics to services you build.",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "The Go Programming Language Specification",
+            "publisher": null,
+            "url": "https://go.dev/ref/spec",
+            "kind": "docs",
+            "covers": []
+          },
+          {
+            "id": "s2",
+            "title": "Effective Go",
+            "publisher": null,
+            "url": "https://go.dev/doc/effective_go",
+            "kind": "docs",
+            "covers": []
+          },
+          {
+            "id": "s3",
+            "title": "The Go Programming Language (Donovan, Kernighan)",
+            "publisher": null,
+            "url": null,
+            "kind": "textbook",
+            "covers": []
+          }
+        ]
+      },
+      {
+        "name": "Turkish for daily life",
+        "code": "TR",
+        "intro": "Here's your plan: everyday Turkish, from greetings to small talk.",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "CEFR Companion Volume",
+            "publisher": null,
+            "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+            "kind": "framework",
+            "covers": []
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "nodes": [
+          {
+            "slug": "articles",
+            "type": "grammar",
+            "knowledgeType": "concept",
+            "title": {
+              "en": "Articles: der, die, das",
+              "local": null
+            },
+            "description": {
+              "en": "Every noun has a gender, shown by its article.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "der Tisch",
+                "gloss": "the table"
+              }
+            ],
+            "items": [
+              {
+                "target": "der",
+                "gloss": "the (masculine)"
+              },
+              {
+                "target": "die",
+                "gloss": "the (feminine)"
+              },
+              {
+                "target": "das",
+                "gloss": "the (neuter)"
+              }
+            ],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1",
+              "s2"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "present-tense",
+            "type": "grammar",
+            "knowledgeType": "concept",
+            "title": {
+              "en": "Present tense of regular verbs",
+              "local": null
+            },
+            "description": {
+              "en": "Verbs take the endings -e, -st, -t, -en.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "Ich wohne in Berlin.",
+                "gloss": "I live in Berlin."
+              }
+            ],
+            "items": [],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "word-order",
+            "type": "grammar",
+            "knowledgeType": "concept",
+            "title": {
+              "en": "The verb comes second",
+              "local": null
+            },
+            "description": {
+              "en": "In a statement the verb is the second element.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "Heute lerne ich Deutsch.",
+                "gloss": "Today I am learning German."
+              }
+            ],
+            "items": [],
+            "prerequisites": [
+              "present-tense"
+            ],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s3"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "greetings",
+            "type": "vocab_set",
+            "knowledgeType": "memory",
+            "title": {
+              "en": "Greetings",
+              "local": null
+            },
+            "description": {
+              "en": "Saying hello and goodbye.",
+              "local": null
+            },
+            "examples": [],
+            "items": [
+              {
+                "target": "Hallo",
+                "gloss": "hello"
+              },
+              {
+                "target": "Guten Morgen",
+                "gloss": "good morning"
+              },
+              {
+                "target": "Tschüss",
+                "gloss": "bye"
+              }
+            ],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "numbers",
+            "type": "vocab_set",
+            "knowledgeType": "memory",
+            "title": {
+              "en": "Numbers 1 to 20",
+              "local": null
+            },
+            "description": {
+              "en": "Counting to twenty.",
+              "local": null
+            },
+            "examples": [],
+            "items": [
+              {
+                "target": "eins",
+                "gloss": "one"
+              },
+              {
+                "target": "zwei",
+                "gloss": "two"
+              },
+              {
+                "target": "drei",
+                "gloss": "three"
+              }
+            ],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "introductions",
+            "type": "phrase_set",
+            "knowledgeType": "memory",
+            "title": {
+              "en": "Introducing yourself",
+              "local": null
+            },
+            "description": {
+              "en": "Name, origin and where you live.",
+              "local": null
+            },
+            "examples": [],
+            "items": [
+              {
+                "target": "Ich heiße …",
+                "gloss": "My name is …"
+              },
+              {
+                "target": "Ich komme aus …",
+                "gloss": "I come from …"
+              }
+            ],
+            "prerequisites": [
+              "present-tense"
+            ],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "umlauts",
+            "type": "pronunciation",
+            "knowledgeType": "skill",
+            "title": {
+              "en": "Umlauts ä, ö, ü",
+              "local": null
+            },
+            "description": {
+              "en": "How the three umlauts sound.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "schön",
+                "gloss": "beautiful"
+              }
+            ],
+            "items": [],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [],
+            "reuseId": null
+          },
+          {
+            "slug": "introduce-yourself",
+            "type": "can_do",
+            "knowledgeType": "skill",
+            "title": {
+              "en": "I can introduce myself",
+              "local": null
+            },
+            "description": {
+              "en": "Say who you are and where you are from.",
+              "local": null
+            },
+            "examples": [],
+            "items": [],
+            "prerequisites": [
+              "introductions",
+              "greetings"
+            ],
+            "canDo": [
+              "Can introduce themselves and others."
+            ],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          }
+        ]
+      },
+      {
+        "nodes": [
+          {
+            "slug": "variables",
+            "type": "concept",
+            "knowledgeType": "concept",
+            "title": {
+              "en": "Variables and types",
+              "local": null
+            },
+            "description": {
+              "en": "Declaring variables with var and :=.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "x := 42",
+                "gloss": "short declaration"
+              }
+            ],
+            "items": [],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "build-run",
+            "type": "procedure",
+            "knowledgeType": "skill",
+            "title": {
+              "en": "Build and run a program",
+              "local": null
+            },
+            "description": {
+              "en": "go build and go run.",
+              "local": null
+            },
+            "examples": [
+              {
+                "target": "go run main.go",
+                "gloss": "run a file"
+              }
+            ],
+            "items": [],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [],
+            "reuseId": null
+          },
+          {
+            "slug": "keywords",
+            "type": "fact_set",
+            "knowledgeType": "memory",
+            "title": {
+              "en": "Keywords",
+              "local": null
+            },
+            "description": {
+              "en": "The keywords you meet first.",
+              "local": null
+            },
+            "examples": [],
+            "items": [
+              {
+                "target": "func",
+                "gloss": "declares a function"
+              },
+              {
+                "target": "var",
+                "gloss": "declares a variable"
+              },
+              {
+                "target": "package",
+                "gloss": "names the package"
+              },
+              {
+                "target": "import",
+                "gloss": "brings in a package"
+              }
+            ],
+            "prerequisites": [],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "cli-tool",
+            "type": "project",
+            "knowledgeType": "skill",
+            "title": {
+              "en": "A small command-line tool",
+              "local": null
+            },
+            "description": {
+              "en": "Write a tool that reads flags and prints a result.",
+              "local": null
+            },
+            "examples": [],
+            "items": [],
+            "prerequisites": [
+              "variables",
+              "build-run"
+            ],
+            "canDo": [],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          },
+          {
+            "slug": "write-program",
+            "type": "can_do",
+            "knowledgeType": "skill",
+            "title": {
+              "en": "I can write a small Go program",
+              "local": null
+            },
+            "description": {
+              "en": "Write, build and run a program of a few functions.",
+              "local": null
+            },
+            "examples": [],
+            "items": [],
+            "prerequisites": [
+              "cli-tool"
+            ],
+            "canDo": [
+              "Can write and run a small Go program."
+            ],
+            "tasks": [],
+            "sourceIds": [
+              "s1"
+            ],
+            "reuseId": null
+          }
+        ]
+      }
+    ],
+    "validate": [
+      {
+        "nodes": [],
+        "missing": []
+      }
+    ]
+  },
+  "when": {
+    "research": [
+      "the German language",
+      "in the stages basics, core, applied and mastery",
+      "the Turkish language"
+    ]
+  },
+  "chat": "Merhaba! Ne içmek istersiniz?"
+}

@@ -1,0 +1,254 @@
+{
+  "title": "Settings",
+  "section": {
+    "general": "General",
+    "language": "Language",
+    "time": "Time",
+    "memory": "Memory",
+    "voice": "Voice",
+    "ai": "AI for Gurus",
+    "tutorMemory": "About me",
+    "phone": "Phone"
+  },
+  "language": {
+    "advanced": "Advanced: use a different language for explanations",
+    "interface": "Interface language",
+    "explanations": "Explanation language",
+    "explanationsHint": "Word meanings and lesson notes appear in this language."
+  },
+  "time": {
+    "timeZone": "Time zone",
+    "timeZoneHint": "Decides when your day starts and which reviews are due today.",
+    "weekStart": "Week starts on",
+    "weekStartHint": "Orders the days on Today and on your plans.",
+    "weekStartAuto": "Follow the language: {day}"
+  },
+  "memory": {
+    "retention": "Recall target",
+    "retentionHint": "Higher means more reviews and fewer forgotten words."
+  },
+  "save": {
+    "done": "Saved",
+    "error": "Couldn’t save this change. Try again."
+  },
+  "ai": {
+    "connection": "Connection",
+    "mode": {
+      "api_key": "Anthropic API key (recommended)",
+      "api_keyHint": "Paste a key from the Anthropic Console. It stays on this computer, encrypted. Anthropic bills you for what you use, and your daily budget caps it.",
+      "claude_code": "Use my Claude Code",
+      "claude_codeHint": "Runs the Claude Code installed on this computer, on your own Claude plan and under Anthropic’s terms. Allemni never sees your Claude sign-in.",
+      "none": "Off",
+      "noneHint": "Reviews, practice and tasks still work, with simpler checks."
+    },
+    "key": {
+      "label": "API key",
+      "hint": "Starts with sk-ant-. You can create one in the Anthropic Console.",
+      "save": "Save key",
+      "saved": "Key saved",
+      "remove": "Remove key",
+      "invalid": "Paste a key that starts with sk-ant-."
+    },
+    "state": {
+      "ready": "Connected",
+      "not_configured": "AI is off. Reviews, practice and tasks still work.",
+      "auth_failed": "Couldn’t connect with these details. Check them and save again.",
+      "budget_exceeded": "Today’s budget is used up. AI features pause until tomorrow.",
+      "unavailable": "Can’t reach the AI service right now. The app keeps working without it."
+    },
+    "issue": {
+      "key_unreadable": "Your saved key can’t be read anymore. Enter it again.",
+      "claude_code_missing": "Claude Code isn’t installed on this computer, or Allemni can’t find it."
+    },
+    "claudeCode": {
+      "missing": "Allemni couldn’t find Claude Code on this computer.",
+      "signedOut": "Claude Code is installed but isn’t signed in, or its sign-in has expired.",
+      "steps": "Set up Claude Code",
+      "install": "Install Claude Code. In Terminal, run:",
+      "installCommand": "curl -fsSL https://claude.ai/install.sh | bash",
+      "signIn": "In Terminal, run <cmd>claude</cmd> and sign in with your Claude account.",
+      "again": "Come back here and press Check again.",
+      "checkAgain": "Check again"
+    },
+    "spend": "{spent} of {budget} spent today",
+    "test": "Test connection",
+    "budget": {
+      "label": "Daily budget (USD)",
+      "hint": "AI features pause for the rest of the day once this is reached.",
+      "lockedHint": "Save a key first. The budget is saved with it.",
+      "invalid": "Enter an amount from {min} to {max}."
+    }
+  },
+  "tutorMemory": {
+    "intro": "Short notes your Gurus keep about how you learn. They read them before each conversation.",
+    "empty": "No notes yet. Your Gurus add them as they learn how you study.",
+    "edit": "Edit",
+    "remove": "Remove",
+    "removeError": "Couldn’t remove this note. Try again.",
+    "field": "Note",
+    "fieldHint": "Up to {max} characters. Describe a tendency, like “often mixes up…”.",
+    "save": "Save note",
+    "cancel": "Cancel",
+    "tooLong": "Shorten this note to {max} characters or fewer.",
+    "blank": "Write a note, or remove it instead.",
+    "absolute": "Describe a tendency rather than an absolute, such as “often” instead of “always”.",
+    "preview": "What your Gurus see",
+    "previewHint": "The exact text a Guru receives about you, notes included."
+  },
+  "checkAgain": "Check again",
+  "voice": {
+    "voiceLabel": "Pronunciation voice",
+    "missing": "No voice installed for {language}",
+    "installSteps": "Install a voice",
+    "step1": "Open System Settings, then Accessibility, then Spoken Content.",
+    "step2": "Next to System voice, choose Manage Voices.",
+    "step3": "Find {language}, download a voice, then quit and reopen Allemni.",
+    "onMac": "Set this up in Allemni on your Mac.",
+    "autoplay": "Play pronunciation automatically",
+    "autoplayHint": "Cards and Guru replies play once when they appear.",
+    "speed": "Speech speed",
+    "rate": {
+      "normal": "Normal",
+      "slower": "Slower"
+    },
+    "sample": "Play sample",
+    "sampleError": "Couldn’t play the sample. Try again.",
+    "stt": {
+      "heading": "Speech input",
+      "ready": "Ready. Use the microphone button in lessons to answer out loud.",
+      "not_installed": "Speech input needs whisper.cpp. Install it in Terminal with this command, then check again.",
+      "model_missing": "Speech input needs a speech model on this Mac.",
+      "downloading": "Downloading the speech model",
+      "copy": "Copy command",
+      "copied": "Copied",
+      "download": "Download speech model (about {size})",
+      "progress": "{done} of {total}",
+      "cancel": "Cancel download",
+      "failed": "The download didn’t finish. Check your internet connection and try again.",
+      "provider": {
+        "label": "Speech input provider",
+        "whisper": "On this Mac (whisper)",
+        "elevenlabs": "ElevenLabs Scribe",
+        "standIn": "Until whisper is set up, ElevenLabs Scribe turns your speech into text.",
+        "scribeReady": "Ready. Scribe sends what you say to ElevenLabs and puts the text in the box for you to check. It uses your ElevenLabs quota.",
+        "scribeNeedsKey": "Scribe needs an ElevenLabs API key. Save one in the ElevenLabs tab under Voice above."
+      }
+    },
+    "provider": {
+      "label": "Voice provider",
+      "mac": "Mac voice",
+      "elevenlabs": "ElevenLabs",
+      "google": "Google"
+    },
+    "macEnhancedHint": "For a better free voice: System Settings → Accessibility → Spoken Content → System voice → Manage Voices → Turkish → Yelda (Enhanced)",
+    "eleven": {
+      "intro": "Natural Turkish voices from ElevenLabs. Each sentence is made once and kept on this Mac, so it uses characters only the first time.",
+      "keyLabel": "ElevenLabs API key",
+      "keyHint": "Create a key in ElevenLabs under Settings, then API Keys. It stays on this Mac.",
+      "getKey": "Get an API key",
+      "save": "Save key",
+      "saved": "Key saved",
+      "remove": "Remove key",
+      "bad_key": "Key not accepted. Check it and try again.",
+      "offline": "Couldn’t reach ElevenLabs. Check your internet connection and try again.",
+      "saveFailed": "Couldn’t save the key. Try again.",
+      "usage": "{used} of {limit} characters this month",
+      "keyRejected": "Key not accepted. Remove it and save a new one.",
+      "usageUnknown": "Couldn’t load this month’s usage.",
+      "voices": "Voice",
+      "accent": "{name}, {accent}",
+      "voicesEmpty": "No voices found. Check your connection, then open this page again.",
+      "preview": "Preview",
+      "previewNamed": "Preview {name}",
+      "previewError": "Couldn’t play the preview. Try again.",
+      "confirm": {
+        "title": "Remove the ElevenLabs key?",
+        "body": "Clips already made stay on this Mac. New ones use the Mac voice until you add a key again.",
+        "cancel": "Cancel",
+        "failed": "Couldn’t remove the key. Try again."
+      }
+    },
+    "google": {
+      "intro": "Natural Turkish voices from Google Cloud. Each sentence is made once at your speed and kept on this Mac.",
+      "keyLabel": "Google Cloud API key",
+      "keyHint": "In Google Cloud Console, turn on the Text-to-Speech API and billing for a project, then create an API key under APIs & Services → Credentials. It stays on this Mac.",
+      "getKey": "Get an API key",
+      "save": "Save key",
+      "saved": "Key saved",
+      "remove": "Remove key",
+      "bad_key": "Key not accepted. Check it and try again.",
+      "api_disabled": "This key’s project doesn’t have the Text-to-Speech API turned on.",
+      "offline": "Couldn’t reach Google. Check your internet connection and try again.",
+      "saveFailed": "Couldn’t save the key. Try again.",
+      "keyRejected": "Key not accepted. Remove it and save a new one.",
+      "quota": "Google bills by character. Clips are made once; check your quota in <link>Google Cloud Console</link>.",
+      "voices": "Voice",
+      "voicesEmpty": "No Turkish voices found. Check your connection, then open this page again.",
+      "gender": {
+        "female": "female",
+        "male": "male"
+      },
+      "withGender": "({gender})",
+      "preview": "Preview",
+      "previewNamed": "Preview {name}",
+      "previewError": "Couldn’t play the preview. Try again.",
+      "speedHint": "Google voices are made at this speed; changing it makes new clips.",
+      "confirm": {
+        "title": "Remove the Google Cloud key?",
+        "body": "Clips already made stay on this Mac. New ones use the Mac voice until you add a key again.",
+        "cancel": "Cancel",
+        "failed": "Couldn’t remove the key. Try again."
+      }
+    },
+    "remote": {
+      "google": "Google voice",
+      "elevenlabs": "ElevenLabs voice"
+    },
+    "handsFree": {
+      "label": "Hands-free speaking",
+      "hint": "The mic opens by itself after each example and in conversation, and your turn ends when you stop talking.",
+      "speakReplies": "Play Guru replies aloud",
+      "speakRepliesHint": "In a hands-free conversation, the mic opens again once the reply has played.",
+      "pause": "Pause between turns",
+      "pauseHint": "How long you can stay quiet before your turn ends. Choose Long if you stop to think mid-sentence.",
+      "short": "Short",
+      "normal": "Normal",
+      "long": "Long"
+    }
+  },
+  "phone": {
+    "toggle": "Use Allemni on your phone",
+    "toggleHint": "Your phone connects to this Mac through Tailscale, a private network only your devices can join.",
+    "toggleError": "Couldn’t change phone access. Try again.",
+    "tailscale": {
+      "not_installed": "Tailscale isn’t installed on this Mac. Install Tailscale here and on your phone, then sign in to the same account on both.",
+      "not_running": "Tailscale isn’t running. Open Tailscale on this Mac and sign in.",
+      "https_off": "Tailscale HTTPS is off. In the Tailscale admin console, open DNS and turn on HTTPS Certificates.",
+      "serve_failed": "Tailscale couldn’t share Allemni. Quit and reopen Tailscale, then turn phone access on again."
+    },
+    "address": "Open this address on your phone",
+    "pair": "Pair a phone",
+    "qrAlt": "Scan with your phone’s camera to pair",
+    "codeLabel": "Pairing code",
+    "expiresIn": "Code expires in {time}",
+    "expired": "This code has expired.",
+    "newCode": "Make a new code",
+    "pairError": "Couldn’t make a pairing code. Try again.",
+    "pairDone": "Done",
+    "paired": "{name} is paired.",
+    "devices": "Paired phones",
+    "noDevices": "No phones paired yet.",
+    "lastUsed": "Last used {when}",
+    "remove": "Remove",
+    "removeNamed": "Remove {name}",
+    "confirm": {
+      "title": "Remove {name}?",
+      "body": "{name} will be signed out of Allemni. To use it on that phone again, pair it with a new code.",
+      "remove": "Remove phone",
+      "cancel": "Cancel"
+    },
+    "removeError": "Couldn’t remove this phone. Try again."
+  },
+  "pages": "Settings pages",
+  "back": "All settings"
+}

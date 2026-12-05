@@ -1,0 +1,62 @@
+[
+  {
+    "id": "turkish-story-bites",
+    "title": "Turkish Story Bites",
+    "url": "https://www.youtube.com/channel/UCydif81Rttd1N9MSGAGt3lA/videos",
+    "level": "A1",
+    "why": {
+      "en": "Short everyday stories told slowly, with Turkish captions.",
+      "ar": "قصص يومية قصيرة تُروى ببطء، مع ترجمة تركية."
+    }
+  },
+  {
+    "id": "turkish-for-foreigners",
+    "title": "Turkish for Foreigners",
+    "url": "https://www.youtube.com/channel/UCJl9A3DpUn41ZLxZ_cpwf2Q/videos",
+    "level": "A1",
+    "why": {
+      "en": "Very slow listening practice for beginners.",
+      "ar": "تدريب استماع بطيء جدًا للمبتدئين."
+    }
+  },
+  {
+    "id": "turkce-talks",
+    "title": "Türkçe Talks",
+    "url": "https://www.youtube.com/channel/UCajHT270wmVqQP-uMlA53Jg/videos",
+    "level": "A1",
+    "why": {
+      "en": "Slow, easy talks and stories on everyday topics.",
+      "ar": "أحاديث وقصص بطيئة وسهلة عن مواضيع يومية."
+    }
+  },
+  {
+    "id": "turkish-podcast-with-a-cat",
+    "title": "Turkish Podcast with a Cat",
+    "url": "https://www.youtube.com/channel/UCha_Rc6Bgt6uWn--QfWeC8g/videos",
+    "level": "A2",
+    "why": {
+      "en": "Easy conversations and shadowing stories.",
+      "ar": "محادثات سهلة وقصص للترديد خلف المتحدث."
+    }
+  },
+  {
+    "id": "turkce-lingua",
+    "title": "Türkçe Lingua",
+    "url": "https://www.youtube.com/channel/UCi-KmHlzNQ3RFdygQIN8WxQ/videos",
+    "level": "A2",
+    "why": {
+      "en": "Everyday dialogues: shopping, work, home.",
+      "ar": "حوارات يومية: التسوق والعمل والبيت."
+    }
+  },
+  {
+    "id": "my-turkish-channel",
+    "title": "My Turkish Channel",
+    "url": "https://www.youtube.com/channel/UCXod20gI9b6UBBcWM4oSvQw/videos",
+    "level": "B1",
+    "why": {
+      "en": "Daily-life vlogs at natural speed.",
+      "ar": "مدونات فيديو عن الحياة اليومية بسرعة طبيعية."
+    }
+  }
+]

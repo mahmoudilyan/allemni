@@ -1,0 +1,17 @@
+{
+  "subtitle": "Role-play a situation you’ve learned. Mistakes become cards.",
+  "pick": "Choose a situation",
+  "free": {
+    "title": "Anything you’ve learned",
+    "body": "A conversation that mixes the topics you know."
+  },
+  "empty": {
+    "title": "No situations yet",
+    "body": "Situations open as you learn “can do” topics, like ordering at a café.",
+    "action": "Go to Today"
+  },
+  "sendOnSpeech": {
+    "label": "Send as soon as I stop speaking",
+    "hint": "Off: what you say goes into the box first, so you can fix it before sending."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Welcome to Allemni",
+  "body": "Learn a language with a Guru who remembers what you know. Your plans, progress and materials stay on this Mac. AI and voice services you turn on receive only what they need, and clips play from YouTube.",
+  "name": {
+    "label": "Your name",
+    "hint": "Your Guru uses it to greet you.",
+    "required": "Enter your name."
+  },
+  "explanations": "Explanations in",
+  "start": "Get started",
+  "error": "Couldn’t save. Try again.",
+  "ai": {
+    "title": "Turn on AI?",
+    "body": "Allemni works without AI. With it, your Gurus can do much more.",
+    "uses": {
+      "title": "What AI does here",
+      "plans": "Writes a plan for any language or topic you want to learn.",
+      "talk": "Talks with you as your Guru, and remembers how you learn.",
+      "checks": "Checks your answers and tasks, even when you say it your own way."
+    },
+    "privacy": "When AI is on, what it needs to answer (your messages, answers and plan details) goes to Anthropic.",
+    "choose": "Choose how to connect. You can change this any time in Settings.",
+    "cost": "With an API key you pay Anthropic per use. Your daily budget, {budget} to start, caps it: AI pauses for the day when it’s reached.",
+    "notNowNote": "Not now? The built-in Turkish course works without AI. Other languages and topics need AI to write their plan.",
+    "notNow": "Not now",
+    "continue": "Continue"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "paceHeading": "Pace",
+  "pace": {
+    "ahead": "Ahead of your deadline",
+    "on_track": "On track for your deadline",
+    "behind": "Behind: about {required} topics a week needed, you’re doing {actual}",
+    "no_deadline": "No deadline set"
+  },
+  "projectedFinish": "At this pace, you’ll finish around {date}",
+  "mastered": "{mastered} of {inGoal} topics mastered",
+  "achievementsHeading": "Achievements",
+  "achievementsEmpty": "Achievements appear when you prove a skill, not for opening the app.",
+  "achievement": {
+    "level_complete": "{level} complete",
+    "can_do": "Proved: <name>{title}</name>",
+    "task_done": "Done in real life: <name>{title}</name>"
+  },
+  "weekly": {
+    "heading": "This week",
+    "actual": "Mastered per week",
+    "required": "Needed per week",
+    "remaining": "Topics left",
+    "suggestion": "{minutes, plural, one {Practice # minute a day} other {Practice # minutes a day}}",
+    "accept": "Accept",
+    "dismiss": "Dismiss",
+    "accepted": "Accepted",
+    "dismissed": "Dismissed",
+    "decideError": "Couldn’t save your choice. Try again.",
+    "loadError": "Couldn’t load this week’s review."
+  },
+  "levels": "Levels",
+  "levelProgress": "{level}: {mastered} of {total} mastered"
+}

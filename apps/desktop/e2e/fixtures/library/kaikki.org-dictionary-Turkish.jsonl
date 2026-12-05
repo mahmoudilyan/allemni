@@ -1,0 +1,4 @@
+{"word": "ev", "pos": "noun", "lang": "Turkish", "senses": [{"glosses": ["house"]}, {"glosses": ["home"]}, {"glosses": ["household"]}, {"glosses": ["family"]}], "forms": [{"form": "evi", "tags": ["accusative", "definite"]}, {"form": "evler", "tags": ["plural"]}, {"form": "evde", "tags": ["locative"]}, {"form": "no-table-tags", "source": "declension", "tags": ["table-tags"]}, {"form": "tr-infl-noun-c", "source": "declension", "tags": ["inflection-template"]}]}
+{"word": "kedi", "pos": "noun", "lang": "Turkish", "senses": [{"glosses": ["cat"]}], "forms": [{"form": "kediler", "tags": ["plural"]}]}
+{"word": "güzel", "pos": "adj", "lang": "Turkish", "senses": [{"glosses": ["beautiful", "pretty"]}]}
+{"word": "kahve", "pos": "noun", "lang": "Turkish", "senses": [{"glosses": ["coffee"]}], "forms": [{"form": "kahveler", "tags": ["plural"]}]}

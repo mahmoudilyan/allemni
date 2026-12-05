@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+
+@source "./";
+
+/*
+  macOS hiddenInset title bar: the window controls sit on the physical left in both
+  directions, so the inset lands on inline-start in LTR and inline-end in RTL.
+  main.tsx sets data-titlebar only on macOS.
+*/
+:root[data-titlebar="inset"] .app-titlebar {
+  -webkit-app-region: drag;
+  padding-inline-start: calc(var(--spacing) * 20);
+}
+
+:root[data-titlebar="inset"][dir="rtl"] .app-titlebar {
+  padding-inline-start: calc(var(--spacing) * 4);
+  padding-inline-end: calc(var(--spacing) * 20);
+}
+
+:root[data-titlebar="inset"] .app-titlebar :is(a, button, input, select) {
+  -webkit-app-region: no-drag;
+}
+
+/*
+  In LTR the sidebar (docked or as a drawer) sits under the window controls, so it takes the inset;
+  a docked sidebar spares the topbar beside it. In RTL the controls sit over the topbar's end and
+  away from the sidebar, which the rule above already handles.
+*/
+:root[data-titlebar="inset"]:not([dir="rtl"]) [data-sidebar] {
+  padding-top: calc(var(--spacing) * 10);
+}
+@media (min-width: 45rem) {
+  :root[data-titlebar="inset"]:not([dir="rtl"]) [data-sidebar] ~ * .app-titlebar {
+    padding-inline-start: calc(var(--spacing) * 4);
+  }
+}

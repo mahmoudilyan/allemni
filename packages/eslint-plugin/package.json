@@ -1,0 +1,19 @@
+{
+  "name": "@allemni/eslint-plugin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "eslint": "9"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.72.2",
+    "eslint": "9"
+  }
+}

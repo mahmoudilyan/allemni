@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "desired_retention" real DEFAULT 0.9 NOT NULL;

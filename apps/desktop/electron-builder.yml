@@ -1,0 +1,57 @@
+# Ad-hoc signed macOS DMG, released on GitHub (mahmoudilyan/allemni). There is no Apple Developer ID yet,
+# so the app is not notarized: macOS asks before the first launch, and the app cannot update itself
+# (src/main/update/checker.ts only points to the new DMG).
+appId: app.allemni.desktop
+productName: Allemni
+# The update notice and the site link to this exact name on every release.
+artifactName: Allemni-${arch}.${ext}
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**
+  - package.json
+# PGlite loads its wasm and data bundle from disk, which fails from inside an asar.
+asarUnpack:
+  - '**/node_modules/@electric-sql/pglite/dist/**'
+  - '**/node_modules/@electric-sql/pglite-pgvector/dist/**'
+  # The Agent SDK spawns its native CLI binary, which cannot run from inside an asar.
+  - '**/node_modules/@anthropic-ai/claude-agent-sdk*/**'
+  # The embedding worker's onnxruntime and sharp load native libraries, which dlopen cannot read from an asar.
+  - '**/*.node'
+  - '**/node_modules/onnxruntime-node/**'
+  - '**/node_modules/@img/**'
+# Main resolves these via resolveMigrationsDir(isPackaged, resourcesPath).
+extraResources:
+  - from: ../../packages/db/migrations
+    to: migrations
+  # The phone web app, served by the phone server.
+  - from: out/phone
+    to: phone
+# Flipped in the packaged Electron binary before signing. e2e launches out/main/index.js with the
+# electron package's own binary, which keeps its default fuses.
+electronFuses:
+  # Nothing in main uses ELECTRON_RUN_AS_NODE: the embedder is a utilityProcess, the Agent SDK a native binary.
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  onlyLoadAppFromAsar: true
+  # electron-builder writes app.asar's hash into Info.plist (ElectronAsarIntegrity), which the signature seals.
+  enableEmbeddedAsarIntegrityValidation: true
+mac:
+  target:
+    - target: dmg
+      arch: [arm64]
+  # Ad-hoc ("-"): every binary is signed and sealed, with no certificate. Replace with the Developer ID
+  # identity (and notarize) once there is one; electron-updater can then install updates.
+  identity: '-'
+  hardenedRuntime: true
+  # Ad-hoc signing under the hardened runtime needs library validation off (no Team ID to match), plus
+  # Electron's JIT and the microphone.
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.inherit.plist
+  category: public.app-category.education
+  icon: build/icon.icns
+  # macOS refuses microphone access (push-to-talk) to an app without a usage string.
+  extendInfo:
+    NSMicrophoneUsageDescription: Allemni listens only while you use the microphone button, and turns what you say into text on this Mac.
