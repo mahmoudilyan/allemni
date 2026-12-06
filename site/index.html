@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Allemni — learn a language on your Mac, a little every day</title>
-  <meta name="description" content="Allemni (علّمني, “teach me”) is a free Mac app for learning a language or any topic: a daily plan, spaced repetition, practice, spoken conversation with an AI Guru and real-world tasks. Your data stays on your Mac.">
+  <meta name="description" content="Allemni (علّمني, “teach me”) is a free, open-source Mac app for learning a language or any topic: a daily plan, spaced repetition, blank breaks, and an AI Guru you talk to out loud. Your data stays on your Mac.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f8f4ec" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#221d18" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mahmoudilyan.github.io/allemni/">
   <link rel="alternate" hreflang="en" href="https://mahmoudilyan.github.io/allemni/">
   <link rel="alternate" hreflang="ar" href="https://mahmoudilyan.github.io/allemni/ar/">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Allemni">
   <meta property="og:title" content="Allemni — teach me, a little every day">
-  <meta property="og:description" content="A free Mac app for learning languages and other topics with an AI Guru you talk to. Daily sessions, spaced repetition, blank breaks, and everything stays on your Mac.">
+  <meta property="og:description" content="A free, open-source Mac app for learning languages and other topics with an AI Guru you talk to. Everything stays on your Mac.">
   <meta property="og:url" content="https://mahmoudilyan.github.io/allemni/">
   <meta property="og:image" content="https://mahmoudilyan.github.io/allemni/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -26,319 +26,392 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Allemni — teach me, a little every day">
-  <meta name="twitter:description" content="A free Mac app for learning languages and other topics with an AI Guru you talk to. Everything stays on your Mac.">
   <meta name="twitter:image" content="https://mahmoudilyan.github.io/allemni/assets/og.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..600;1,7..72,300..500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="wrap masthead">
-    <a class="brand" href="./" aria-label="Allemni, home">
-      <img src="favicon.svg" alt="" width="32" height="32">
-      <span class="brand-name">Allemni</span>
-      <span class="brand-alt" lang="ar">علّمني</span>
-    </a>
-    <nav class="mast-nav" aria-label="Site">
-      <a class="hide-sm" href="#science">The science</a>
-      <a class="hide-sm" href="https://github.com/mahmoudilyan/allemni">GitHub</a>
-      <a class="lang" href="ar/" hreflang="ar" lang="ar">العربية</a>
-      <a class="btn btn-primary btn-small hide-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download</a>
-    </nav>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="./" aria-label="Allemni, home"><img src="favicon.svg" alt="" width="26" height="26">Allemni</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="#inside">Inside</a>
+        <a href="#session">Sessions</a>
+        <a href="#science">The science</a>
+        <a href="#private">Private</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-end">
+        <a class="lang" href="ar/" hreflang="ar" lang="ar">العربية</a>
+        <a class="btn btn-dark btn-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download</a>
+      </div>
+    </div>
   </header>
 
   <main id="main">
+    <!-- Hero -->
     <section class="wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">Teach me, <em>a little</em> every day.</h1>
-        <p class="lede"><b>Allemni</b> (<span lang="ar">علّمني</span>, Arabic for “teach me”) is a free Mac app for learning a language, or any topic, with an AI teacher you talk to out loud. It plans your days, brings words back on a spaced-repetition schedule, and keeps everything on your Mac.</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
-            <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m-4.5-4.5L10 13l4.5-4.5M4 16.5h12"/></svg>
-            Download for Mac
-          </a>
-          <p class="cta-note"><strong>Free</strong> · Apple Silicon, macOS</p>
-        </div>
-        <p class="secondary"><a href="https://github.com/mahmoudilyan/allemni">Source on GitHub</a> · <a href="#first-open">Opening it the first time</a></p>
-      </div>
-      <figure class="shot-bleed">
-        <div class="shot">
-          <img src="assets/today-en.webp" width="996" height="800" alt="The Today screen: this week’s rhythm for three plans, Turkish, Turkish for work and Backend engineering with Go, and a card for today’s Turkish session with Ahmet, 19 minutes, with review, new topic, practice and talk steps and a Start session button.">
-        </div>
-        <figcaption class="caption">Today: the week’s rhythm, and one card for each plan that’s on.</figcaption>
-      </figure>
-    </section>
-
-    <!-- Stage 1 -->
-    <section class="wrap stage" id="plan" aria-labelledby="plan-title">
-      <div class="split">
+      <p class="eyebrow"><b>Allemni</b><span class="sep" aria-hidden="true"></span><span><span lang="ar">علّمني</span> · “teach me”</span></p>
+      <div class="hero-grid">
         <div>
-          <div class="stage-head">
-            <span class="stage-num">1 · Plan</span>
-            <h2 id="plan-title">Say what you want to learn, and on which days.</h2>
-          </div>
-          <div class="prose">
-            <p>Make a plan for a language, <strong>Turkish, English, Arabic, German, Spanish or French</strong>, on the CEFR levels A1 to C2. Or for any topic, from Basics to Mastery. Not sure of your level? Choose <strong>test me</strong> for a short placement check.</p>
-            <p>With AI on, your Guru drafts the plan from real sources, and a critic checks each level before you start. Then pick the plan’s days. Today shows the week’s rhythm, and an off day never turns into a pile of overdue cards.</p>
-          </div>
-          <ol class="ladder" aria-label="A language plan’s ladder, CEFR levels A1 to C2">
-            <li class="done" style="--step:3">A1</li>
-            <li class="here" style="--step:4.5" aria-current="step">A2</li>
-            <li style="--step:6">B1</li>
-            <li style="--step:7.5">B2</li>
-            <li style="--step:9">C1</li>
-            <li style="--step:10.5">C2</li>
-          </ol>
-          <p class="ladder-legend"><span>You are here.</span> The next level is written when you get close, so a plan to C2 is never paid for all at once.</p>
-        </div>
-        <ul class="facts">
-          <li><b>Two kinds of plan</b>Languages climb the CEFR levels. Topics, like “Backend engineering with Go”, go through Basics, Core, Applied and Mastery.</li>
-          <li><b>Days for each plan</b>Monday to Friday unless you change it. If today adds up to more than 90 minutes, Today says so, gently.</li>
-          <li><b>Sources you can check</b>Every source in an AI-written plan is marked as checked on the web, cited, or unverified.</li>
-          <li><b>One Start button</b>Each morning there is one obvious place to begin: the first plan still to do.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Stage 2 -->
-    <section class="wrap stage" id="session" aria-labelledby="session-title">
-      <div class="split">
-        <div>
-          <div class="stage-head">
-            <span class="stage-num">2 · Session</span>
-            <h2 id="session-title">One session a day. Five steps, then you’re done.</h2>
-          </div>
-          <div class="prose">
-            <p>Press <strong>Start session</strong> and Allemni runs it from the first card to the last. You set the minutes per day; the steps fit inside them.</p>
-            <p>Your Guru speaks the language with you, out loud. With speech input set up, you don’t press anything: talk, pause, and the reply comes back in its voice.</p>
-          </div>
-        </div>
-        <div class="pair">
-          <figure>
-            <div class="shot"><img src="assets/lesson-en-phone.webp" width="360" height="844" loading="lazy" alt="A new topic in a session: Imperative and polite requests in Turkish, with three examples, Buyurun, Lütfen tekrar edin and Durakta inin, each with a play button."></div>
-            <figcaption class="caption">Something new: examples you can hear.</figcaption>
-          </figure>
-          <figure>
-            <div class="shot"><img src="assets/talk-en.webp" width="360" height="844" loading="lazy" alt="Talk, hands-free: the Guru says “Merhaba! Ne içmek istersiniz?” and the mic bar reads Listening, with Pause, Stop, Type instead and Push-to-talk."></div>
-            <figcaption class="caption">Talk: the mic listens, you answer out loud.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <ol class="strip" aria-label="The steps of a daily session">
-        <li class="step"><h3>Review</h3><p>Cards that are due, in the order FSRS schedules them. Hear it, say it back. The mic opens by itself.</p></li>
-        <li class="rest" aria-hidden="true"><span>rest · 12 s</span></li>
-        <li class="step"><h3>Something new</h3><p>The next topic on your roadmap, with examples read aloud and short clips of native speakers.</p></li>
-        <li class="rest" aria-hidden="true"><span>rest · 12 s</span></li>
-        <li class="step"><h3>Practice</h3><p>Exercises aimed at your weak spots and recent mistakes. Every mistake becomes a card.</p></li>
-        <li class="rest" aria-hidden="true"><span>rest · 12 s</span></li>
-        <li class="step"><h3>Talk</h3><p>A spoken role-play with your Guru, at your level. Hands-free: stop talking and your turn is sent.</p></li>
-        <li class="rest" aria-hidden="true"><span>rest · 12 s</span></li>
-        <li class="step"><h3>A real task</h3><p>One small thing to do out in the world, like ordering a çay at a café. Then report back.</p></li>
-      </ol>
-      <p class="caption">The dotted gaps are optional blank breaks: a 12-second rest between steps, once 3 minutes have passed. <a href="#science">Why they help</a>.</p>
-    </section>
-
-    <!-- Stage 3 -->
-    <section class="wrap stage science" id="science" aria-labelledby="science-title">
-      <div class="stage-head">
-        <span class="stage-num">3 · Rest</span>
-        <h2 id="science-title">Close your eyes. Your brain keeps practising.</h2>
-      </div>
-      <div class="split">
-        <div>
-          <p class="stat" aria-hidden="true">~20×</p>
-          <p class="stat-label"><span class="visually-hidden">About 20 times </span>faster than real time: how quickly the brain replayed a just-practised skill during short, quiet rests.</p>
-          <div class="prose">
-            <p>In a 2021 study at the US National Institutes of Health, people practised typing a short sequence in 10-second bursts, with 10-second rests between them. During the rests, their brains replayed the sequence about twenty times faster than they had typed it, and that replay predicted how much their skill improved.</p>
-            <p>A message or a video during the rest uses the same circuits. So the rest has to be blank.</p>
-          </div>
-          <div class="how">
-            <h3>Blank breaks in Allemni</h3>
-            <ol>
-              <li>Off by default. Turn on <span class="ui">Blank breaks</span> above a session’s first step; Allemni remembers it.</li>
-              <li>Between steps, once 3 minutes have passed since you started or last rested, the window goes blank for 12 seconds.</li>
-              <li>Close your eyes, or rest them on the empty screen. A soft chime calls you back. <span class="ui">Skip</span> or <kbd>Esc</kbd> ends it early.</li>
-            </ol>
-          </div>
-          <div class="prose spaced">
-            <p><strong>And spaced repetition.</strong> Every word, phrase and fact you need to keep becomes a card. FSRS, an open-source memory model, decides when each card comes back, so reviews land when you are about to forget, not every day.</p>
-          </div>
-          <p class="cite">Buch ER, Claudino L, Quentin R, Bönstrup M, Cohen LG. Consolidation of human skill linked to waking hippocampo-neocortical replay. <i>Cell Reports</i> 35(10), 109193 (2021). <a href="https://doi.org/10.1016/j.celrep.2021.109193">doi:10.1016/j.celrep.2021.109193</a></p>
-        </div>
-        <figure class="sticky-fig">
-          <div class="shot"><img src="assets/review-en.webp" width="816" height="556" loading="lazy" alt="The start of a session: a Blank breaks switch reading “Every 3 minutes, rest 12 seconds with your eyes closed between steps”, with a Why it works link, above step 1 of 4, Review, card 1 of 22."></div>
-          <figcaption class="caption">The switch sits above the first step of every session.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Stage 4 -->
-    <section class="wrap stage" id="material" aria-labelledby="material-title">
-      <div class="stage-head">
-        <span class="stage-num">4 · Real speech</span>
-        <h2 id="material-title">Learn from things people actually say.</h2>
-      </div>
-      <div class="prose">
-        <p>Your <strong>Library</strong> holds your own material: PDFs, text and subtitle files, web pages and YouTube channels. One search finds passages across all of it, and your Guru quotes it and builds exercises from it.</p>
-        <p><strong>Watch</strong> is a feed of short clips where native speakers say what you are studying, with captions you can tap to look up. Clips and suggested channels are for Turkish so far.</p>
-      </div>
-      <div class="duo">
-        <figure>
-          <div class="shot"><img src="assets/library-en.webp" width="996" height="800" loading="lazy" alt="Library: add files, a web page, YouTube or free sources; a list of a notes file, a YouTube channel and Tatoeba, all ready; and a search box."></div>
-          <figcaption class="caption">Library: files, web pages, YouTube and free sources, searchable in one box.</figcaption>
-        </figure>
-        <figure>
-          <div class="shot"><img src="assets/watch-en.webp" width="996" height="800" loading="lazy" alt="Watch: short Turkish clips such as “Buyurun, çayınız.” and “Evde kimse yok.”, each tagged with its topic and level and a Say it button."></div>
-          <figcaption class="caption">Watch: short clips of your topics, then say it yourself.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Also inside -->
-    <section class="section" aria-labelledby="inside-title">
-      <div class="wrap">
-        <h2 id="inside-title" class="sec">Also inside.</h2>
-        <dl class="inside">
-          <div><dt>Gurus</dt><dd>Five ready teachers, Ahmet, Lale, Deniz, Kerem and Selin, or make your own: a name, a personality, how it corrects you, and its voice.</dd></div>
-          <div><dt>English or Arabic</dt><dd>The whole interface in either language, fully right to left in Arabic. Explanations can come in either one too.</dd></div>
-          <div><dt>Voices</dt><dd>Free Mac voices out of the box, or ElevenLabs and Google voices with your own key. Speech input runs on your Mac with whisper.</dd></div>
-          <div><dt>Works with AI off</dt><dd>Reviews, practice and tasks keep working, with answers checked by code. Turkish has a built-in course that needs no AI at all.</dd></div>
-          <div><dt>A notebook about you</dt><dd>What your Gurus know about you, in three notebooks: a diary, recaps after each session, and notes you can edit.</dd></div>
-          <div><dt>A weekly review</dt><dd>Once a week, a look at your pace against your goal, with a suggestion for the week ahead.</dd></div>
-          <div><dt>Free sources</dt><dd>Tatoeba sentences, Wiktionary entries and frequency lists, installed only when you press Install.</dd></div>
-          <div><dt>No streaks</dt><dd>Progress means things you can now do, proven in practice and tasks. Not how many days in a row you opened an app.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Local first -->
-    <section class="section local" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap split flip">
-        <figure class="phone">
-          <div class="shot"><img src="assets/today-en-phone.webp" width="360" height="844" loading="lazy" alt="Today on a phone: the week’s rhythm and a Start session button for the Turkish plan."></div>
-          <figcaption class="caption">On your phone, served by your Mac.</figcaption>
-        </figure>
-        <div>
-          <h2 id="privacy-title" class="sec">It lives on your Mac.</h2>
-          <ul class="facts spaced">
-            <li><b>A local database</b>Plans, cards, notes and progress are stored on your Mac. There is no account to make.</li>
-            <li><b>Nothing leaves unless you say so</b>The only things that go out are the AI calls you turn on, with your own Anthropic API key or your own Claude Code, and any voice service you pick.</li>
-            <li><b>Your voice</b>Speech can be transcribed on your Mac with whisper. Only what you say is recorded, never the silence, and the recording is deleted right after.</li>
-            <li><b>On your phone too</b>Open it on your phone as a web app, served by your Mac over your own private Tailscale network. Pair with a QR code. Nothing is published to the internet.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Download -->
-    <section class="section download" id="download" aria-labelledby="download-title">
-      <div class="wrap download-grid">
-        <div>
-          <h2 id="download-title">Free, and yours to keep.</h2>
-          <div class="cta">
-            <a class="btn btn-primary" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
+          <h1 id="hero-title">Learn a little,<br>every day.</h1>
+          <div class="hero-cta">
+            <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
               <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m-4.5-4.5L10 13l4.5-4.5M4 16.5h12"/></svg>
               Download for Mac
             </a>
-            <p class="cta-note"><strong>Apple Silicon, macOS</strong><br><a href="https://github.com/mahmoudilyan/allemni">or browse the source on GitHub</a></p>
+            <a class="btn" href="https://github.com/mahmoudilyan/allemni">View the source</a>
+            <span class="hero-note">Free · Apple Silicon</span>
           </div>
         </div>
-        <div class="first-open" id="first-open">
-          <h3>Opening it the first time</h3>
-          <p>Allemni isn’t signed with an Apple developer certificate yet, so macOS asks before it opens. You only do this once.</p>
-          <ol>
-            <li>Open the downloaded file and drag Allemni into Applications.</li>
-            <li>In Applications, <kbd>Control</kbd>-click Allemni, choose <span class="ui">Open</span>, then <span class="ui">Open</span> again.</li>
-            <li>Still blocked? Open <span class="ui">System Settings → Privacy &amp; Security</span>, scroll down and press <span class="ui">Open Anyway</span>.</li>
-          </ol>
+        <p class="hero-lede"><strong>A Mac app for languages and any topic.</strong> It plans your days, brings words back right before you forget them, and gives you a teacher to talk to out loud. Everything stays on your Mac.</p>
+      </div>
+    </section>
+
+    <!-- Inside: bento -->
+    <section class="wrap" id="inside" aria-labelledby="inside-title">
+      <div class="rule"></div>
+      <h2 id="inside-title" class="kicker">Inside the app</h2>
+      <div class="bento" style="margin-block-start: 1.5rem">
+        <article class="card reveal">
+          <div class="card-top"><h3>Plans</h3><span class="tag">CEFR · topics</span></div>
+          <p class="card-desc">Turkish, English, Arabic, German, Spanish or French from A1 to C2, or any topic from Basics to Mastery.</p>
+          <div class="card-art">
+            <ol class="ladder" aria-label="Levels A1 to C2, currently at A2">
+              <li class="done" style="--h:34">A1</li>
+              <li class="here" style="--h:48" aria-current="step">A2</li>
+              <li style="--h:62">B1</li>
+              <li style="--h:74">B2</li>
+              <li style="--h:86">C1</li>
+              <li style="--h:100">C2</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><h3>Talk</h3><span class="tag">Your Guru</span></div>
+          <p class="card-desc">A teacher with a name and a voice. Speak, pause, and the reply comes back out loud.</p>
+          <div class="card-art talk" aria-hidden="true">
+            <p class="bubble guru" lang="tr">Merhaba! Ne içmek istersiniz?</p>
+            <p class="bubble me" lang="tr">Bir çay, lütfen.</p>
+            <p class="bubble guru" lang="tr">Tabii. Şekerli mi, şekersiz mi?</p>
+            <div class="mic"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></span>Listening…</div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><h3>Reviews</h3><span class="tag">FSRS</span></div>
+          <p class="card-desc">Every word you need becomes a card, scheduled to come back when you’re about to forget it.</p>
+          <div class="card-art" aria-hidden="true">
+            <div class="ui">
+              <p class="ui-label">Card 4 of 22</p>
+              <p class="ui-big" lang="tr">Buyurun</p>
+              <p>Here you are · please, go ahead</p>
+              <div class="grades"><span>Again</span><span>Hard</span><span class="pick">Good</span><span>Easy</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-night reveal">
+          <div class="card-top"><h3>Blank breaks</h3><span class="tag">Optional</span></div>
+          <p class="card-desc">Twelve seconds, eyes closed, between steps.</p>
+          <div class="card-art"><div class="orb" aria-hidden="true"><span class="orb-count">12</span></div></div>
+        </article>
+
+        <article class="card card-line wide reveal">
+          <div class="card-top"><h3>Library</h3><span class="tag">Your material</span></div>
+          <p class="card-desc">PDFs, subtitles, web pages and YouTube channels. One search across all of it, and your Guru builds exercises from what it finds.</p>
+          <div class="card-art" aria-hidden="true">
+            <div class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="5.5"/><path d="m13.5 13.5 3.5 3.5"/></svg><span lang="tr">çay</span></div>
+            <ul class="hits">
+              <li><span class="src">PDF</span><span lang="tr"><b>Kafede</b> — Bir <mark>çay</mark> alabilir miyim?</span><span>p. 12</span></li>
+              <li><span class="src">YT</span><span lang="tr"><b>Sokak röportajı</b> — Sabah <mark>çay</mark>ı olmadan olmaz.</span><span>0:42</span></li>
+              <li><span class="src">TAT</span><span lang="tr"><b>Tatoeba</b> — <mark>Çay</mark> soğuk.</span><span>CC BY</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tour -->
+    <section class="wrap section" id="tour" aria-labelledby="tour-title">
+      <div class="rule"></div>
+      <p class="kicker">The app</p>
+      <div class="sec-head">
+        <h2 id="tour-title">One place to start each morning.</h2>
+        <p>Today shows the week’s rhythm and one card for each plan. Press Start, and Allemni runs the session.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Screens">
+        <button class="tab" role="tab" id="tab-today" aria-controls="p-today" aria-selected="true">Today</button>
+        <button class="tab" role="tab" id="tab-lesson" aria-controls="p-lesson" aria-selected="false" tabindex="-1">Lesson &amp; talk</button>
+        <button class="tab" role="tab" id="tab-review" aria-controls="p-review" aria-selected="false" tabindex="-1">Review</button>
+        <button class="tab" role="tab" id="tab-library" aria-controls="p-library" aria-selected="false" tabindex="-1">Library</button>
+        <button class="tab" role="tab" id="tab-watch" aria-controls="p-watch" aria-selected="false" tabindex="-1">Watch</button>
+      </div>
+      <div class="window reveal">
+        <div class="window-in">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="panel" role="tabpanel" id="p-today" aria-labelledby="tab-today">
+            <img src="assets/today-en.webp" width="996" height="800" alt="The Today screen: this week’s rhythm for three plans and a card for today’s Turkish session with Ahmet, 19 minutes, with review, new topic, practice and talk steps and a Start session button.">
+          </div>
+          <div class="panel panel-phone" role="tabpanel" id="p-lesson" aria-labelledby="tab-lesson" hidden>
+            <img src="assets/lesson-en-phone.webp" width="360" height="844" loading="lazy" alt="A new topic: Imperative and polite requests in Turkish, with three examples, each with a play button.">
+            <img src="assets/talk-en.webp" width="360" height="844" loading="lazy" alt="Talk, hands-free: the Guru says “Merhaba! Ne içmek istersiniz?” and the mic bar reads Listening.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-review" aria-labelledby="tab-review" hidden>
+            <img src="assets/review-en.webp" width="816" height="556" loading="lazy" alt="The start of a session: the Blank breaks switch above step 1, Review, card 1 of 22.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-library" aria-labelledby="tab-library" hidden>
+            <img src="assets/library-en.webp" width="996" height="800" loading="lazy" alt="Library: a notes file, a YouTube channel and Tatoeba, all ready, and a search box.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-watch" aria-labelledby="tab-watch" hidden>
+            <img src="assets/watch-en.webp" width="996" height="800" loading="lazy" alt="Watch: short Turkish clips, each tagged with its topic and level and a Say it button.">
+          </div>
         </div>
+      </div>
+      <p class="tour-cap"><span><b>English or Arabic.</b> The whole app, right to left in Arabic.</span></p>
+    </section>
+
+    <!-- Session -->
+    <section class="wrap section" id="session" aria-labelledby="session-title">
+      <div class="rule"></div>
+      <p class="kicker">A daily session</p>
+      <div class="sec-head">
+        <h2 id="session-title">Five steps, then you’re done.</h2>
+        <p>You set the minutes per day; the steps fit inside them. Every mistake becomes a card.</p>
+        <a class="link-arrow" href="#science">Why it works</a>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>Review</h3><p>Cards that are due, in the order FSRS schedules them. Hear it, say it back.</p></li>
+        <li class="reveal"><h3>Something new</h3><p>The next topic on your plan, with examples read aloud and clips of native speakers.</p></li>
+        <li class="reveal"><h3>Practice</h3><p>Exercises aimed at your weak spots and recent mistakes.</p></li>
+        <li class="reveal"><h3>Talk</h3><p>A spoken role-play with your Guru, at your level. Hands-free.</p></li>
+        <li class="reveal"><h3>A real task</h3><p>One small thing to do out in the world, like ordering a çay. Then report back.</p></li>
+      </ol>
+      <p class="steps-note">Optional blank breaks fall between steps.</p>
+    </section>
+
+    <!-- Science -->
+    <section class="wrap section" id="science" aria-labelledby="science-title">
+      <div class="rule"></div>
+      <p class="kicker">Blank breaks</p>
+      <div class="sec-head">
+        <h2 id="science-title">Close your eyes. Keep learning.</h2>
+        <p>In short, quiet rests, the brain replays what you just practised. A message or a video uses the same circuits, so the rest has to be blank.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="orb" aria-hidden="true"><span class="orb-count">12</span></div>
+        <div>
+          <ul class="facts-list">
+            <li><b>~20×</b><span>faster than real time: how quickly people’s brains replayed a just-practised skill during 10-second rests.</span></li>
+            <li><b>3 min</b><span>of practice, then a break falls due at the next step.</span></li>
+            <li><b>12 s</b><span>of blank screen. A soft chime calls you back. <kbd>Esc</kbd> skips.</span></li>
+            <li><b>Off</b><span>by default. Turn it on above a session’s first step.</span></li>
+          </ul>
+          <p class="cite">The studies used a typing skill; that it helps with words and grammar is a reasonable guess, not a finding. Buch ER et al. <i>Cell Reports</i> 35(10), 109193 (2021). <a href="https://doi.org/10.1016/j.celrep.2021.109193">doi:10.1016/j.celrep.2021.109193</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI choice -->
+    <section class="wrap section" id="ai" aria-labelledby="ai-title">
+      <div class="rule"></div>
+      <p class="kicker">AI, your way</p>
+      <div class="sec-head">
+        <h2 id="ai-title">Bring your own AI, or none.</h2>
+        <p>Allemni never asks you to sign in to anything. Choose how your Guru thinks in Settings.</p>
+      </div>
+      <div class="choice">
+        <div class="card reveal">
+          <h3>Three ways</h3>
+          <ul class="choice-list" role="tablist" aria-label="AI modes" aria-orientation="vertical">
+            <li><button role="tab" id="tab-cc" aria-controls="p-cc" aria-selected="true"><b>Your Claude Code</b><span>Uses the <code>claude</code> you installed and signed in to yourself.</span></button></li>
+            <li><button role="tab" id="tab-key" aria-controls="p-key" aria-selected="false" tabindex="-1"><b>Your API key</b><span>Anthropic bills you directly. A daily budget stops it at $1 unless you change it.</span></button></li>
+            <li><button role="tab" id="tab-off" aria-controls="p-off" aria-selected="false" tabindex="-1"><b>AI off</b><span>Reviews, practice and tasks keep working, checked by code. Turkish has a built-in course.</span></button></li>
+          </ul>
+        </div>
+        <div class="card card-line reveal">
+          <div class="settings" role="tabpanel" id="p-cc" aria-labelledby="tab-cc">
+            <p class="ui-label">Settings → AI for Gurus</p>
+            <div class="field"><span>Mode</span><span class="chip on">Claude Code</span></div>
+            <div class="field"><span>Found</span><code>/usr/local/bin/claude</code></div>
+            <div class="field"><span>Status</span><span class="dot-ok">Signed in</span></div>
+            <p class="card-desc">Allemni runs it under Anthropic’s terms and never sees your Claude credentials.</p>
+          </div>
+          <div class="settings" role="tabpanel" id="p-key" aria-labelledby="tab-key" hidden>
+            <p class="ui-label">Settings → AI for Gurus</p>
+            <div class="field"><span>Mode</span><span class="chip on">API key</span></div>
+            <div class="field"><span>Key</span><code>sk-ant-•••• •••• 3f9c</code></div>
+            <div class="field"><span>Daily budget</span><code>$1.00</code></div>
+            <p class="card-desc">The key stays in your Mac’s Keychain.</p>
+          </div>
+          <div class="settings" role="tabpanel" id="p-off" aria-labelledby="tab-off" hidden>
+            <p class="ui-label">Settings → AI for Gurus</p>
+            <div class="field"><span>Mode</span><span class="chip on">Off</span></div>
+            <div class="field"><span>Turkish course</span><span class="dot-ok">Built in</span></div>
+            <div class="field"><span>Answers</span><span>Checked on your Mac</span></div>
+            <p class="card-desc">Nothing goes to an AI service at all.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private -->
+    <section class="wrap section" id="private" aria-labelledby="private-title">
+      <div class="rule"></div>
+      <p class="kicker">Private by design</p>
+      <div class="sec-head">
+        <h2 id="private-title">It lives on your Mac.</h2>
+        <p>No account to make. Nothing leaves unless you turn it on.</p>
+      </div>
+      <div class="trio">
+        <article class="reveal">
+          <div class="tile t1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg></div>
+          <h3>A local database</h3>
+          <p>Plans, cards, notes and progress are stored on your Mac.</p>
+        </article>
+        <article class="reveal">
+          <div class="tile t2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></div>
+          <h3>Your voice</h3>
+          <p>Speech can be transcribed on your Mac with whisper. Only what you say is recorded, and it’s deleted right after.</p>
+        </article>
+        <article class="reveal">
+          <div class="tile t3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+          <h3>On your phone too</h3>
+          <p>Served by your Mac over your own private Tailscale network. Pair with a QR code.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section class="wrap section" id="price" aria-labelledby="price-title">
+      <div class="rule"></div>
+      <p class="kicker">Price</p>
+      <div class="sec-head">
+        <h2 id="price-title">Free. Open source.</h2>
+        <p>The code is under the GNU AGPL v3: read it, change it, share it.</p>
+        <a class="link-arrow" href="https://github.com/mahmoudilyan/allemni">Source on GitHub</a>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <div class="plan-name">Allemni for Mac</div>
+          <p class="price">$0 <small>forever</small></p>
+          <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg" style="justify-content:center">Download for Mac</a>
+          <ul class="ticks">
+            <li>Every feature on this page</li>
+            <li>No ads, no account, no streaks</li>
+            <li>Tells you when a new version is out</li>
+            <li>AI costs, if any, go to your own Anthropic account</li>
+          </ul>
+        </article>
+        <article class="plan later reveal">
+          <div class="plan-name">Allemni Cloud <span class="badge">Planned</span></div>
+          <p class="price" style="color:var(--ink-3)">Later</p>
+          <p class="card-desc" style="margin:0">Ideas we’re working toward. Not built yet, and the Mac app will stay free without it.</p>
+          <ul class="ticks">
+            <li>Public learning profiles, if you want one</li>
+            <li>Learn in the open, with others</li>
+            <li>Sync between your devices</li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
-      <div class="wrap">
-        <h2 id="faq-title" class="sec">Questions.</h2>
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="rule"></div>
+      <div class="faq">
+        <div><p class="kicker">Questions</p><h2 id="faq-title" style="font-size:var(--text-h2);margin-block-start:1.5rem">Good to know.</h2></div>
         <div class="faq-list">
-          <details>
-            <summary>Is it really free?</summary>
+          <details id="first-open">
+            <summary>Why does macOS warn me when I open it?</summary>
             <div class="answer">
-              <p>Yes. No price, no ads, no account. The source is on GitHub under the PolyForm Noncommercial 1.0.0 license: free for personal, non-commercial use.</p>
-              <p>If you turn on AI with your own Anthropic API key, Anthropic bills those calls to your account. Allemni stops at a daily budget you set, $1.00 unless you change it.</p>
+              <p>Allemni isn’t signed with an Apple developer certificate yet. You only do this once:</p>
+              <ol>
+                <li>Open the downloaded file and drag Allemni into Applications.</li>
+                <li>Open Allemni. When macOS warns you, open System Settings → Privacy &amp; Security.</li>
+                <li>Scroll down and press Open Anyway.</li>
+              </ol>
             </div>
           </details>
           <details>
-            <summary>Do I need AI, or an API key?</summary>
+            <summary>Is it really free?</summary>
             <div class="answer">
-              <p>No. With AI off, reviews, practice and tasks still work, and Turkish has a built-in course. AI adds the Guru you talk to, plans written for any language or topic, and answers judged in your own words.</p>
-              <p>To turn it on, open Settings → AI for Gurus and paste an Anthropic API key, or let Allemni use the Claude Code you installed and signed in to yourself.</p>
+              <p>Yes. No price, no ads, no account. The source is on GitHub under the GNU AGPL v3. If you use your own Anthropic API key, Anthropic bills those calls to you, and Allemni stops at a daily budget you set.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I build on it?</summary>
+            <div class="answer">
+              <p>Yes. The AGPL lets you change it and share it, even commercially, as long as what you share, or run for others over a network, stays under the same license with its source. Please give a modified version its own name and icon; the Allemni name and logo aren’t part of the license.</p>
             </div>
           </details>
           <details>
             <summary>Which languages can I learn?</summary>
-            <div class="answer">
-              <p>Turkish, English, Arabic, German, Spanish and French, or any other topic as a plan of its own. Turkish is the most complete today: a built-in course, real clips and native example sentences.</p>
-            </div>
+            <div class="answer"><p>Turkish, English, Arabic, German, Spanish and French, or any other topic as a plan of its own. Turkish is the most complete today: a built-in course, real clips and native example sentences.</p></div>
           </details>
           <details>
             <summary>Which Macs does it run on?</summary>
-            <div class="answer">
-              <p>Macs with Apple Silicon. There is no Intel, Windows or Linux build yet.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Can I use it on my phone?</summary>
-            <div class="answer">
-              <p>Yes, through your Mac. Install Tailscale on both, turn on phone access in Settings → Phone, and pair by scanning a QR code. Then add the page to your home screen. Your Mac needs to be awake with Allemni open.</p>
-            </div>
+            <div class="answer"><p>Macs with Apple Silicon. There is no Intel, Windows or Linux build yet.</p></div>
           </details>
           <details>
             <summary>Is the microphone always listening?</summary>
-            <div class="answer">
-              <p>No. It listens only on a talk or practice step, and only what you say is recorded. It closes when you leave the screen, pause, stop, or hide the window. You can always type instead.</p>
-            </div>
+            <div class="answer"><p>No. It listens only on a talk or practice step, and only what you say is recorded. It closes when you leave the screen, pause, stop, or hide the window. You can always type instead.</p></div>
           </details>
-          <details>
-            <summary>Why does macOS warn me when I open it?</summary>
-            <div class="answer">
-              <p>Because the app isn’t signed with an Apple developer certificate yet. <a href="#first-open">Here’s how to open it</a>; you only need to do it once.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Wasn’t this called Teach-Me?</summary>
-            <div class="answer">
-              <p>It was. Same app, new name: Allemni is “teach me” in Arabic. You may still see the old name in some screenshots.</p>
-            </div>
-          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="wrap section" aria-labelledby="closing-title">
+      <div class="closing reveal">
+        <h2 id="closing-title">What do you want to learn?</h2>
+        <div class="prompt" aria-hidden="true" data-goals='["Turkish before my trip in May","Arabic, to talk with my grandparents","Backend engineering with Go","Spanish, B1 by the summer","German for my new job"]'>
+          <p class="prompt-text"><span class="typed">Turkish before my trip in May</span><span class="caret"></span></p>
+          <div class="prompt-bar"><span>New plan · 20 min a day</span><span class="send"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span></div>
+        </div>
+        <div class="closing-cta">
+          <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download for Mac</a>
+          <a class="btn" href="https://github.com/mahmoudilyan/allemni">View the source</a>
+        </div>
+        <div class="closing-links">
+          <a href="#first-open">Opening it the first time</a>
+          <a href="https://github.com/mahmoudilyan/allemni/releases">All releases ↗</a>
+          <a href="ar/" hreflang="ar" lang="ar">بالعربية</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot-band">
-        <div>
-          <span class="brand-name">Allemni</span>
-          <p class="foot-tag"><span lang="ar">علّمني</span>: Arabic for “teach me”.</p>
+  <footer class="wrap foot">
+    <div class="foot-strip">
+      <span><b>Building on Allemni?</b> The code, the docs and the issue tracker are on GitHub.</span>
+      <nav aria-label="Developers"><a class="link-arrow" href="https://github.com/mahmoudilyan/allemni">GitHub</a><a class="link-arrow" href="https://github.com/mahmoudilyan/allemni/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="./"><img src="favicon.svg" alt="" width="26" height="26">Allemni</a>
+        <p><span lang="ar">علّمني</span> is Arabic for “teach me”. A free Mac app for learning, a little every day.</p>
+        <div class="row">
+          <a class="btn btn-dark btn-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download</a>
+          <a class="btn btn-sm" href="ar/" hreflang="ar" lang="ar">العربية</a>
         </div>
-        <ul class="foot-links">
-          <li><a href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download for Mac</a></li>
-          <li><a href="https://github.com/mahmoudilyan/allemni">GitHub</a></li>
-          <li><a href="https://polyformproject.org/licenses/noncommercial/1.0.0/">License</a></li>
-          <li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li>
-        </ul>
       </div>
-      <div class="foot-legal">
-        <span>Free for personal, non-commercial use — PolyForm Noncommercial 1.0.0</span>
-        <span>© 2026 Mahmoud Ilyan</span>
+      <div class="foot-cols">
+        <div><h3>App</h3><ul><li><a href="#inside">Inside</a></li><li><a href="#session">Sessions</a></li><li><a href="#science">Blank breaks</a></li><li><a href="#ai">AI</a></li><li><a href="#private">Privacy</a></li></ul></div>
+        <div><h3>Get it</h3><ul><li><a href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">Download for Mac</a></li><li><a href="https://github.com/mahmoudilyan/allemni/releases">Releases</a></li><li><a href="#first-open">First open</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+        <div><h3>Project</h3><ul><li><a href="https://github.com/mahmoudilyan/allemni">Source</a></li><li><a href="https://github.com/mahmoudilyan/allemni/blob/main/LICENSE">License (AGPL-3.0)</a></li><li><a href="https://github.com/mahmoudilyan/allemni/blob/main/TRADEMARK.md">Name &amp; logo</a></li><li><a href="https://github.com/mahmoudilyan/allemni/issues">Report a problem</a></li></ul></div>
       </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Mahmoud Ilyan · GNU AGPL v3 or later</span>
+      <span>Made for learners, in English and Arabic.</span>
     </div>
   </footer>
 </body>

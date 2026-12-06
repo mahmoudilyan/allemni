@@ -3,6 +3,7 @@
 # (src/main/update/checker.ts only points to the new DMG).
 appId: app.allemni.desktop
 productName: Allemni
+copyright: Copyright © 2026 Mahmoud Ilyan. AGPL-3.0-or-later.
 # The update notice and the site link to this exact name on every release.
 artifactName: Allemni-${arch}.${ext}
 directories:

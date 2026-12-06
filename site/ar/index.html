@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>علّمني: تعلّم لغة على جهاز Mac، قليلًا كل يوم</title>
-  <meta name="description" content="علّمني (Allemni) تطبيق مجاني لأجهزة Mac لتعلّم اللغات وأي موضوع آخر: خطة يومية، وتكرار متباعد، وتمارين، ومحادثة صوتية مع مرشد ذكي، ومهام من الحياة الحقيقية. بياناتك تبقى على جهازك.">
+  <meta name="description" content="علّمني (Allemni) تطبيق مجاني ومفتوح المصدر لأجهزة Mac لتعلّم اللغات أو أي موضوع: خطة يومية، وتكرار متباعد، واستراحات صامتة، ومرشد ذكي تحادثه بصوتك. بياناتك تبقى على جهازك.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f8f4ec" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#221d18" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://mahmoudilyan.github.io/allemni/ar/">
   <link rel="alternate" hreflang="en" href="https://mahmoudilyan.github.io/allemni/">
   <link rel="alternate" hreflang="ar" href="https://mahmoudilyan.github.io/allemni/ar/">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="علّمني · Allemni">
   <meta property="og:title" content="علّمني، قليلًا كل يوم">
-  <meta property="og:description" content="تطبيق مجاني لأجهزة Mac لتعلّم اللغات وغيرها مع مرشد ذكي تحادثه بصوتك. جلسات يومية، وتكرار متباعد، واستراحات صامتة، وكل شيء يبقى على جهازك.">
+  <meta property="og:description" content="تطبيق مجاني ومفتوح المصدر لأجهزة Mac لتعلّم اللغات وغيرها مع مرشد ذكي تحادثه بصوتك. كل شيء يبقى على جهازك.">
   <meta property="og:url" content="https://mahmoudilyan.github.io/allemni/ar/">
   <meta property="og:image" content="https://mahmoudilyan.github.io/allemni/assets/og-ar.png">
   <meta property="og:image:width" content="1200">
@@ -26,319 +26,378 @@
   <meta property="og:locale" content="ar_AR">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="علّمني، قليلًا كل يوم">
-  <meta name="twitter:description" content="تطبيق مجاني لأجهزة Mac لتعلّم اللغات وغيرها مع مرشد ذكي تحادثه بصوتك. كل شيء يبقى على جهازك.">
   <meta name="twitter:image" content="https://mahmoudilyan.github.io/allemni/assets/og-ar.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..600;1,7..72,300..500&family=Noto+Naskh+Arabic:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="../styles.css">
+  <script src="../site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
 
-  <header class="wrap masthead">
-    <a class="brand" href="./" aria-label="علّمني، الصفحة الرئيسية">
-      <img src="../favicon.svg" alt="" width="32" height="32">
-      <span class="brand-name">علّمني</span>
-      <span class="brand-alt" lang="en">Allemni</span>
-    </a>
-    <nav class="mast-nav" aria-label="الموقع">
-      <a class="hide-sm" href="#science">العلم وراءه</a>
-      <a class="hide-sm" href="https://github.com/mahmoudilyan/allemni">GitHub</a>
-      <a class="lang" href="../" hreflang="en" lang="en">English</a>
-      <a class="btn btn-primary btn-small hide-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">تنزيل</a>
-    </nav>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="./" aria-label="علّمني، الصفحة الرئيسية"><img src="../favicon.svg" alt="" width="26" height="26">علّمني</a>
+      <nav class="nav-links" aria-label="الموقع">
+        <a href="#inside">في داخله</a>
+        <a href="#session">الجلسات</a>
+        <a href="#science">العلم وراءه</a>
+        <a href="#private">الخصوصية</a>
+        <a href="#faq">أسئلة</a>
+      </nav>
+      <div class="nav-end">
+        <a class="lang" href="../" hreflang="en" lang="en">English</a>
+        <a class="btn btn-dark btn-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">تنزيل</a>
+      </div>
+    </div>
   </header>
 
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">علّمني، <em>قليلًا</em> كل يوم.</h1>
-        <p class="lede"><b>علّمني</b> (<span lang="en">Allemni</span>) تطبيق مجاني لأجهزة Mac لتعلّم اللغات، أو أي موضوع آخر، مع معلّم ذكي تحادثه بصوتك. يرتّب لك أيامك، ويعيد إليك الكلمات في مواعيد التكرار المتباعد، ويُبقي كل شيء على جهازك.</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
-            <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m-4.5-4.5L10 13l4.5-4.5M4 16.5h12"/></svg>
-            نزّله لجهاز Mac
-          </a>
-          <p class="cta-note"><strong>مجاني</strong> · لأجهزة Mac بمعالج <span lang="en">Apple Silicon</span></p>
-        </div>
-        <p class="secondary"><a href="https://github.com/mahmoudilyan/allemni">الشيفرة المصدرية على GitHub</a> · <a href="#first-open">كيف تفتحه أول مرة</a></p>
-      </div>
-      <figure class="shot-bleed">
-        <div class="shot">
-          <img src="../assets/today-ar.webp" width="996" height="800" alt="صفحة «اليوم»: إيقاع هذا الأسبوع لثلاث خطط، التركية والتركية للعمل وهندسة الخوادم بلغة Go، وبطاقة جلسة اليوم في التركية مع Ahmet مدتها 19 دقيقة، فيها مراجعة وموضوع جديد وتمرين ومحادثة، وزرّ «ابدأ الجلسة».">
-        </div>
-        <figcaption class="caption">«اليوم»: إيقاع أسبوعك، وبطاقة لكل خطة موعدها اليوم.</figcaption>
-      </figure>
-    </section>
-
-    <!-- المرحلة 1 -->
-    <section class="wrap stage" id="plan" aria-labelledby="plan-title">
-      <div class="split">
+      <p class="eyebrow"><b>علّمني</b><span class="sep" aria-hidden="true"></span><span lang="en">Allemni</span></p>
+      <div class="hero-grid">
         <div>
-          <div class="stage-head">
-            <span class="stage-num">1 · الخطة</span>
-            <h2 id="plan-title">اختر ما تريد تعلّمه، والأيام التي تناسبك.</h2>
-          </div>
-          <div class="prose">
-            <p>أنشئ خطة لتعلّم لغة: <strong>التركية أو الإنجليزية أو العربية أو الألمانية أو الإسبانية أو الفرنسية</strong>، على مستويات الإطار الأوروبي المرجعي من A1 إلى C2. أو خطة لأي موضوع آخر، من الأساسيات إلى الإتقان. لا تعرف مستواك؟ اختر <strong>اختبرني</strong> لاختبار قصير يحدّد مستواك.</p>
-            <p>إذا فعّلت الذكاء الاصطناعي، يكتب مرشدك الخطة انطلاقًا من مصادر حقيقية، ويراجع مدقّقٌ كل مستوى قبل أن تبدأ. ثم اختر أيام الخطة: صفحة «اليوم» تعرض إيقاع أسبوعك، ويوم الراحة لا يتحوّل أبدًا إلى كومة من البطاقات المتأخرة.</p>
-          </div>
-          <ol class="ladder" aria-label="سلّم خطة لغة، من المستوى A1 إلى C2">
-            <li class="done" style="--step:3">A1</li>
-            <li class="here" style="--step:4.5" aria-current="step">A2</li>
-            <li style="--step:6">B1</li>
-            <li style="--step:7.5">B2</li>
-            <li style="--step:9">C1</li>
-            <li style="--step:10.5">C2</li>
-          </ol>
-          <p class="ladder-legend"><span>أنت هنا.</span> يُكتب المستوى التالي حين تقترب منه، فلا تدفع ثمن خطة حتى C2 دفعة واحدة.</p>
-        </div>
-        <ul class="facts">
-          <li><b>نوعان من الخطط</b>اللغات تتدرّج في مستويات الإطار الأوروبي. والمواضيع، مثل «هندسة الخوادم بلغة Go»، تمرّ بأربع مراحل: الأساسيات، والجوهر، والتطبيق، والإتقان.</li>
-          <li><b>أيام لكل خطة</b>من الاثنين إلى الجمعة ما لم تغيّرها. وإن تجاوز يومك 90 دقيقة، تنبّهك صفحة «اليوم» بلطف.</li>
-          <li><b>مصادر يمكنك التحقق منها</b>كل مصدر في خطة كتبها الذكاء الاصطناعي موسوم بأنه: تحقّقنا منه على الويب، أو مُستشهَد به، أو غير مُتحقَّق منه.</li>
-          <li><b>زرّ بداية واحد</b>كل يوم مكان واضح واحد تبدأ منه: أول خطة لم تُنجزها بعد.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- المرحلة 2 -->
-    <section class="wrap stage" id="session" aria-labelledby="session-title">
-      <div class="split">
-        <div>
-          <div class="stage-head">
-            <span class="stage-num">2 · الجلسة</span>
-            <h2 id="session-title">جلسة واحدة في اليوم. خمس خطوات، ثم تنتهي.</h2>
-          </div>
-          <div class="prose">
-            <p>اضغط <strong>ابدأ الجلسة</strong> وسيأخذك علّمني من أول بطاقة إلى آخرها. أنت تحدّد عدد الدقائق في اليوم، والخطوات تتّسع لها.</p>
-            <p>مرشدك يتحدّث معك اللغة بصوت مسموع. وحين تُعِدّ إدخال الكلام، لا تحتاج إلى الضغط على أي شيء: تكلّم، ثم توقّف، فيأتيك الرد بصوته.</p>
-          </div>
-        </div>
-        <div class="pair">
-          <figure>
-            <div class="shot"><img src="../assets/lesson-ar-phone.webp" width="360" height="844" loading="lazy" alt="موضوع جديد في الجلسة: صيغة الأمر والطلبات المهذّبة في التركية، مع ثلاثة أمثلة لكل منها زرّ تشغيل: Buyurun وLütfen tekrar edin وDurakta inin."></div>
-            <figcaption class="caption">موضوع جديد: أمثلة تسمعها.</figcaption>
-          </figure>
-          <figure>
-            <div class="shot"><img src="../assets/talk-ar.webp" width="360" height="844" loading="lazy" alt="المحادثة دون استخدام اليدين: المرشد يقول «Merhaba! Ne içmek istersiniz?» وشريط الميكروفون يُظهر أنه يستمع، مع أزرار الإيقاف المؤقت والإنهاء والكتابة بدل الكلام."></div>
-            <figcaption class="caption">المحادثة: الميكروفون يُصغي، وأنت تجيب بصوتك.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <ol class="strip" aria-label="خطوات الجلسة اليومية">
-        <li class="step"><h3>مراجعة</h3><p>البطاقات المستحقّة، بالترتيب الذي يحدّده <span lang="en">FSRS</span>. استمع، ثم انطقها. الميكروفون يفتح وحده.</p></li>
-        <li class="rest" aria-hidden="true"><span>استراحة · 12 ث</span></li>
-        <li class="step"><h3>شيء جديد</h3><p>الموضوع التالي في خريطتك، مع أمثلة تُقرأ بصوت عالٍ ومقاطع قصيرة لمتحدّثين أصليين.</p></li>
-        <li class="rest" aria-hidden="true"><span>استراحة · 12 ث</span></li>
-        <li class="step"><h3>تمرين</h3><p>تمارين تستهدف نقاط ضعفك وأخطاءك الأخيرة. كل خطأ يصبح بطاقة.</p></li>
-        <li class="rest" aria-hidden="true"><span>استراحة · 12 ث</span></li>
-        <li class="step"><h3>محادثة</h3><p>لعب أدوار بالصوت مع مرشدك، على قدر مستواك. دون استخدام اليدين: توقّف عن الكلام فيُرسَل دورك.</p></li>
-        <li class="rest" aria-hidden="true"><span>استراحة · 12 ث</span></li>
-        <li class="step"><h3>مهمة حقيقية</h3><p>شيء صغير تفعله في الحياة الحقيقية، كأن تطلب كوب شاي في مقهى. ثم ارجع وأخبر مرشدك بما جرى.</p></li>
-      </ol>
-      <p class="caption">الفواصل المنقّطة استراحات صامتة اختيارية: 12 ثانية بين الخطوات، بعد مرور 3 دقائق. <a href="#science">لماذا تنفع؟</a></p>
-    </section>
-
-    <!-- المرحلة 3 -->
-    <section class="wrap stage science" id="science" aria-labelledby="science-title">
-      <div class="stage-head">
-        <span class="stage-num">3 · الاستراحة</span>
-        <h2 id="science-title">أغمض عينيك. دماغك يواصل التدرّب.</h2>
-      </div>
-      <div class="split">
-        <div>
-          <p class="stat" aria-hidden="true"><bdi dir="ltr">~20×</bdi></p>
-          <p class="stat-label"><span class="visually-hidden">نحو 20 ضعفًا </span>أسرع من الزمن الحقيقي: هكذا أعاد الدماغ تشغيل مهارة تدرّب عليها للتو، خلال استراحات قصيرة هادئة.</p>
-          <div class="prose">
-            <p>في دراسة أُجريت عام 2021 في المعاهد الوطنية للصحة الأمريكية، تدرّب مشاركون على كتابة تسلسل قصير على لوحة المفاتيح في دفعات مدّتها 10 ثوانٍ، تفصل بينها استراحات من 10 ثوانٍ. وخلال الاستراحات، أعادت أدمغتهم تشغيل التسلسل أسرع بنحو عشرين مرة من كتابتهم له، وتنبّأت هذه الإعادة بمقدار تحسّن مهارتهم.</p>
-            <p>الرسائل أو الفيديو أثناء الاستراحة تشغل الدوائر نفسها. لذلك يجب أن تبقى الاستراحة فارغة.</p>
-          </div>
-          <div class="how">
-            <h3>الاستراحات الصامتة في علّمني</h3>
-            <ol>
-              <li>معطّلة افتراضيًا. فعّل <span class="ui">استراحات صامتة</span> فوق الخطوة الأولى من الجلسة، وسيتذكّر علّمني اختيارك.</li>
-              <li>بين الخطوات، بعد مرور 3 دقائق على بدء الجلسة أو على آخر استراحة، تصبح النافذة فارغة لمدة 12 ثانية.</li>
-              <li>أغمض عينيك، أو أرِحهما على الشاشة الفارغة. نغمة هادئة تنبّهك للعودة. وزرّ <span class="ui">تخطَّ الاستراحة</span> أو مفتاح <kbd>Esc</kbd> يُنهيها مبكرًا.</li>
-            </ol>
-          </div>
-          <div class="prose spaced">
-            <p><strong>والتكرار المتباعد.</strong> كل كلمة أو عبارة أو معلومة تحتاج إلى حفظها تصبح بطاقة. ويحدّد <span lang="en">FSRS</span>، وهو نموذج ذاكرة مفتوح المصدر، متى تعود كل بطاقة، فتأتي المراجعة حين توشك على النسيان، لا كل يوم.</p>
-          </div>
-          <p class="cite"><bdi lang="en" dir="ltr">Buch ER, Claudino L, Quentin R, Bönstrup M, Cohen LG. Consolidation of human skill linked to waking hippocampo-neocortical replay. <i>Cell Reports</i> 35(10), 109193 (2021). <a href="https://doi.org/10.1016/j.celrep.2021.109193">doi:10.1016/j.celrep.2021.109193</a></bdi></p>
-        </div>
-        <figure class="sticky-fig">
-          <div class="shot"><img src="../assets/review-ar.webp" width="816" height="556" loading="lazy" alt="بداية الجلسة: مفتاح «استراحات صامتة» ونصّه «كل 3 دقائق، استرح 12 ثانية بين الخطوات وعيناك مغمضتان»، مع رابط «لماذا تنفع؟»، فوق الخطوة 1 من 4: مراجعة، البطاقة 1 من 22."></div>
-          <figcaption class="caption">المفتاح فوق الخطوة الأولى من كل جلسة.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- المرحلة 4 -->
-    <section class="wrap stage" id="material" aria-labelledby="material-title">
-      <div class="stage-head">
-        <span class="stage-num">4 · كلام حقيقي</span>
-        <h2 id="material-title">تعلّم مما يقوله الناس فعلًا.</h2>
-      </div>
-      <div class="prose">
-        <p><strong>المكتبة</strong> تضمّ موادك الخاصة: ملفات PDF والنصوص وملفات الترجمة، وصفحات الويب، وقنوات يوتيوب. بحث واحد يجد المقاطع في كل ذلك، ومرشدك يقتبس منها ويبني منها التمارين.</p>
-        <p><strong>المشاهدة</strong> سلسلة من المقاطع القصيرة يقول فيها متحدّثون أصليون ما تدرسه، مع نصّ مكتوب تنقر على كلماته لتبحث عن معناها. المقاطع والقنوات المقترحة متاحة للتركية حتى الآن.</p>
-      </div>
-      <div class="duo">
-        <figure>
-          <div class="shot"><img src="../assets/library-ar.webp" width="996" height="800" loading="lazy" alt="المكتبة: إضافة ملفات أو صفحة ويب أو يوتيوب أو مصادر مجانية، وقائمة فيها ملف ملاحظات وقناة يوتيوب وTatoeba، كلها جاهزة، ومربع بحث."></div>
-          <figcaption class="caption">المكتبة: ملفات وصفحات ويب ويوتيوب ومصادر مجانية، يجمعها بحث واحد.</figcaption>
-        </figure>
-        <figure>
-          <div class="shot"><img src="../assets/watch-ar.webp" width="996" height="800" loading="lazy" alt="المشاهدة: مقاطع تركية قصيرة مثل «Buyurun, çayınız.» و«Evde kimse yok.»، لكل منها موضوعها ومستواها وزرّ «انطقها»."></div>
-          <figcaption class="caption">المشاهدة: مقاطع قصيرة من مواضيعك، ثم انطقها بنفسك.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- وفي داخله أيضًا -->
-    <section class="section" aria-labelledby="inside-title">
-      <div class="wrap">
-        <h2 id="inside-title" class="sec">وفي داخله أيضًا.</h2>
-        <dl class="inside">
-          <div><dt>المرشدون</dt><dd>خمسة معلّمين جاهزين، <span lang="en">Ahmet</span> و<span lang="en">Lale</span> و<span lang="en">Deniz</span> و<span lang="en">Kerem</span> و<span lang="en">Selin</span>، أو أنشئ مرشدك: اسمه، وشخصيته، وطريقة تصحيحه لك، وصوته.</dd></div>
-          <div><dt>العربية أو الإنجليزية</dt><dd>الواجهة كاملة بأيّ من اللغتين، ومن اليمين إلى اليسار بالكامل في العربية. والشرح أيضًا بأيّهما شئت.</dd></div>
-          <div><dt>الأصوات</dt><dd>أصوات Mac المجانية جاهزة من البداية، أو أصوات ElevenLabs وGoogle بمفتاحك الخاص. وتحويل الكلام إلى نص يعمل على جهازك عبر whisper.</dd></div>
-          <div><dt>يعمل دون ذكاء اصطناعي</dt><dd>المراجعة والتمرين والمهام تبقى تعمل، وتُصحَّح الإجابات برمجيًا. وللتركية دورة مدمجة لا تحتاج إلى الذكاء الاصطناعي أصلًا.</dd></div>
-          <div><dt>دفتر عنك</dt><dd>ما يعرفه مرشدوك عنك في ثلاثة دفاتر: اليوميات، والخلاصات بعد كل جلسة، وملاحظات «عنّي» التي يمكنك تعديلها.</dd></div>
-          <div><dt>مراجعة أسبوعية</dt><dd>مرة في الأسبوع، نظرة إلى وتيرتك مقارنةً بهدفك، مع اقتراح للأسبوع القادم.</dd></div>
-          <div><dt>مصادر مجانية</dt><dd>جمل Tatoeba، ومداخل ويكاموس، وقوائم الكلمات الأكثر تكرارًا، ولا يُنزَّل شيء منها إلا حين تضغط «تثبيت».</dd></div>
-          <div><dt>بلا سلاسل أيام</dt><dd>التقدّم يعني ما أصبحت قادرًا على فعله، مثبتًا بالتمرين والمهام، لا عدد الأيام المتتالية التي فتحت فيها تطبيقًا.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- على جهازك -->
-    <section class="section local" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap split flip">
-        <figure class="phone">
-          <div class="shot"><img src="../assets/today-ar-phone.webp" width="360" height="844" loading="lazy" alt="صفحة «اليوم» على الهاتف: إيقاع الأسبوع وزرّ «ابدأ الجلسة» لخطة التركية."></div>
-          <figcaption class="caption">على هاتفك، من جهاز Mac.</figcaption>
-        </figure>
-        <div>
-          <h2 id="privacy-title" class="sec">يعيش على جهازك.</h2>
-          <ul class="facts spaced">
-            <li><b>قاعدة بيانات محلية</b>الخطط والبطاقات والملاحظات والتقدّم كلها محفوظة على جهاز Mac الخاص بك. لا حساب تحتاج إلى إنشائه.</li>
-            <li><b>لا يخرج شيء دون إذنك</b>كل ما يغادر جهازك هو طلبات الذكاء الاصطناعي التي تفعّلها، بمفتاح Anthropic API الخاص بك أو بـ Claude Code المثبّت لديك، وأي خدمة صوت تختارها.</li>
-            <li><b>صوتك</b>يمكن تحويل كلامك إلى نص على جهازك عبر whisper. لا يُسجَّل إلا ما تقوله، لا الصمت، ويُحذف التسجيل فورًا بعد ذلك.</li>
-            <li><b>على هاتفك أيضًا</b>افتحه على هاتفك كتطبيق ويب يقدّمه جهاز Mac عبر شبكة Tailscale الخاصة بك. اربط الهاتف بمسح رمز QR، ولا يُنشر شيء على الإنترنت.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- التنزيل -->
-    <section class="section download" id="download" aria-labelledby="download-title">
-      <div class="wrap download-grid">
-        <div>
-          <h2 id="download-title">مجاني، ويبقى على جهازك.</h2>
-          <div class="cta">
-            <a class="btn btn-primary" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
+          <h1 id="hero-title">تعلّم قليلًا،<br>كل يوم.</h1>
+          <div class="hero-cta">
+            <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">
               <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m-4.5-4.5L10 13l4.5-4.5M4 16.5h12"/></svg>
               نزّله لجهاز Mac
             </a>
-            <p class="cta-note"><strong>لأجهزة Mac بمعالج <span lang="en">Apple Silicon</span></strong><br><a href="https://github.com/mahmoudilyan/allemni">أو تصفّح الشيفرة المصدرية على GitHub</a></p>
+            <a class="btn" href="https://github.com/mahmoudilyan/allemni">الشيفرة المصدرية</a>
+            <span class="hero-note">مجاني · لمعالجات <span lang="en">Apple Silicon</span></span>
           </div>
         </div>
-        <div class="first-open" id="first-open">
-          <h3>فتحه أول مرة</h3>
-          <p>علّمني غير موقَّع بشهادة مطوّر من Apple حتى الآن، لذلك يطلب macOS تأكيدك قبل فتحه. تفعل هذا مرة واحدة فقط.</p>
-          <ol>
-            <li>افتح الملف الذي نزّلته، واسحب <span lang="en">Allemni</span> إلى مجلد التطبيقات.</li>
-            <li>في مجلد التطبيقات، انقر على <span lang="en">Allemni</span> مع الضغط على <kbd>Control</kbd>، واختر <span class="ui">فتح</span>، ثم <span class="ui">فتح</span> مرة أخرى.</li>
-            <li>ما زال محظورًا؟ افتح <span class="ui">إعدادات النظام ← الخصوصية والأمن</span>، ومرّر إلى الأسفل، واضغط <span class="ui">فتح على أي حال</span>.</li>
-          </ol>
+        <p class="hero-lede"><strong>تطبيق لأجهزة Mac لتعلّم اللغات وأي موضوع.</strong> يرتّب لك أيامك، ويعيد إليك الكلمات قبيل أن تنساها، ويمنحك معلّمًا تحادثه بصوتك. وكل شيء يبقى على جهازك.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="inside" aria-labelledby="inside-title">
+      <div class="rule"></div>
+      <h2 id="inside-title" class="kicker">في داخل التطبيق</h2>
+      <div class="bento" style="margin-block-start: 1.5rem">
+        <article class="card reveal">
+          <div class="card-top"><h3>الخطط</h3><span class="tag">مستويات · مواضيع</span></div>
+          <p class="card-desc">التركية أو الإنجليزية أو العربية أو الألمانية أو الإسبانية أو الفرنسية من A1 إلى C2، أو أي موضوع من الأساسيات إلى الإتقان.</p>
+          <div class="card-art">
+            <ol class="ladder" aria-label="المستويات من A1 إلى C2، وأنت الآن في A2" lang="en">
+              <li class="done" style="--h:34">A1</li>
+              <li class="here" style="--h:48" aria-current="step">A2</li>
+              <li style="--h:62">B1</li>
+              <li style="--h:74">B2</li>
+              <li style="--h:86">C1</li>
+              <li style="--h:100">C2</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><h3>المحادثة</h3><span class="tag">مرشدك</span></div>
+          <p class="card-desc">معلّم له اسم وصوت. تكلّم، ثم توقّف، فيأتيك الرد مسموعًا.</p>
+          <div class="card-art talk" aria-hidden="true">
+            <p class="bubble guru" lang="tr" dir="ltr">Merhaba! Ne içmek istersiniz?</p>
+            <p class="bubble me" lang="tr" dir="ltr">Bir çay, lütfen.</p>
+            <p class="bubble guru" lang="tr" dir="ltr">Tabii. Şekerli mi, şekersiz mi?</p>
+            <div class="mic"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></span>يُصغي…</div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><h3>المراجعة</h3><span class="tag" lang="en">FSRS</span></div>
+          <p class="card-desc">كل كلمة تحتاجها تصبح بطاقة، تعود إليك حين توشك على نسيانها.</p>
+          <div class="card-art" aria-hidden="true">
+            <div class="ui">
+              <p class="ui-label">البطاقة 4 من 22</p>
+              <p class="ui-big" lang="tr">Buyurun</p>
+              <p>تفضّل · تفضّلي</p>
+              <div class="grades"><span>مجددًا</span><span>صعبة</span><span class="pick">جيدة</span><span>سهلة</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-night reveal">
+          <div class="card-top"><h3>استراحات صامتة</h3><span class="tag">اختيارية</span></div>
+          <p class="card-desc">اثنتا عشرة ثانية، بعينين مغمضتين، بين الخطوات.</p>
+          <div class="card-art"><div class="orb" aria-hidden="true"><span class="orb-count">12</span></div></div>
+        </article>
+
+        <article class="card card-line wide reveal">
+          <div class="card-top"><h3>المكتبة</h3><span class="tag">موادك</span></div>
+          <p class="card-desc">ملفات PDF وملفات الترجمة وصفحات الويب وقنوات يوتيوب. بحث واحد يجمعها كلها، ومرشدك يبني التمارين مما يجده.</p>
+          <div class="card-art" aria-hidden="true">
+            <div class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="5.5"/><path d="m13.5 13.5 3.5 3.5"/></svg><span lang="tr">çay</span></div>
+            <ul class="hits">
+              <li><span class="src">PDF</span><span lang="tr" dir="ltr"><b>Kafede</b> — Bir <mark>çay</mark> alabilir miyim?</span><span>ص 12</span></li>
+              <li><span class="src">YT</span><span lang="tr" dir="ltr"><b>Sokak röportajı</b> — Sabah <mark>çay</mark>ı olmadan olmaz.</span><span>0:42</span></li>
+              <li><span class="src">TAT</span><span lang="tr" dir="ltr"><b>Tatoeba</b> — <mark>Çay</mark> soğuk.</span><span lang="en">CC BY</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="tour" aria-labelledby="tour-title">
+      <div class="rule"></div>
+      <p class="kicker">التطبيق</p>
+      <div class="sec-head">
+        <h2 id="tour-title">مكان واحد تبدأ منه كل صباح.</h2>
+        <p>صفحة «اليوم» تعرض إيقاع أسبوعك وبطاقة لكل خطة. اضغط «ابدأ»، وسيدير علّمني الجلسة.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="الشاشات">
+        <button class="tab" role="tab" id="tab-today" aria-controls="p-today" aria-selected="true">اليوم</button>
+        <button class="tab" role="tab" id="tab-lesson" aria-controls="p-lesson" aria-selected="false" tabindex="-1">الدرس والمحادثة</button>
+        <button class="tab" role="tab" id="tab-review" aria-controls="p-review" aria-selected="false" tabindex="-1">المراجعة</button>
+        <button class="tab" role="tab" id="tab-library" aria-controls="p-library" aria-selected="false" tabindex="-1">المكتبة</button>
+        <button class="tab" role="tab" id="tab-watch" aria-controls="p-watch" aria-selected="false" tabindex="-1">المشاهدة</button>
+      </div>
+      <div class="window reveal">
+        <div class="window-in">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="panel" role="tabpanel" id="p-today" aria-labelledby="tab-today">
+            <img src="../assets/today-ar.webp" width="996" height="800" alt="صفحة «اليوم»: إيقاع الأسبوع لثلاث خطط، وبطاقة جلسة اليوم للتركية مع Ahmet، وزرّ ابدأ الجلسة.">
+          </div>
+          <div class="panel panel-phone" role="tabpanel" id="p-lesson" aria-labelledby="tab-lesson" hidden>
+            <img src="../assets/lesson-ar-phone.webp" width="360" height="844" loading="lazy" alt="موضوع جديد بالتركية مع ثلاثة أمثلة، لكل منها زرّ تشغيل.">
+            <img src="../assets/talk-ar.webp" width="360" height="844" loading="lazy" alt="محادثة دون استخدام اليدين: المرشد يتكلّم، وشريط الميكروفون يقول إنه يُصغي.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-review" aria-labelledby="tab-review" hidden>
+            <img src="../assets/review-ar.webp" width="816" height="556" loading="lazy" alt="بداية الجلسة: مفتاح الاستراحات الصامتة فوق الخطوة الأولى، المراجعة، البطاقة 1 من 22.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-library" aria-labelledby="tab-library" hidden>
+            <img src="../assets/library-ar.webp" width="996" height="800" loading="lazy" alt="المكتبة: ملف ملاحظات، وقناة يوتيوب، وTatoeba، وصندوق بحث.">
+          </div>
+          <div class="panel" role="tabpanel" id="p-watch" aria-labelledby="tab-watch" hidden>
+            <img src="../assets/watch-ar.webp" width="996" height="800" loading="lazy" alt="المشاهدة: مقاطع تركية قصيرة، لكل منها موضوعها ومستواها وزرّ «انطقها».">
+          </div>
+        </div>
+      </div>
+      <p class="tour-cap"><span><b>العربية أو الإنجليزية.</b> التطبيق كاملًا، ومن اليمين إلى اليسار بالكامل في العربية.</span></p>
+    </section>
+
+    <section class="wrap section" id="session" aria-labelledby="session-title">
+      <div class="rule"></div>
+      <p class="kicker">الجلسة اليومية</p>
+      <div class="sec-head">
+        <h2 id="session-title">خمس خطوات، ثم تنتهي.</h2>
+        <p>أنت تحدّد عدد الدقائق في اليوم، والخطوات تتّسع لها. وكل خطأ يصبح بطاقة.</p>
+        <a class="link-arrow" href="#science">لماذا تنفع؟</a>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>مراجعة</h3><p>البطاقات المستحقّة، بالترتيب الذي يحدّده <span lang="en">FSRS</span>. استمع، ثم انطقها.</p></li>
+        <li class="reveal"><h3>شيء جديد</h3><p>الموضوع التالي في خطتك، مع أمثلة تُقرأ بصوت عالٍ ومقاطع لمتحدّثين أصليين.</p></li>
+        <li class="reveal"><h3>تمرين</h3><p>تمارين تستهدف نقاط ضعفك وأخطاءك الأخيرة.</p></li>
+        <li class="reveal"><h3>محادثة</h3><p>لعب أدوار بالصوت مع مرشدك، على قدر مستواك، دون استخدام اليدين.</p></li>
+        <li class="reveal"><h3>مهمة حقيقية</h3><p>شيء صغير تفعله في الحياة الحقيقية، كأن تطلب كوب شاي. ثم أخبر مرشدك بما جرى.</p></li>
+      </ol>
+      <p class="steps-note">بين الخطوات استراحات صامتة اختيارية.</p>
+    </section>
+
+    <section class="wrap section" id="science" aria-labelledby="science-title">
+      <div class="rule"></div>
+      <p class="kicker">الاستراحات الصامتة</p>
+      <div class="sec-head">
+        <h2 id="science-title">أغمض عينيك، وواصل التعلّم.</h2>
+        <p>في الاستراحات القصيرة الهادئة، يعيد الدماغ تشغيل ما تدرّبت عليه للتو. والرسائل أو الفيديو تشغل الدوائر نفسها، لذلك يجب أن تبقى الاستراحة فارغة.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="orb" aria-hidden="true"><span class="orb-count">12</span></div>
+        <div>
+          <ul class="facts-list">
+            <li><b lang="en" dir="ltr">~20×</b><span>أسرع من الزمن الحقيقي: هكذا أعادت أدمغة المشاركين تشغيل مهارة تدرّبوا عليها للتو، خلال استراحات من 10 ثوانٍ.</span></li>
+            <li><b>3 د</b><span>من التدرّب، ثم تحين الاستراحة عند الخطوة التالية.</span></li>
+            <li><b>12 ث</b><span>من شاشة فارغة. نغمة هادئة تنبّهك للعودة، و<kbd>Esc</kbd> يتخطّاها.</span></li>
+            <li><b>معطّلة</b><span>افتراضيًا. فعّلها فوق الخطوة الأولى من الجلسة.</span></li>
+          </ul>
+          <p class="cite">استخدمت الدراسات مهارة كتابة على لوحة المفاتيح؛ أما نفعها للكلمات والقواعد فتخمين معقول، لا نتيجة مثبتة. <span lang="en" dir="ltr">Buch ER et al. <i>Cell Reports</i> 35(10), 109193 (2021). <a href="https://doi.org/10.1016/j.celrep.2021.109193">doi:10.1016/j.celrep.2021.109193</a></span></p>
         </div>
       </div>
     </section>
 
-    <!-- أسئلة -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
-      <div class="wrap">
-        <h2 id="faq-title" class="sec">أسئلة.</h2>
+    <section class="wrap section" id="ai" aria-labelledby="ai-title">
+      <div class="rule"></div>
+      <p class="kicker">الذكاء الاصطناعي على طريقتك</p>
+      <div class="sec-head">
+        <h2 id="ai-title">استخدم ذكاءك الاصطناعي، أو لا شيء.</h2>
+        <p>علّمني لا يطلب منك تسجيل الدخول إلى أي شيء. اختر في الإعدادات كيف يفكّر مرشدك.</p>
+      </div>
+      <div class="choice">
+        <div class="card reveal">
+          <h3>ثلاث طرق</h3>
+          <ul class="choice-list" role="tablist" aria-label="أوضاع الذكاء الاصطناعي" aria-orientation="vertical">
+            <li><button role="tab" id="tab-cc" aria-controls="p-cc" aria-selected="true"><b><span lang="en">Claude Code</span> الخاص بك</b><span>يستخدم <code>claude</code> الذي ثبّتّه وسجّلت الدخول إليه بنفسك.</span></button></li>
+            <li><button role="tab" id="tab-key" aria-controls="p-key" aria-selected="false" tabindex="-1"><b>مفتاح API الخاص بك</b><span>تحاسبك Anthropic مباشرة. وميزانية يومية توقفه عند دولار واحد ما لم تغيّرها.</span></button></li>
+            <li><button role="tab" id="tab-off" aria-controls="p-off" aria-selected="false" tabindex="-1"><b>دون ذكاء اصطناعي</b><span>المراجعة والتمرين والمهام تبقى تعمل، وتُصحَّح برمجيًا. وللتركية دورة مدمجة.</span></button></li>
+          </ul>
+        </div>
+        <div class="card card-line reveal">
+          <div class="settings" role="tabpanel" id="p-cc" aria-labelledby="tab-cc">
+            <p class="ui-label">الإعدادات ← الذكاء الاصطناعي للمرشدين</p>
+            <div class="field"><span>الوضع</span><span class="chip on" lang="en">Claude Code</span></div>
+            <div class="field"><span>المسار</span><code dir="ltr">/usr/local/bin/claude</code></div>
+            <div class="field"><span>الحالة</span><span class="dot-ok">مسجّل الدخول</span></div>
+            <p class="card-desc">يشغّله علّمني وفق شروط Anthropic، ولا يرى بيانات دخولك إلى Claude أبدًا.</p>
+          </div>
+          <div class="settings" role="tabpanel" id="p-key" aria-labelledby="tab-key" hidden>
+            <p class="ui-label">الإعدادات ← الذكاء الاصطناعي للمرشدين</p>
+            <div class="field"><span>الوضع</span><span class="chip on">مفتاح API</span></div>
+            <div class="field"><span>المفتاح</span><code dir="ltr">sk-ant-•••• •••• 3f9c</code></div>
+            <div class="field"><span>الميزانية اليومية</span><code dir="ltr">$1.00</code></div>
+            <p class="card-desc">يبقى المفتاح في سلسلة مفاتيح جهازك.</p>
+          </div>
+          <div class="settings" role="tabpanel" id="p-off" aria-labelledby="tab-off" hidden>
+            <p class="ui-label">الإعدادات ← الذكاء الاصطناعي للمرشدين</p>
+            <div class="field"><span>الوضع</span><span class="chip on">معطّل</span></div>
+            <div class="field"><span>دورة التركية</span><span class="dot-ok">مدمجة</span></div>
+            <div class="field"><span>الإجابات</span><span>تُصحَّح على جهازك</span></div>
+            <p class="card-desc">لا يذهب شيء إلى أي خدمة ذكاء اصطناعي.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="private" aria-labelledby="private-title">
+      <div class="rule"></div>
+      <p class="kicker">الخصوصية أولًا</p>
+      <div class="sec-head">
+        <h2 id="private-title">يعيش على جهازك.</h2>
+        <p>لا حساب تنشئه، ولا يخرج شيء ما لم تفعّله.</p>
+      </div>
+      <div class="trio">
+        <article class="reveal">
+          <div class="tile t1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg></div>
+          <h3>قاعدة بيانات محلية</h3>
+          <p>الخطط والبطاقات والملاحظات والتقدّم كلها محفوظة على جهاز Mac الخاص بك.</p>
+        </article>
+        <article class="reveal">
+          <div class="tile t2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></div>
+          <h3>صوتك</h3>
+          <p>يمكن تحويل كلامك إلى نص على جهازك عبر whisper. لا يُسجَّل إلا ما تقوله، ويُحذف فورًا بعد ذلك.</p>
+        </article>
+        <article class="reveal">
+          <div class="tile t3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+          <h3>على هاتفك أيضًا</h3>
+          <p>يقدّمه جهاز Mac عبر شبكة Tailscale الخاصة بك. اربط الهاتف بمسح رمز QR.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="price" aria-labelledby="price-title">
+      <div class="rule"></div>
+      <p class="kicker">السعر</p>
+      <div class="sec-head">
+        <h2 id="price-title">مجاني، ومفتوح المصدر.</h2>
+        <p>الشيفرة بترخيص <span lang="en">GNU AGPL v3</span>: اقرأها، وعدّلها، وشاركها.</p>
+        <a class="link-arrow" href="https://github.com/mahmoudilyan/allemni">الشيفرة على GitHub</a>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <div class="plan-name">علّمني لأجهزة Mac</div>
+          <p class="price" dir="ltr" style="text-align:end">$0 <small>دائمًا</small></p>
+          <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg" style="justify-content:center">نزّله لجهاز Mac</a>
+          <ul class="ticks">
+            <li>كل ميزة في هذه الصفحة</li>
+            <li>بلا إعلانات ولا حساب ولا سلاسل أيام</li>
+            <li>يخبرك حين يصدر إصدار جديد</li>
+            <li>تكلفة الذكاء الاصطناعي، إن وُجدت، على حسابك في Anthropic</li>
+          </ul>
+        </article>
+        <article class="plan later reveal">
+          <div class="plan-name">علّمني السحابي <span class="badge">مخطَّط له</span></div>
+          <p class="price" style="color:var(--ink-3)">لاحقًا</p>
+          <p class="card-desc" style="margin:0">أفكار نعمل نحوها. لم تُبنَ بعد، وسيبقى تطبيق Mac مجانيًا من دونها.</p>
+          <ul class="ticks">
+            <li>ملفات تعلّم عامة، لمن يريد</li>
+            <li>تعلّم في العلن، مع الآخرين</li>
+            <li>مزامنة بين أجهزتك</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="rule"></div>
+      <div class="faq">
+        <div><p class="kicker">أسئلة</p><h2 id="faq-title" style="font-size:var(--text-h2);margin-block-start:1.5rem">من المفيد أن تعرف.</h2></div>
         <div class="faq-list">
-          <details>
-            <summary>هل هو مجاني فعلًا؟</summary>
+          <details id="first-open">
+            <summary>لماذا يحذّرني macOS عند فتحه؟</summary>
             <div class="answer">
-              <p>نعم. بلا سعر ولا إعلانات ولا حساب. الشيفرة المصدرية متاحة على GitHub بترخيص <span lang="en">PolyForm Noncommercial 1.0.0</span>: مجاني للاستخدام الشخصي غير التجاري.</p>
-              <p>إذا فعّلت الذكاء الاصطناعي بمفتاح Anthropic API الخاص بك، فإن Anthropic تحاسبك على تلك الطلبات. ويتوقّف علّمني عند ميزانية يومية تحدّدها أنت، وهي دولار واحد ما لم تغيّرها.</p>
+              <p>علّمني غير موقَّع بشهادة مطوّر من Apple حتى الآن. تفعل هذا مرة واحدة فقط:</p>
+              <ol>
+                <li>افتح الملف الذي نزّلته، واسحب <span lang="en">Allemni</span> إلى مجلد التطبيقات.</li>
+                <li>افتح التطبيق. حين يحذّرك macOS، افتح إعدادات النظام ← الخصوصية والأمن.</li>
+                <li>مرّر إلى الأسفل، واضغط «فتح على أي حال».</li>
+              </ol>
             </div>
           </details>
           <details>
-            <summary>هل أحتاج إلى الذكاء الاصطناعي أو إلى مفتاح API؟</summary>
-            <div class="answer">
-              <p>لا. دون الذكاء الاصطناعي تبقى المراجعة والتمرين والمهام تعمل، وللتركية دورة مدمجة. أما الذكاء الاصطناعي فيضيف المرشد الذي تحادثه، وخططًا مكتوبة لأي لغة أو موضوع، وتقييمًا لإجاباتك المكتوبة بكلماتك أنت.</p>
-              <p>لتفعيله، افتح الإعدادات ← الذكاء الاصطناعي للمرشدين، والصق مفتاح Anthropic API، أو دع علّمني يستخدم Claude Code الذي ثبّتّه وسجّلت الدخول إليه بنفسك.</p>
-            </div>
+            <summary>هل هو مجاني فعلًا؟</summary>
+            <div class="answer"><p>نعم. بلا سعر ولا إعلانات ولا حساب. والشيفرة المصدرية على GitHub بترخيص <span lang="en">GNU AGPL v3</span>. وإن استخدمت مفتاح Anthropic API الخاص بك، فإن Anthropic تحاسبك على تلك الطلبات، ويتوقّف علّمني عند ميزانية يومية تحدّدها.</p></div>
+          </details>
+          <details>
+            <summary>هل يمكنني البناء عليه؟</summary>
+            <div class="answer"><p>نعم. ترخيص AGPL يسمح لك بتعديله ومشاركته، حتى تجاريًا، بشرط أن يبقى ما تشاركه، أو تشغّله للآخرين عبر الشبكة، بالترخيص نفسه مع شيفرته المصدرية. ونرجو أن تمنح نسختك المعدّلة اسمًا وأيقونة خاصّين بها؛ فاسم علّمني وشعاره ليسا جزءًا من الترخيص.</p></div>
           </details>
           <details>
             <summary>ما اللغات التي يمكنني تعلّمها؟</summary>
-            <div class="answer">
-              <p>التركية والإنجليزية والعربية والألمانية والإسبانية والفرنسية، أو أي موضوع آخر في خطة خاصة به. والتركية هي الأكمل حاليًا: دورة مدمجة، ومقاطع حقيقية، وجمل أمثلة من متحدّثين أصليين.</p>
-            </div>
+            <div class="answer"><p>التركية والإنجليزية والعربية والألمانية والإسبانية والفرنسية، أو أي موضوع آخر في خطة خاصة به. والتركية هي الأكمل حاليًا: دورة مدمجة، ومقاطع حقيقية، وجمل أمثلة من متحدّثين أصليين.</p></div>
           </details>
           <details>
             <summary>على أي أجهزة Mac يعمل؟</summary>
-            <div class="answer">
-              <p>أجهزة Mac بمعالج <span lang="en">Apple Silicon</span>. لا توجد نسخة لمعالجات Intel أو لويندوز أو لينكس حتى الآن.</p>
-            </div>
-          </details>
-          <details>
-            <summary>هل يمكنني استخدامه على هاتفي؟</summary>
-            <div class="answer">
-              <p>نعم، عبر جهاز Mac. ثبّت Tailscale على الجهازين، وفعّل الوصول من الهاتف في الإعدادات ← الهاتف، ثم اربط الهاتف بمسح رمز QR، وأضف الصفحة إلى شاشتك الرئيسية. يجب أن يبقى جهاز Mac مستيقظًا وعلّمني مفتوحًا.</p>
-            </div>
+            <div class="answer"><p>أجهزة Mac بمعالج <span lang="en">Apple Silicon</span>. لا توجد نسخة لمعالجات Intel أو لويندوز أو لينكس حتى الآن.</p></div>
           </details>
           <details>
             <summary>هل يستمع الميكروفون طوال الوقت؟</summary>
-            <div class="answer">
-              <p>لا. يستمع فقط في خطوة المحادثة أو التمرين، ولا يُسجَّل إلا ما تقوله. ويُغلق حين تغادر الشاشة، أو توقفه مؤقتًا، أو تُنهيه، أو تُخفي النافذة. ويمكنك دائمًا أن تكتب بدل أن تتكلّم.</p>
-            </div>
+            <div class="answer"><p>لا. يستمع فقط في خطوة المحادثة أو التمرين، ولا يُسجَّل إلا ما تقوله. ويُغلق حين تغادر الشاشة، أو توقفه مؤقتًا، أو تُنهيه، أو تُخفي النافذة. ويمكنك دائمًا أن تكتب بدل أن تتكلّم.</p></div>
           </details>
-          <details>
-            <summary>لماذا يحذّرني macOS عند فتحه؟</summary>
-            <div class="answer">
-              <p>لأن التطبيق غير موقَّع بشهادة مطوّر من Apple حتى الآن. <a href="#first-open">إليك طريقة فتحه</a>، وتحتاج إلى ذلك مرة واحدة فقط.</p>
-            </div>
-          </details>
-          <details>
-            <summary>ألم يكن اسمه <span lang="en">Teach-Me</span>؟</summary>
-            <div class="answer">
-              <p>بلى. التطبيق نفسه باسم جديد: علّمني. وقد ترى الاسم القديم في بعض الصور.</p>
-            </div>
-          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="closing-title">
+      <div class="closing reveal">
+        <h2 id="closing-title">ماذا تريد أن تتعلّم؟</h2>
+        <div class="prompt" aria-hidden="true" data-goals='["التركية قبل رحلتي في أيار","العربية لأحادث جدّي وجدّتي","هندسة الخوادم بلغة Go","الإسبانية، مستوى B1 بحلول الصيف","الألمانية لعملي الجديد"]'>
+          <p class="prompt-text"><span class="typed">التركية قبل رحلتي في أيار</span><span class="caret"></span></p>
+          <div class="prompt-bar"><span>خطة جديدة · 20 دقيقة يوميًا</span><span class="send"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span></div>
+        </div>
+        <div class="closing-cta">
+          <a class="btn btn-dark" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">نزّله لجهاز Mac</a>
+          <a class="btn" href="https://github.com/mahmoudilyan/allemni">الشيفرة المصدرية</a>
+        </div>
+        <div class="closing-links">
+          <a href="#first-open">فتحه أول مرة</a>
+          <a href="https://github.com/mahmoudilyan/allemni/releases">كل الإصدارات ↗</a>
+          <a href="../" hreflang="en" lang="en">In English</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot-band">
-        <div>
-          <span class="brand-name">علّمني</span>
-          <p class="foot-tag">واسمه بالحروف اللاتينية: <span lang="en">Allemni</span>.</p>
+  <footer class="wrap foot">
+    <div class="foot-strip">
+      <span><b>تبني على علّمني؟</b> الشيفرة والتوثيق ومتابعة المشكلات على GitHub.</span>
+      <nav aria-label="المطوّرون"><a class="link-arrow" href="https://github.com/mahmoudilyan/allemni">GitHub</a><a class="link-arrow" href="https://github.com/mahmoudilyan/allemni/blob/main/CONTRIBUTING.md">ساهم</a></nav>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="./"><img src="../favicon.svg" alt="" width="26" height="26">علّمني</a>
+        <p>تطبيق مجاني لأجهزة Mac للتعلّم، قليلًا كل يوم. واسمه بالحروف اللاتينية: <span lang="en">Allemni</span>.</p>
+        <div class="row">
+          <a class="btn btn-dark btn-sm" href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">تنزيل</a>
+          <a class="btn btn-sm" href="../" hreflang="en" lang="en">English</a>
         </div>
-        <ul class="foot-links">
-          <li><a href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">نزّله لجهاز Mac</a></li>
-          <li><a href="https://github.com/mahmoudilyan/allemni">GitHub</a></li>
-          <li><a href="https://polyformproject.org/licenses/noncommercial/1.0.0/">الترخيص</a></li>
-          <li><a href="../" hreflang="en" lang="en">English</a></li>
-        </ul>
       </div>
-      <div class="foot-legal">
-        <span>مجاني للاستخدام الشخصي غير التجاري — <span lang="en">PolyForm Noncommercial 1.0.0</span></span>
-        <span lang="en" dir="ltr">© 2026 Mahmoud Ilyan</span>
+      <div class="foot-cols">
+        <div><h3>التطبيق</h3><ul><li><a href="#inside">في داخله</a></li><li><a href="#session">الجلسات</a></li><li><a href="#science">الاستراحات الصامتة</a></li><li><a href="#ai">الذكاء الاصطناعي</a></li><li><a href="#private">الخصوصية</a></li></ul></div>
+        <div><h3>احصل عليه</h3><ul><li><a href="https://github.com/mahmoudilyan/allemni/releases/latest/download/Allemni-arm64.dmg">نزّله لجهاز Mac</a></li><li><a href="https://github.com/mahmoudilyan/allemni/releases">الإصدارات</a></li><li><a href="#first-open">فتحه أول مرة</a></li><li><a href="#faq">أسئلة</a></li></ul></div>
+        <div><h3>المشروع</h3><ul><li><a href="https://github.com/mahmoudilyan/allemni">الشيفرة المصدرية</a></li><li><a href="https://github.com/mahmoudilyan/allemni/blob/main/LICENSE">الترخيص (<span lang="en">AGPL-3.0</span>)</a></li><li><a href="https://github.com/mahmoudilyan/allemni/blob/main/TRADEMARK.md">الاسم والشعار</a></li><li><a href="https://github.com/mahmoudilyan/allemni/issues">أبلغ عن مشكلة</a></li></ul></div>
       </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span lang="en">Mahmoud Ilyan</span> · <span lang="en">GNU AGPL v3</span> أو أحدث</span>
+      <span>صُنع للمتعلّمين، بالعربية والإنجليزية.</span>
     </div>
   </footer>
 </body>

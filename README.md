@@ -42,8 +42,8 @@ More in [docs/RUN.md](docs/RUN.md).
 
 ## License
 
-Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may use, study and modify Allemni for personal and other noncommercial purposes. **Commercial use, including selling it or offering it as a service, is not permitted** without written permission from the author.
+[GNU AGPL v3](LICENSE) or later. You may use, study, share and change Allemni, including commercially, as long as anything you distribute, or run for others over a network, stays under the same license with its source. See [NOTICE.md](NOTICE.md) for the copyright notice and an extra permission for Anthropic's Claude Agent SDK. Version 1.0.0 was released under PolyForm Noncommercial 1.0.0 and keeps that license.
 
-Parts are adapted from third-party work; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The Allemni name and logo are not covered by the license; see [TRADEMARK.md](TRADEMARK.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Parts are adapted from third-party work; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 © 2026 Mahmoud Ilyan
