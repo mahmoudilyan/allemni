@@ -31,4 +31,6 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # The phone specs drive a real browser against the phone web app.
+      - run: pnpm --filter @allemni/desktop exec playwright install chromium
       - run: pnpm e2e
