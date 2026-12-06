@@ -16,4 +16,13 @@ export default tseslint.config(
       'allemni/no-arbitrary-design-values': 'error',
     },
   },
+  {
+    // The website's one script runs in the browser.
+    files: ['site/**/*.js'],
+    languageOptions: {
+      globals: Object.fromEntries(
+        ['window', 'document', 'matchMedia', 'addEventListener', 'scrollY', 'IntersectionObserver', 'getComputedStyle', 'setTimeout', 'setInterval'].map((g) => [g, 'readonly']),
+      ),
+    },
+  },
 )
