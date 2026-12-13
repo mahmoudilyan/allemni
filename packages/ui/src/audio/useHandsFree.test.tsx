@@ -38,8 +38,14 @@ afterEach(() => {
   vi.mocked(listen).mockReset()
 })
 
-function Harness(p: { onUtterance(text: string): Promise<HandsFreeReply | null>; speakReplies?: boolean }) {
-  const handsFree = useHandsFree({ lang: 'tr', endSilenceMs: 1500, speakReplies: p.speakReplies ?? true, onUtterance: p.onUtterance })
+function Harness(p: { onUtterance(text: string): Promise<HandsFreeReply | null>; speakReplies?: boolean; bargeIn?: boolean }) {
+  const handsFree = useHandsFree({
+    lang: 'tr',
+    endSilenceMs: 1500,
+    speakReplies: p.speakReplies ?? true,
+    bargeIn: p.bargeIn,
+    onUtterance: p.onUtterance,
+  })
   const audio = useAudio()
   return (
     <>
@@ -56,7 +62,12 @@ function Harness(p: { onUtterance(text: string): Promise<HandsFreeReply | null>;
 }
 
 function run(
-  opts: { transcribe?: () => Promise<TranscribeDTO>; onUtterance?(text: string): Promise<HandsFreeReply | null>; speakReplies?: boolean } = {},
+  opts: {
+    transcribe?: () => Promise<TranscribeDTO>
+    onUtterance?(text: string): Promise<HandsFreeReply | null>
+    speakReplies?: boolean
+    bargeIn?: boolean
+  } = {},
 ) {
   const onUtterance = vi.fn(opts.onUtterance ?? (async () => ({ text: 'Tabii, hemen geliyor.', last: false })))
   const api = createFakeApi({
@@ -64,7 +75,7 @@ function run(
     speak: async ({ text }) => ({ url: `allemni-audio://clip/${encodeURIComponent(text)}.m4a` }),
     transcribe: opts.transcribe ?? (async () => ({ text: 'Bir çay lütfen' })),
   })
-  const rendered = renderApp({ api, screens: { today: () => <Harness onUtterance={onUtterance} speakReplies={opts.speakReplies} /> } })
+  const rendered = renderApp({ api, screens: { today: () => <Harness onUtterance={onUtterance} speakReplies={opts.speakReplies} bargeIn={opts.bargeIn} /> } })
   return { ...rendered, onUtterance }
 }
 
@@ -233,5 +244,74 @@ describe('useHandsFree', () => {
     await startListening(user)
     unmount()
     expect(mics[0]?.options.signal.aborted).toBe(true)
+  })
+
+  describe('barge-in', () => {
+    // Says the opening with the mic open over it, then returns the listen opened over the reply.
+    async function speaking(user: ReturnType<typeof run>['user']) {
+      await screen.findByRole('button', { name: 'start' })
+      await act(async () => {})
+      await user.click(screen.getByRole('button', { name: 'start' }))
+      await waitFor(() => expect(mics).toHaveLength(1))
+      expect(state()).toHaveTextContent('speaking')
+      const over = mics[0]
+      if (!over) throw new Error('no mic over the reply')
+      return over
+    }
+
+    test('the mic listens over the reply with a stricter detector', async () => {
+      const { user } = run({ bargeIn: true })
+      const over = await speaking(user)
+      expect(over.options.vad).toEqual({ startDb: 20, startMs: 300 })
+      expect(over.options.signal.aborted).toBe(false)
+    })
+
+    test('speaking over the reply silences it at once and the words are the next turn', async () => {
+      const { api, user, onUtterance } = run({ bargeIn: true })
+      const over = await speaking(user)
+      await waitFor(() => expect(played).toHaveLength(1))
+      const pauses = vi.mocked(HTMLMediaElement.prototype.pause).mock.calls.length
+
+      act(() => over.options.onStart?.())
+      expect(state()).toHaveTextContent('hearing')
+      expect(vi.mocked(HTMLMediaElement.prototype.pause).mock.calls.length).toBeGreaterThan(pauses)
+
+      await act(async () => over.hear(WAV))
+      await waitFor(() => expect(onUtterance).toHaveBeenCalledWith('Bir çay lütfen'))
+      expect(api.calls.transcribe).toEqual([{ audio: WAV, lang: 'tr' }])
+    })
+
+    test('a reply that ends with no one cutting in closes that mic and opens the ordinary one', async () => {
+      const { user } = run({ bargeIn: true })
+      const over = await speaking(user)
+      await waitFor(() => expect(played).toHaveLength(1))
+      finishPlaying()
+      await waitFor(() => expect(over.options.signal.aborted).toBe(true))
+      await waitFor(() => expect(mics).toHaveLength(2))
+      expect(mics[1]?.options.vad).toBeUndefined()
+      expect(state()).toHaveTextContent('listening')
+    })
+
+    test('stop during the reply closes the mic over it', async () => {
+      const { user } = run({ bargeIn: true })
+      const over = await speaking(user)
+      await user.click(screen.getByRole('button', { name: 'stop' }))
+      expect(state()).toHaveTextContent('off')
+      expect(over.options.signal.aborted).toBe(true)
+    })
+
+    test('the closing line is said whole, with no mic over it', async () => {
+      const { user } = run({ bargeIn: true, onUtterance: async () => ({ text: 'Görüşürüz!', last: true }) })
+      const over = await speaking(user)
+      await waitFor(() => expect(played).toHaveLength(1))
+      finishPlaying()
+      await waitFor(() => expect(mics).toHaveLength(2))
+      await act(async () => mics[1]?.hear(WAV))
+      await waitFor(() => expect(played).toHaveLength(2))
+      expect(mics).toHaveLength(2)
+      finishPlaying()
+      await waitFor(() => expect(state()).toHaveTextContent('off'))
+      expect(over.options.signal.aborted).toBe(true)
+    })
   })
 })

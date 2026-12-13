@@ -1,4 +1,4 @@
-import { createVad, VAD_FRAME_MS, type Vad, type VadFrame } from './vad'
+import { createVad, VAD_FRAME_MS, type Vad, type VadFrame, type VadOptions } from './vad'
 
 // Runs in the AudioWorkletGlobalScope, whose globals the DOM lib doesn't declare.
 declare class AudioWorkletProcessor {
@@ -25,8 +25,8 @@ class VadCapture extends AudioWorkletProcessor {
 
   constructor(options: AudioWorkletNodeOptions) {
     super()
-    const { endSilenceMs } = options.processorOptions as { endSilenceMs: number }
-    this.vad = createVad({ endSilenceMs })
+    const { endSilenceMs, startDb, startMs } = options.processorOptions as Pick<VadOptions, 'endSilenceMs' | 'startDb' | 'startMs'>
+    this.vad = createVad({ endSilenceMs, startDb, startMs })
   }
 
   process(inputs: Float32Array[][]): boolean {

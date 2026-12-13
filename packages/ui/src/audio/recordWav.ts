@@ -1,4 +1,4 @@
-import { VAD_FRAME_MS, VAD_START_MS, type VadFrame } from './vad'
+import { VAD_FRAME_MS, VAD_START_MS, type VadFrame, type VadOptions } from './vad'
 
 /** whisper.cpp reads 16 kHz mono PCM16; resampling here keeps ffmpeg out of main. */
 export const STT_SAMPLE_RATE = 16_000
@@ -43,19 +43,21 @@ export type ListenOptions = {
   maxSeconds?: number
   /** Called once when the VAD hears speech begin. */
   onStart?(): void
+  /** A stricter detector, for listening over the app's own voice. */
+  vad?: Pick<VadOptions, 'startDb' | 'startMs'>
   signal: AbortSignal
 }
 
 const PRE_ROLL_MS = 200
-// The VAD confirms speech VAD_START_MS after its onset, so the ring holds those frames plus the pre-roll before them.
-const RING_FRAMES = (VAD_START_MS + PRE_ROLL_MS) / VAD_FRAME_MS
 
 /**
  * Hands-free: opens the microphone and resolves with the WAV of the first utterance the VAD hears, or null when
  * aborted before it ends. Until speech starts only the ring of recent frames is kept, so silence is never recorded.
  */
-export async function listen({ endSilenceMs, maxSeconds = 30, onStart, signal }: ListenOptions): Promise<Uint8Array<ArrayBuffer> | null> {
+export async function listen({ endSilenceMs, maxSeconds = 30, onStart, vad, signal }: ListenOptions): Promise<Uint8Array<ArrayBuffer> | null> {
   if (signal.aborted) return null
+  // The VAD confirms speech startMs after its onset, so the ring holds those frames plus the pre-roll before them.
+  const ringFrames = Math.ceil(((vad?.startMs ?? VAD_START_MS) + PRE_ROLL_MS) / VAD_FRAME_MS)
   let settle!: (wav: Uint8Array<ArrayBuffer> | null) => void
   const settled = new Promise<Uint8Array<ArrayBuffer> | null>((resolve) => (settle = resolve))
   const frames: Float32Array[] = []
@@ -65,13 +67,13 @@ export async function listen({ endSilenceMs, maxSeconds = 30, onStart, signal }:
   const capture = await openCapture(
     'vad-capture',
     { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-    { endSilenceMs },
+    { endSilenceMs, ...vad },
     (sampleRate) => {
       const limit = maxSeconds * sampleRate
       return ({ samples, event }: VadFrame) => {
         if (!hearing) {
           frames.push(samples)
-          if (frames.length > RING_FRAMES) frames.shift()
+          if (frames.length > ringFrames) frames.shift()
           if (event !== 'speech_start') return
           hearing = true
           length = frames.reduce((sum, frame) => sum + frame.length, 0)

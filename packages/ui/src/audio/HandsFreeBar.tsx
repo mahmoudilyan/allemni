@@ -29,7 +29,8 @@ export function HandsFreeBar({ handsFree, lang, onTypeInstead, onPushToTalk }: H
   const player = useAudio()
   const guru = useGuruName()
   const { state, error, heard } = handsFree
-  const open = MIC_OPEN.has(state)
+  const cutIn = state === 'speaking' && handsFree.bargeIn === true
+  const open = MIC_OPEN.has(state) || cutIn
 
   // Space skips the reply, resumes when stopped, and pauses otherwise; the button beside it says which.
   const toggle =
@@ -70,6 +71,8 @@ export function HandsFreeBar({ handsFree, lang, onTypeInstead, onPushToTalk }: H
           {t.rich(`state.${state === 'off' ? 'paused' : state}`, { guru, bdi: (chunks) => <bdi>{chunks}</bdi> })}
         </p>
       </div>
+
+      {cutIn && <p className="text-sm text-muted text-pretty">{t('cutIn')}</p>}
 
       {heard !== null && (
         <p className="text-sm text-muted text-pretty">

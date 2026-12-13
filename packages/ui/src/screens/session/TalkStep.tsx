@@ -172,6 +172,7 @@ function Thread({
     lang: targetLanguage,
     endSilenceMs: settings?.endSilenceMs ?? 1000,
     speakReplies: settings?.speakReplies ?? true,
+    bargeIn: true,
     async onUtterance(text) {
       const reply = await send(text.slice(0, 1000))
       return reply && { text: reply.reply, last: reply.turnsLeft <= 0 }

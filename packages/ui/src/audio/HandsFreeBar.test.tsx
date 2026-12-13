@@ -42,6 +42,13 @@ describe('HandsFreeBar', () => {
     expect(document.querySelector('[data-mic]')).toHaveAttribute('data-open', 'false')
   })
 
+  test('on a call the mic stays open while the Guru speaks, and says so', async () => {
+    run(fake('speaking', { bargeIn: true }))
+    const bar = await findBar()
+    expect(bar.getByText('Speak any time to cut in.')).toBeInTheDocument()
+    expect(document.querySelector('[data-mic]')).toHaveAttribute('data-open', 'true')
+  })
+
   test('while waiting it names the active plan’s Guru', async () => {
     const api = createFakeApi({}, { gurus: FAKE_GURUS })
     await api.setPlanGuru({ planId: FAKE_PLAN.id, guruId: FAKE_NERMIN.id })

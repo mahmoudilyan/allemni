@@ -284,18 +284,22 @@ describe('TalkStep voice', () => {
 })
 
 // Each listen() the conversation opens, answered by the test: a WAV is an utterance, null is silence until aborted.
-let mics: { options: ListenOptions; hear(wav: Uint8Array | null): void; reject(error: unknown): void }[] = []
+// Mics opened over a reply, to hear the learner cut in, are kept apart in `overs`.
+type Mic = { options: ListenOptions; hear(wav: Uint8Array | null): void; reject(error: unknown): void }
+let mics: Mic[] = []
+let overs: Mic[] = []
 let played: HTMLMediaElement[] = []
 const WAV = new Uint8Array(46)
 
 describe('TalkStep hands-free', () => {
   beforeEach(() => {
     mics = []
+    overs = []
     played = []
     vi.mocked(listen).mockImplementation(
       (options) =>
         new Promise((resolve, reject) => {
-          mics.push({ options, hear: (wav) => resolve(wav as Uint8Array<ArrayBuffer> | null), reject })
+          ;(options.vad ? overs : mics).push({ options, hear: (wav) => resolve(wav as Uint8Array<ArrayBuffer> | null), reject })
           options.signal.addEventListener('abort', () => resolve(null), { once: true })
         }),
     )
@@ -354,17 +358,38 @@ describe('TalkStep hands-free', () => {
     expect(within(bar()).getByText('Bir çay lütfen')).toHaveAttribute('lang', 'tr')
   })
 
-  // Review Focus 1: the tutor's own voice never reaches the microphone.
-  test('the microphone stays closed while the reply plays', async () => {
+  // A call: only the stricter cut-in mic is open while the reply plays.
+  test('while the reply plays only the cut-in mic listens, and the bar says so', async () => {
     handsFree()
     await untilListening()
     await act(async () => mics[0]?.hear(WAV))
     await waitFor(() => expect(played).toHaveLength(2))
-    await new Promise((r) => setTimeout(r, 400))
+    await waitFor(() => expect(overs).toHaveLength(2))
     expect(mics).toHaveLength(1)
+    expect(within(bar()).getByText('Speak any time to cut in.')).toBeInTheDocument()
   })
 
-  // Review Focus 4: no barge-in, but Space skips the reply at once.
+  test('speaking over the reply silences the Guru and sends what was said', async () => {
+    const { api } = handsFree({
+      transcribe: vi.fn().mockResolvedValueOnce({ text: 'Bir çay lütfen' }).mockResolvedValueOnce({ text: 'Bir dakika, şeker de' }),
+    })
+    await untilListening()
+    await act(async () => mics[0]?.hear(WAV))
+    await waitFor(() => expect(within(bar()).getByRole('status')).toHaveTextContent('Ahmet speaking'))
+    await waitFor(() => expect(overs).toHaveLength(2))
+    const over = overs[1]
+    const pause = vi.mocked(HTMLMediaElement.prototype.pause)
+    pause.mockClear()
+
+    act(() => over?.options.onStart?.())
+    expect(pause).toHaveBeenCalled()
+    expect(within(bar()).getByRole('status')).toHaveTextContent('Hearing you')
+    await act(async () => over?.hear(WAV))
+    await waitFor(() => expect(api.calls.sendTalk).toHaveLength(2))
+    expect(sent(api.calls.sendTalk)[1]).toMatchObject({ text: 'Bir dakika, şeker de' })
+  })
+
+  // Space still skips the reply at once.
   test('Space while the tutor speaks stops the reply and listens', async () => {
     const { user } = handsFree()
     await untilListening()
