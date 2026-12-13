@@ -31,7 +31,7 @@ const arabicUser: UserDTO = { ...FAKE_USER, uiLocale: 'ar', explanationLocale: '
 describe('Settings', () => {
   test('lists the settings pages, General first, and shows General until one is chosen', async () => {
     const { main } = await openSettings()
-    expect(SETTINGS_SECTIONS.map((s) => s.id)).toEqual(['language', 'time', 'memory', 'voice', 'ai', 'tutorMemory', 'phone'])
+    expect(SETTINGS_SECTIONS.map((s) => s.id)).toEqual(['language', 'time', 'memory', 'voice', 'avatar', 'ai', 'tutorMemory', 'phone'])
     const pages = within(main.getByRole('list', { name: 'Settings pages' })).getAllByRole('button')
     expect(pages.map((b) => b.textContent)).toEqual(['General', 'Language', 'AI for Gurus', 'About me', 'Voice', 'Phone'])
     expect(main.getByRole('heading', { level: 2 })).toHaveTextContent('General')

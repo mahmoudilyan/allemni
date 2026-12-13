@@ -8,7 +8,7 @@ export interface SafeStorageLike {
   decryptString(encrypted: Buffer): string
 }
 
-export type SecretName = 'anthropic' | 'elevenlabs' | 'google'
+export type SecretName = 'anthropic' | 'elevenlabs' | 'google' | 'simli'
 
 /** `unreadable`: the file is there but the OS keychain no longer opens it (the app was renamed or re-signed). */
 export type SecretState = 'missing' | 'stored' | 'unreadable'

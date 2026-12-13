@@ -35,6 +35,10 @@ export const users = pgTable('users', {
   weekStart: text('week_start', { enum: WEEK_STARTS }),
   /** Blank breaks: a short eyes-closed rest between session steps every few minutes. Off until the learner turns it on. */
   blankBreaks: boolean('blank_breaks').notNull().default(false),
+  /** The video tutor's face shows in sessions and Talk. Off until the learner saves a Simli key. */
+  avatarEnabled: boolean('avatar_enabled').notNull().default(false),
+  /** The Simli face the tutor wears; null keeps the default. */
+  avatarFaceId: text('avatar_face_id'),
   createdAt: createdAt(),
 })
 

@@ -23,9 +23,20 @@ export function useVoiceSettings(): VoiceSettingsDTO | undefined {
   return useQuery({ queryKey: VOICE_SETTINGS_KEY, queryFn: () => api.getVoiceSettings() }).data
 }
 
+/**
+ * Where clips go while the video tutor is live: the face says them, and the local element plays muted to keep time.
+ * `drain` resolves once the face has finished saying what it was sent.
+ */
+export interface AudioSink {
+  play(url: string): void
+  stop(): void
+  drain(): Promise<void>
+}
+
 // One element for the whole app, so starting a clip always stops the one before it.
 const player = {
   element: null as HTMLAudioElement | null,
+  sink: null as AudioSink | null,
   playing: null as string | null,
   // Bumped by every play and stop; a play that resolves after a newer one gives up.
   ticket: 0,
@@ -59,11 +70,25 @@ function idle(): Promise<void> {
 function audioElement(): HTMLAudioElement {
   if (!player.element) {
     const element = new Audio()
-    element.addEventListener('ended', () => setPlaying(null))
+    element.addEventListener('ended', () => {
+      const { sink, ticket } = player
+      if (!sink) return setPlaying(null)
+      // The face speaks a moment behind the muted element: the app falls silent when the face does.
+      void sink.drain().then(() => {
+        if (ticket === player.ticket) setPlaying(null)
+      })
+    })
     element.addEventListener('error', () => setPlaying(null))
     player.element = element
   }
   return player.element
+}
+
+/** The video tutor takes over the voice while it is live; null hands it back to the speakers. */
+export function setAudioSink(sink: AudioSink | null): void {
+  player.sink?.stop()
+  player.sink = sink
+  if (player.element) player.element.muted = sink !== null
 }
 
 function subscribe(listener: () => void) {
@@ -97,6 +122,7 @@ export function useAudio(): AudioPlayer {
     const { lang } = status.tts
     const ticket = ++player.ticket
     player.element?.pause()
+    player.sink?.stop()
     setPlaying(text)
     let clip: SpeakDTO
     try {
@@ -134,6 +160,7 @@ export function useAudio(): AudioPlayer {
   function stop() {
     player.ticket++
     player.element?.pause()
+    player.sink?.stop()
     setPlaying(null)
   }
 
@@ -142,6 +169,14 @@ export function useAudio(): AudioPlayer {
 
 async function start(url: string, rate: number, ticket: number) {
   const element = audioElement()
+  const { sink } = player
+  element.muted = sink !== null
+  // The face lip-syncs the clip as recorded, so it keeps the recorded speed.
+  if (sink) {
+    sink.stop()
+    sink.play(url)
+    rate = 1
+  }
   element.src = url
   element.defaultPlaybackRate = rate
   element.playbackRate = rate

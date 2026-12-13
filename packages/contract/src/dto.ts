@@ -424,6 +424,37 @@ export interface VoiceSettingsDTO {
 
 export type EndSilenceMs = 800 | 1000 | 1500
 
+/** Simli's stock faces the learner can pick: ids from docs.simli.com/api-reference/preset-faces (checked 2026-12-13). */
+export const AVATAR_FACES = [
+  { id: '14c60d62-6ebf-424d-b626-1f4f91c33b04', name: 'Anna' },
+  { id: 'f735e62c-dce7-4c0b-8e85-1c7e21774c45', name: 'Sara' },
+  { id: '084479bf-de7c-4df0-8d9c-5484193ecd27', name: 'Mei' },
+  { id: '545fe1a4-2e42-4b11-81fc-fe0ac8aec4b7', name: 'Kenji' },
+] as const
+export type AvatarFaceId = (typeof AVATAR_FACES)[number]['id']
+export const DEFAULT_AVATAR_FACE: AvatarFaceId = AVATAR_FACES[0].id
+
+/** The video tutor (a Simli face). The key never leaves main: the renderer sees only `keySaved`. */
+export interface AvatarSettingsDTO {
+  keySaved: boolean
+  /** The tutor's face shows in sessions and Talk; only with a key saved. */
+  enabled: boolean
+  faceId: AvatarFaceId
+}
+
+/** One ICE server for the avatar's WebRTC connection, as Simli lists them. */
+export interface AvatarIceServerDTO {
+  urls: string | string[]
+  username?: string
+  credential?: string
+}
+
+/** A short-lived Simli session: the token is good for one connection; the key stays in main. */
+export interface AvatarSessionDTO {
+  token: string
+  iceServers: AvatarIceServerDTO[]
+}
+
 /** Previews go through `previewVoice`, so no remote audio url reaches the renderer. */
 export interface VoiceOptionDTO {
   id: string

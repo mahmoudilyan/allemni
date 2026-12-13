@@ -16,6 +16,7 @@ import { ReviewStep } from './ReviewStep'
 import { SessionDone } from './SessionDone'
 import { TalkStep } from './TalkStep'
 import { TaskStep } from './TaskStep'
+import { TutorAvatar } from '../../avatar/TutorAvatar'
 
 // Each entry composes a fresh plan (startSession persists nothing), then keeps it for the whole run:
 // staleTime Infinity, and the language switch never invalidates ['session', …].
@@ -58,6 +59,7 @@ function Run({ session }: { session: SessionDTO }) {
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-7">
       <h1 className="sr-only">{t('title')}</h1>
       {total > 0 && <StepRail index={index} total={total} />}
+      {step && <TutorAvatar />}
       {total > 0 && index === 0 && !resting && <BlankToggle on={blankBreaks} />}
       {resting && <BlankBreak onEnd={endRest} />}
       {/* Inert while resting: the card or exercise behind the break takes no input. */}

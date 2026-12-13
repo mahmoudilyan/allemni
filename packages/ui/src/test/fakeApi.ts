@@ -4,6 +4,8 @@ import {
   canTeach,
   METHODS,
   type AiStatusDTO,
+  type AvatarSettingsDTO,
+  DEFAULT_AVATAR_FACE,
   type AppEvent,
   type AppStateDTO,
   type DraftPlanInput,
@@ -31,6 +33,8 @@ import {
   type WeeklyReviewDTO,
   type UpdateInstallDTO,
 } from '@allemni/contract'
+
+const AVATAR_OFF: AvatarSettingsDTO = { keySaved: false, enabled: false, faceId: DEFAULT_AVATAR_FACE }
 
 export const FAKE_USER: UserDTO = {
   id: '00000000-0000-4000-8000-000000000001',
@@ -581,6 +585,21 @@ export function createFakeApi(
     },
     async previewGoogleVoice() {
       return { url: null, reason: 'voice_missing' }
+    },
+    async getAvatarSettings() {
+      return AVATAR_OFF
+    },
+    async setAvatarSettings() {
+      return AVATAR_OFF
+    },
+    async saveSimliKey() {
+      return AVATAR_OFF
+    },
+    async clearSimliKey() {
+      return AVATAR_OFF
+    },
+    async startAvatarSession() {
+      throw new ApiError('not_ready', 'disabled')
     },
     async getPhoneStatus() {
       return PHONE_OFF

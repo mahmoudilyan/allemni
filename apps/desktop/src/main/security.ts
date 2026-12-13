@@ -6,7 +6,7 @@ export const CLIP_ORIGIN = 'https://www.youtube-nocookie.com'
 const CLIP_REFERER = 'https://mahmoudilyan.github.io/'
 
 /** Licence and source pages the app links to; they open in the learner's browser. */
-const EXTERNAL_HOSTS = new Set(['tatoeba.org', 'creativecommons.org', 'commonvoice.mozilla.org', 'kaikki.org', 'github.com', 'elevenlabs.io', 'console.cloud.google.com'])
+const EXTERNAL_HOSTS = new Set(['tatoeba.org', 'creativecommons.org', 'commonvoice.mozilla.org', 'kaikki.org', 'github.com', 'elevenlabs.io', 'console.cloud.google.com', 'app.simli.com'])
 
 /** Push-to-talk needs the microphone; every other permission, the camera included, is denied. */
 export function allowsPermission(permission: string, mediaTypes: readonly string[]): boolean {

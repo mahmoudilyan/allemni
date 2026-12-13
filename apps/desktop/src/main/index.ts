@@ -11,6 +11,7 @@ import { type AiRuntime, createAiRuntime, fakeLlmFromFixture, sdkExecutablePath 
 import { createSecretStore, type SecretStore } from './ai/secrets'
 import { findClaudeCode, systemClaudeCodeProbe } from './ai/claude-code'
 import { createElevenLabs } from './audio/elevenlabs'
+import { createSimli, SIMLI_WS_ORIGIN } from './audio/simli'
 import { fakeAudio, fakeElevenLabsFetch, fakeGoogleTtsFetch } from './audio/fake'
 import { createGoogleTts } from './audio/google'
 import { AUDIO_SCHEME, type AudioSources, audioProtocolHandler } from './audio/protocol'
@@ -129,7 +130,9 @@ async function createAi(db: Db, secrets: SecretStore): Promise<AiRuntime> {
 }
 
 async function start(): Promise<void> {
-  const allowedOrigins = devServerUrl ? [new URL(devServerUrl).origin, new URL(devServerUrl).origin.replace(/^http/, 'ws')] : []
+  // Simli's signalling websocket is the video tutor's only request; its media runs over WebRTC.
+  const devOrigins = devServerUrl ? [new URL(devServerUrl).origin, new URL(devServerUrl).origin.replace(/^http/, 'ws')] : []
+  const allowedOrigins = [...devOrigins, SIMLI_WS_ORIGIN]
   hardenSession(session.defaultSession, allowedOrigins)
   db = await openDb({
     dataDir: resolveDataDir(process.env, app.getPath('userData')),
@@ -153,6 +156,8 @@ async function start(): Promise<void> {
   const secrets = createSecretStore({ safeStorage, userDataDir: userData })
   const eleven = createElevenLabs({ key: () => secrets.read('elevenlabs'), fetch: dev.fakeAudio ? fakeElevenLabsFetch() : fetch })
   const google = createGoogleTts({ key: () => secrets.read('google'), fetch: dev.fakeAudio ? fakeGoogleTtsFetch() : fetch })
+  // e2e never reaches Simli: with fake audio no key is accepted.
+  const simli = createSimli({ key: () => (dev.fakeAudio ? null : secrets.read('simli')), fetch })
   const modelDir = join(userData, 'models', 'multilingual-e5-small')
   const embedder = createEmbedder({
     dir: modelDir,
@@ -169,6 +174,7 @@ async function start(): Promise<void> {
     secrets,
     eleven,
     google,
+    simli,
     stt: createStt({ runner: audio.runner, exists: audio.exists, modelDir: join(userData, 'models'), tmpDir, fetch }),
     emit: (e) => {
       window?.webContents.send(EVENT_CHANNEL, e)
@@ -241,7 +247,7 @@ async function start(): Promise<void> {
 }
 
 // Privileges must be registered before ready. `stream` lets <audio> seek with range requests.
-protocol.registerSchemesAsPrivileged([{ scheme: AUDIO_SCHEME, privileges: { standard: true, secure: true, stream: true } }])
+protocol.registerSchemesAsPrivileged([{ scheme: AUDIO_SCHEME, privileges: { standard: true, secure: true, stream: true, supportFetchAPI: true, corsEnabled: true } }])
 
 // Development and e2e only: a private userData (single-instance lock, audio cache, phone.json) per run.
 const userDataDir = devModes(app.isPackaged, process.env).userDataDir

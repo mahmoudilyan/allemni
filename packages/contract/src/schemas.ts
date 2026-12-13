@@ -1,6 +1,7 @@
 import { CEFR_LEVELS, CORRECTION_STYLES, GURU_COLORS, GURU_FACE, LOCALES, MAX_TALK_NODES, NODE_ID_PATTERN, PresetSkills, STAGES, WEEK_STARTS } from '@allemni/core'
 import { z } from 'zod'
 import type { AllemniApi } from './api'
+import { AVATAR_FACES, type AvatarFaceId } from './dto'
 
 const TIME_ZONES: ReadonlySet<string> = new Set([...Intl.supportedValuesOf('timeZone'), 'UTC'])
 
@@ -199,6 +200,15 @@ export type SaveGoogleKeyInput = z.infer<typeof SaveGoogleKeyInput>
 
 export const PreviewGoogleVoiceInput = z.object({ voiceName: GoogleVoiceName })
 export type PreviewGoogleVoiceInput = z.infer<typeof PreviewGoogleVoiceInput>
+
+export const SaveSimliKeyInput = z.object({ key: z.string().trim().min(1).max(200).regex(/^[\x21-\x7e]+$/) })
+export type SaveSimliKeyInput = z.infer<typeof SaveSimliKeyInput>
+
+export const SetAvatarSettingsInput = z.object({
+  enabled: z.boolean().optional(),
+  faceId: z.enum(AVATAR_FACES.map((f) => f.id) as [AvatarFaceId, ...AvatarFaceId[]]).optional(),
+})
+export type SetAvatarSettingsInput = z.infer<typeof SetAvatarSettingsInput>
 
 const TargetLevel = z.string().min(1).max(8)
 
@@ -538,6 +548,11 @@ export const INPUT_SCHEMAS = {
   clearGoogleKey: EmptyInput,
   listGoogleVoices: EmptyInput,
   previewGoogleVoice: PreviewGoogleVoiceInput,
+  getAvatarSettings: EmptyInput,
+  setAvatarSettings: SetAvatarSettingsInput,
+  saveSimliKey: SaveSimliKeyInput,
+  clearSimliKey: EmptyInput,
+  startAvatarSession: EmptyInput,
   getPhoneStatus: EmptyInput,
   setPhoneAccess: SetPhoneAccessInput,
   createPairingCode: EmptyInput,

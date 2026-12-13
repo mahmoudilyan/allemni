@@ -22,7 +22,7 @@ export async function getFirstUser(db: Db): Promise<UserRow | null> {
 export async function updateUser(
   db: Db,
   id: string,
-  patch: Partial<Pick<UserRow, 'displayName' | 'uiLocale' | 'explanationLocale' | 'timeZone' | 'desiredRetention' | 'aiMode' | 'dailyBudgetUsd' | 'voiceAutoplay' | 'voiceRate' | 'ttsProvider' | 'ttsVoiceId' | 'googleVoice' | 'sttProvider' | 'handsFree' | 'speakReplies' | 'endSilenceMs' | 'weekStart' | 'blankBreaks'>>,
+  patch: Partial<Pick<UserRow, 'displayName' | 'uiLocale' | 'explanationLocale' | 'timeZone' | 'desiredRetention' | 'aiMode' | 'dailyBudgetUsd' | 'voiceAutoplay' | 'voiceRate' | 'ttsProvider' | 'ttsVoiceId' | 'googleVoice' | 'sttProvider' | 'handsFree' | 'speakReplies' | 'endSilenceMs' | 'weekStart' | 'blankBreaks' | 'avatarEnabled' | 'avatarFaceId'>>,
 ): Promise<UserRow> {
   const [row] = await db.update(users).set(patch).where(eq(users.id, id)).returning()
   if (!row) throw new Error(`User ${id} not found`)

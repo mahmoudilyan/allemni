@@ -168,5 +168,19 @@
     "restart": "Restart to update",
     "installFailed": "Couldn’t update here. Download it instead.",
     "restartFailed": "Couldn’t restart. Try again."
+  },
+  "avatar": {
+    "label": "Video Guru",
+    "caption": "Video Guru by Simli",
+    "connecting": "Connecting…",
+    "paused": "Video paused to save minutes.",
+    "resume": "Resume video",
+    "error": {
+      "offline": "Simli could not be reached.",
+      "bad_key": "Simli no longer accepts the saved key. Check Settings → Voice.",
+      "quota": "Your Simli account is out of minutes.",
+      "face": "This face is no longer available. Pick another in Settings → Voice.",
+      "failed": "The video could not start."
+    }
   }
 }

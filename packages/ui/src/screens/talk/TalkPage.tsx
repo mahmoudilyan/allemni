@@ -8,6 +8,7 @@ import { ErrorState } from '../../app/ErrorState'
 import { useAppState, useNav } from '../../app/useAppState'
 import { LocalizedText } from '../../i18n/bidi'
 import { Button, EmptyState, Icon, PageHeader, SWITCH_INPUT, TILE, cn } from '../../primitives'
+import { TutorAvatar } from '../../avatar/TutorAvatar'
 import { TalkStep } from '../session/TalkStep'
 
 const learned = (n: { status: string }) => n.status === 'mastered' || n.status === 'learning'
@@ -67,15 +68,18 @@ export function TalkPage() {
   let body
   if (topics) {
     body = (
-      <TalkStep
-        nodes={topics}
-        targetLanguage={targetLanguage}
-        explanationLocale={explanationLocale}
-        step={ONE_STEP}
-        onDone={() => setTopics(null)}
-        sendOnSpeech={sendOnSpeech}
-        composerOptions={<SendOnSpeechSwitch checked={sendOnSpeech} onChange={setSendOnSpeech} />}
-      />
+      <>
+        <TutorAvatar />
+        <TalkStep
+          nodes={topics}
+          targetLanguage={targetLanguage}
+          explanationLocale={explanationLocale}
+          step={ONE_STEP}
+          onDone={() => setTopics(null)}
+          sendOnSpeech={sendOnSpeech}
+          composerOptions={<SendOnSpeechSwitch checked={sendOnSpeech} onChange={setSendOnSpeech} />}
+        />
+      </>
     )
   } else if (roadmap.isError) {
     body = <ErrorState onRetry={() => void roadmap.refetch()} pending={roadmap.isFetching} />

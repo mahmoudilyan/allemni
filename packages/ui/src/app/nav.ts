@@ -19,6 +19,7 @@ import { Settings } from '../screens/settings/Settings'
 import { TimeSection } from '../screens/settings/TimeSection'
 import { TutorMemorySection } from '../screens/settings/TutorMemorySection'
 import { VoiceSection } from '../screens/settings/VoiceSection'
+import { AvatarSection } from '../screens/settings/AvatarSection'
 import { TalkPage } from '../screens/talk/TalkPage'
 import { Today } from '../screens/today/Today'
 import { Watch } from '../screens/watch/Watch'
@@ -69,7 +70,7 @@ export const DIALOG_REGISTRY: {
   makeGuru: ComponentType<{ onClose(): void; editId?: string; step?: Step }> | null
 } = { newPlan: NewPlanDialog, makeGuru: MakeGuruDialog }
 
-export type SettingsSectionId = 'language' | 'time' | 'memory' | 'voice' | 'ai' | 'tutorMemory' | 'phone'
+export type SettingsSectionId = 'language' | 'time' | 'memory' | 'voice' | 'ai' | 'tutorMemory' | 'phone' | 'avatar'
 
 // Rendered in order on the Settings screen. Plan 6 appends 'extensions'.
 // `desktopOnly` sections need the Mac itself (keys, Tailscale), so the phone leaves them out.
@@ -78,6 +79,7 @@ export const SETTINGS_SECTIONS: { id: SettingsSectionId; component: ComponentTyp
   { id: 'time', component: TimeSection },
   { id: 'memory', component: MemorySection },
   { id: 'voice', component: VoiceSection },
+  { id: 'avatar', component: AvatarSection, desktopOnly: true },
   { id: 'ai', component: AiSection, desktopOnly: true },
   { id: 'tutorMemory', component: TutorMemorySection },
   { id: 'phone', component: PhoneSection, desktopOnly: true },

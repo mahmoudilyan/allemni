@@ -127,6 +127,13 @@
       "when": 1796493088102,
       "tag": "0017_claude_code_mode",
       "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1797155394883,
+      "tag": "0018_avatar",
+      "breakpoints": true
     }
   ]
 }

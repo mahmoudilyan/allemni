@@ -5,6 +5,7 @@ import { type AiRuntime, createAiRuntime } from '../ai/runtime'
 import type { SecretStore } from '../ai/secrets'
 import { type ElevenLabs, NO_ELEVENLABS } from '../audio/elevenlabs'
 import { type GoogleTts, NO_GOOGLE_TTS } from '../audio/google'
+import { NO_SIMLI, type Simli } from '../audio/simli'
 import { desktopAudioUrl } from '../audio/protocol'
 import type { Stt } from '../audio/stt'
 import type { createTts } from '../audio/tts'
@@ -38,6 +39,8 @@ export interface ServiceContext {
   eleven: ElevenLabs
   /** The Google Cloud Text-to-Speech client, reading its key from `secrets`. */
   google: GoogleTts
+  /** The Simli client behind the video tutor, reading its key from `secrets`. */
+  simli: Simli
   /** Clips synthesized ahead of the session step that plays them. */
   prefetch: AudioPrefetch
   /** Where this surface plays a cached clip from: `allemni-audio://` on the Mac, `/audio/` over HTTP. */
@@ -77,6 +80,7 @@ export async function createContext(a: {
   secrets?: SecretStore
   eleven?: ElevenLabs
   google?: GoogleTts
+  simli?: Simli
   audioUrl?: (key: string) => string
   emit?: (e: AppEvent) => void
   embedder?: Embedder
@@ -111,6 +115,7 @@ export async function createContext(a: {
     secrets: a.secrets ?? null,
     eleven: a.eleven ?? NO_ELEVENLABS,
     google: a.google ?? NO_GOOGLE_TTS,
+    simli: a.simli ?? NO_SIMLI,
     // Prefetched clips use the same voice as `speak` (the active plan's Guru, else Settings), so the session plays them from the cache.
     prefetch: createAudioPrefetch({ synthesize: async (text, lang) => tts.synthesize(text, lang, await currentTtsChoice(a.db, a.secrets ?? null, lang)) }),
     audioUrl: a.audioUrl ?? desktopAudioUrl,

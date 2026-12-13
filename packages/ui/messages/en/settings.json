@@ -8,7 +8,8 @@
     "voice": "Voice",
     "ai": "AI for Gurus",
     "tutorMemory": "About me",
-    "phone": "Phone"
+    "phone": "Phone",
+    "avatar": "Video Guru"
   },
   "language": {
     "advanced": "Advanced: use a different language for explanations",
@@ -250,5 +251,20 @@
     "removeError": "Couldn’t remove this phone. Try again."
   },
   "pages": "Settings pages",
-  "back": "All settings"
+  "back": "All settings",
+  "avatar": {
+    "intro": "A real face that says every lesson line and reply, and listens while you answer. It runs on Simli with your own key: Simli bills your account for the minutes the video is on.",
+    "keyLabel": "Simli API key",
+    "keyHint": "Only this Mac keeps it, encrypted.",
+    "getKey": "Get a key from Simli",
+    "save": "Save Simli key",
+    "bad_key": "Simli did not accept this key.",
+    "offline": "Simli could not be reached. Check your connection and try again.",
+    "saveFailed": "The key could not be saved.",
+    "enabled": "Show the Video Guru",
+    "enabledHint": "In sessions and Talk, your Guru’s face speaks instead of the plain voice.",
+    "faceLabel": "Face",
+    "cost": "About $0.01 for each minute the video is on, paid to Simli. The video pauses itself after a minute of silence.",
+    "remove": "Remove key"
+  }
 }

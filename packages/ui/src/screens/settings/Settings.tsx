@@ -15,7 +15,7 @@ const PAGES: { id: PageId; icon: IconName; sections: SettingsSectionId[] }[] = [
   { id: 'language', icon: 'language', sections: ['language'] },
   { id: 'ai', icon: 'spark', sections: ['ai'] },
   { id: 'tutorMemory', icon: 'brain', sections: ['tutorMemory'] },
-  { id: 'voice', icon: 'speaker', sections: ['voice'] },
+  { id: 'voice', icon: 'speaker', sections: ['voice', 'avatar'] },
   { id: 'phone', icon: 'phone', sections: ['phone'] },
 ]
 

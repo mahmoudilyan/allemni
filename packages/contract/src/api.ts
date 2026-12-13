@@ -29,6 +29,8 @@ import type {
   SessionDTO,
   SourceDTO,
   GoogleVoiceDTO,
+  AvatarSessionDTO,
+  AvatarSettingsDTO,
   GuruDTO,
   GuruGreetingDTO,
   SpeakDTO,
@@ -97,6 +99,8 @@ import type {
   SetPhoneAccessInput,
   SetPlanGuruInput,
   SetVoiceSettingsInput,
+  SetAvatarSettingsInput,
+  SaveSimliKeyInput,
   SettingsInput,
   SpeakInput,
   StartQuickCheckInput,
@@ -179,6 +183,19 @@ export interface AllemniApi {
   listGoogleVoices(): Promise<GoogleVoiceDTO[]>
   /** A short Turkish line in that Google voice at the learner's speed, synthesized and cached like any clip. */
   previewGoogleVoice(i: PreviewGoogleVoiceInput): Promise<SpeakDTO>
+
+  getAvatarSettings(): Promise<AvatarSettingsDTO>
+  /** Turning the tutor on needs a saved Simli key; without one it is `invalid_input`. */
+  setAvatarSettings(i: SetAvatarSettingsInput): Promise<AvatarSettingsDTO>
+  /** Checks the key with Simli first; a key it refuses is never stored (`invalid_input` 'bad_key'). Turns the tutor on. */
+  saveSimliKey(i: SaveSimliKeyInput): Promise<AvatarSettingsDTO>
+  /** Removes the key and turns the tutor off. */
+  clearSimliKey(): Promise<AvatarSettingsDTO>
+  /**
+   * A fresh Simli session token for the chosen face. `not_ready` 'disabled' when the tutor is off;
+   * `not_ready` 'offline'; `invalid_input` 'bad_key', 'quota' or 'face' when Simli refuses.
+   */
+  startAvatarSession(): Promise<AvatarSessionDTO>
 
   getPhoneStatus(): Promise<PhoneStatusDTO>
   setPhoneAccess(i: SetPhoneAccessInput): Promise<PhoneStatusDTO>

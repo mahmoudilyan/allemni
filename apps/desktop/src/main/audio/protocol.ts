@@ -25,7 +25,8 @@ const notFound = () => new Response('Not found', { status: 404 })
 /** Serves bytes, honouring a single `bytes=` range. */
 function serveBytes(file: Uint8Array, type: string, range: string | null): Response {
   const size = file.byteLength
-  const headers = { 'Content-Type': type, 'Accept-Ranges': 'bytes' }
+  // The video tutor reads a clip with fetch() to send it to Simli; the scheme is the app's own, so any origin may.
+  const headers = { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Access-Control-Allow-Origin': '*' }
   if (range === null) return new Response(file, { status: 200, headers: { ...headers, 'Content-Length': String(size) } })
 
   const span = parseRange(range, size)
