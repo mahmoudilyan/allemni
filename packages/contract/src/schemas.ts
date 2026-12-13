@@ -201,6 +201,14 @@ export type SaveGoogleKeyInput = z.infer<typeof SaveGoogleKeyInput>
 export const PreviewGoogleVoiceInput = z.object({ voiceName: GoogleVoiceName })
 export type PreviewGoogleVoiceInput = z.infer<typeof PreviewGoogleVoiceInput>
 
+/** A question about the topic on screen; `history` is this lesson's earlier questions and answers, oldest first. */
+export const AskLessonInput = z.object({
+  nodeId: NodeId,
+  question: LearnerText.min(1),
+  history: z.array(z.object({ question: LearnerText.min(1), answer: z.string().max(2000) })).max(6).default([]),
+})
+export type AskLessonInput = z.input<typeof AskLessonInput>
+
 export const SaveSimliKeyInput = z.object({ key: z.string().trim().min(1).max(200).regex(/^[\x21-\x7e]+$/) })
 export type SaveSimliKeyInput = z.infer<typeof SaveSimliKeyInput>
 
@@ -553,6 +561,7 @@ export const INPUT_SCHEMAS = {
   saveSimliKey: SaveSimliKeyInput,
   clearSimliKey: EmptyInput,
   startAvatarSession: EmptyInput,
+  askLesson: AskLessonInput,
   getPhoneStatus: EmptyInput,
   setPhoneAccess: SetPhoneAccessInput,
   createPairingCode: EmptyInput,

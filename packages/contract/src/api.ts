@@ -31,6 +31,7 @@ import type {
   GoogleVoiceDTO,
   AvatarSessionDTO,
   AvatarSettingsDTO,
+  LessonAnswerDTO,
   GuruDTO,
   GuruGreetingDTO,
   SpeakDTO,
@@ -101,6 +102,7 @@ import type {
   SetVoiceSettingsInput,
   SetAvatarSettingsInput,
   SaveSimliKeyInput,
+  AskLessonInput,
   SettingsInput,
   SpeakInput,
   StartQuickCheckInput,
@@ -196,6 +198,8 @@ export interface AllemniApi {
    * `not_ready` 'offline'; `invalid_input` 'bad_key', 'quota' or 'face' when Simli refuses.
    */
   startAvatarSession(): Promise<AvatarSessionDTO>
+  /** The Guru answers a question about a lesson's topic. `not_ready` 'ai_off' without AI; `not_ready` 'budget' past the day's budget. */
+  askLesson(i: AskLessonInput): Promise<LessonAnswerDTO>
 
   getPhoneStatus(): Promise<PhoneStatusDTO>
   setPhoneAccess(i: SetPhoneAccessInput): Promise<PhoneStatusDTO>

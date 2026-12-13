@@ -13,6 +13,7 @@ import { MoreExamples } from './MoreExamples'
 import { RealClips } from './RealClips'
 import { StepHeader } from './StepHeader'
 import { WordLookup } from './WordLookup'
+import { LessonGuide } from '../../avatar/LessonGuide'
 
 /**
  * Whether new topics open with their quick guess and offer the recall check. Always on in the app;
@@ -177,6 +178,7 @@ function Topic(p: { node: NewNodeDTO; targetLanguage: string; explanationLocale:
   const recallEntry = checks?.entries[checks.recall.prompt]
   return (
     <div ref={lesson} tabIndex={-1} className="flex flex-col gap-7 focus:outline-none">
+      <LessonGuide node={node} explanationLocale={explanationLocale} targetLanguage={targetLanguage} />
       {guessed !== null && guessEntry && (
         <Feedback correct={guessed} right={t('new.guess.right')} wrong={t('new.guess.wrong')}>
           <TargetText text={guessEntry.target} lang={targetLanguage} /> · <GlossText text={guessEntry} locale={explanationLocale} />

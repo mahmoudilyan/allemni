@@ -89,6 +89,12 @@ export function setAudioSink(sink: AudioSink | null): void {
   player.sink?.stop()
   player.sink = sink
   if (player.element) player.element.muted = sink !== null
+  player.listeners.forEach((listener) => listener())
+}
+
+/** True while the Video Guru is live and saying the app's clips. */
+export function useAudioSinkActive(): boolean {
+  return useSyncExternalStore(subscribe, () => player.sink !== null)
 }
 
 function subscribe(listener: () => void) {
@@ -99,7 +105,8 @@ function subscribe(listener: () => void) {
 export type AudioPlayer = {
   /** False until the voice status loads, and while no voice for the target language is installed. */
   ready: boolean
-  play(text: string): Promise<void>
+  /** `lang` defaults to the target language; the Video Guru says explanations in the learner's own. */
+  play(text: string, lang?: string): Promise<void>
   /** Plays a recording that needs no voice (a Tatoeba sentence); `playing` is then the url. */
   playSrc(src: string): Promise<void>
   stop(): void
@@ -117,9 +124,8 @@ export function useAudio(): AudioPlayer {
   const playing = useSyncExternalStore(subscribe, () => player.playing)
   const ready = Boolean(status?.tts.voice)
 
-  async function play(text: string) {
-    if (!status?.tts.voice) return
-    const { lang } = status.tts
+  async function play(text: string, lang = status?.tts.lang) {
+    if (!status?.tts.voice || lang === undefined) return
     const ticket = ++player.ticket
     player.element?.pause()
     player.sink?.stop()

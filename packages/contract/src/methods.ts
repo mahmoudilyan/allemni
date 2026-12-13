@@ -51,6 +51,7 @@ export const METHODS = [
   'saveSimliKey',
   'clearSimliKey',
   'startAvatarSession',
+  'askLesson',
   'getPhoneStatus',
   'setPhoneAccess',
   'createPairingCode',

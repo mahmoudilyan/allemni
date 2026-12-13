@@ -26,6 +26,7 @@ import { type UpdateSource, updateApi } from './update'
 import { userApi } from './user'
 import { voiceApi } from './voice'
 import { avatarApi } from './avatar'
+import { lessonAskApi } from './lesson-ask'
 import { type JourneyClips, watchApi } from './watch'
 import { weeklyApi } from './weekly'
 import { defaultYouTubeDeps, ingestYouTube, youtubeApi, type YouTubeDeps } from './youtube'
@@ -152,6 +153,7 @@ export function createServices(ctx: ServiceContext, a: ServiceOptions = {}): { a
     ...memoryApi(ctx, a.pregen ?? IDLE_PREGEN),
     ...voiceApi(ctx),
     ...avatarApi(ctx),
+    ...lessonAskApi(ctx),
     ...plansApi(ctx, planSetup, journey.schedule),
     ...gurusApi(ctx),
     ...searchModelApi(ctx),

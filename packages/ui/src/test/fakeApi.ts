@@ -601,6 +601,9 @@ export function createFakeApi(
     async startAvatarSession() {
       throw new ApiError('not_ready', 'disabled')
     },
+    async askLesson() {
+      throw new ApiError('not_ready', 'ai_off')
+    },
     async getPhoneStatus() {
       return PHONE_OFF
     },

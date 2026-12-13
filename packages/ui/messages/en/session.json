@@ -50,6 +50,22 @@
       "skip": "Skip the check",
       "right": "Yes, that’s it.",
       "wrong": "Not quite. The answer:"
+    },
+    "guide": {
+      "label": "Your Guru explains",
+      "explain": "Explain again",
+      "stop": "Stop",
+      "voiceOnly": "The Video Guru is paused: the voice explains on its own.",
+      "answers": "Your questions",
+      "askLabel": "Ask your Guru about this topic",
+      "askPlaceholder": "Why… How do I say…",
+      "speak": "Ask out loud",
+      "send": "Ask",
+      "error": {
+        "ai_off": "Questions need AI. Turn it on in Settings → AI for Gurus.",
+        "budget": "Today’s AI budget is spent. Questions open again tomorrow.",
+        "failed": "Your Guru could not answer. Try again."
+      }
     }
   },
   "practice": {

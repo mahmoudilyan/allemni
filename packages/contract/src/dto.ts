@@ -449,6 +449,11 @@ export interface AvatarIceServerDTO {
   credential?: string
 }
 
+/** The Guru's spoken answer to a question about a lesson, in the learner's explanation language. */
+export interface LessonAnswerDTO {
+  answer: string
+}
+
 /** A short-lived Simli session: the token is good for one connection; the key stays in main. */
 export interface AvatarSessionDTO {
   token: string
