@@ -68,6 +68,10 @@
             <a class="btn" href="https://github.com/mahmoudilyan/allemni">الشيفرة المصدرية</a>
             <span class="hero-note">مجاني · لمعالجات <span lang="en">Apple Silicon</span></span>
           </div>
+          <div class="install">
+            <p class="install-label">أو ثبّته من <span lang="en">Terminal</span>، دون تحذير الأمان:</p>
+            <div class="install-box" dir="ltr"><code id="install-cmd">curl -fsSL https://mahmoudilyan.github.io/allemni/install.sh | sh</code><button class="btn btn-sm" type="button" data-copy="install-cmd" data-done="نُسخ" lang="ar">نسخ</button></div>
+          </div>
         </div>
         <p class="hero-lede"><strong>تطبيق لأجهزة Mac لتعلّم اللغات وأي موضوع.</strong> يرتّب لك أيامك، ويعيد إليك الكلمات قبيل أن تنساها، ويمنحك معلّمًا تحادثه بصوتك. وكل شيء يبقى على جهازك.</p>
       </div>
@@ -323,7 +327,9 @@
           <details id="first-open">
             <summary>لماذا يحذّرني macOS عند فتحه؟</summary>
             <div class="answer">
-              <p>علّمني غير موقَّع بشهادة مطوّر من Apple حتى الآن. تفعل هذا مرة واحدة فقط:</p>
+              <p>علّمني غير موقَّع بشهادة مطوّر من Apple حتى الآن، لذا يمنع macOS النسخة المنزَّلة في المرة الأولى. أسهل طريقة هي التثبيت من <span lang="en">Terminal</span>: الصق هذا السطر واضغط Return.</p>
+              <div class="install-box" dir="ltr"><code id="install-cmd-faq">curl -fsSL https://mahmoudilyan.github.io/allemni/install.sh | sh</code><button class="btn btn-sm" type="button" data-copy="install-cmd-faq" data-done="نُسخ" lang="ar">نسخ</button></div>
+              <p>ينزّل آخر إصدار من GitHub، ويتحقّق منه، ويضع علّمني في مجلد التطبيقات ثم يفتحه. ويمكنك <a href="https://github.com/mahmoudilyan/allemni/blob/main/site/install.sh">قراءة السكربت</a> أولًا إن أحببت. أو افعل هذا مرة واحدة مع الملف المنزَّل:</p>
               <ol>
                 <li>افتح الملف الذي نزّلته، واسحب <span lang="en">Allemni</span> إلى مجلد التطبيقات.</li>
                 <li>افتح التطبيق. حين يحذّرك macOS، افتح إعدادات النظام ← الخصوصية والأمن.</li>

@@ -69,6 +69,10 @@
             <a class="btn" href="https://github.com/mahmoudilyan/allemni">View the source</a>
             <span class="hero-note">Free · Apple Silicon</span>
           </div>
+          <div class="install">
+            <p class="install-label">Or install it from Terminal, with no security warning:</p>
+            <div class="install-box"><code id="install-cmd">curl -fsSL https://mahmoudilyan.github.io/allemni/install.sh | sh</code><button class="btn btn-sm" type="button" data-copy="install-cmd" data-done="Copied">Copy</button></div>
+          </div>
         </div>
         <p class="hero-lede"><strong>A Mac app for languages and any topic.</strong> It plans your days, brings words back right before you forget them, and gives you a teacher to talk to out loud. Everything stays on your Mac.</p>
       </div>
@@ -332,7 +336,9 @@
           <details id="first-open">
             <summary>Why does macOS warn me when I open it?</summary>
             <div class="answer">
-              <p>Allemni isn’t signed with an Apple developer certificate yet. You only do this once:</p>
+              <p>Allemni isn’t signed with an Apple developer certificate yet, so macOS blocks a downloaded copy the first time. The easiest way round it is to install from Terminal: paste this and press Return.</p>
+              <div class="install-box"><code id="install-cmd-faq">curl -fsSL https://mahmoudilyan.github.io/allemni/install.sh | sh</code><button class="btn btn-sm" type="button" data-copy="install-cmd-faq" data-done="Copied">Copy</button></div>
+              <p>It downloads the latest release from GitHub, checks it, puts Allemni in Applications and opens it. <a href="https://github.com/mahmoudilyan/allemni/blob/main/site/install.sh">Read the script</a> first if you like. Or, with the downloaded file, do this once:</p>
               <ol>
                 <li>Open the downloaded file and drag Allemni into Applications.</li>
                 <li>Open Allemni. When macOS warns you, open System Settings → Privacy &amp; Security.</li>

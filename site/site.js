@@ -62,3 +62,18 @@ for (const c of document.querySelectorAll('.orb-count')) {
   let s = 12
   setInterval(() => { s = s === 1 ? 12 : s - 1; c.textContent = String(s) }, 1000)
 }
+
+// Copy buttons for the Terminal install line.
+for (const button of document.querySelectorAll('[data-copy]')) {
+  const label = button.textContent
+  button.addEventListener('click', async () => {
+    const text = document.getElementById(button.dataset.copy)?.textContent ?? ''
+    try {
+      await window.navigator.clipboard.writeText(text)
+      button.textContent = button.dataset.done
+      setTimeout(() => (button.textContent = label), 1600)
+    } catch {
+      // No clipboard access: the command stays selectable.
+    }
+  })
+}
