@@ -1,4 +1,5 @@
 import { existsSync } from 'node:fs'
+import { rm } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { join } from 'node:path'
 import { EVENT_CHANNEL } from '@allemni/contract'
@@ -32,6 +33,7 @@ import { createPhone, fileFlagStore, voiceApi } from './services'
 import { commonVoiceFolder, tatoebaClipFetcher } from './services/materials'
 import { fixtureFetch } from './library/free/download'
 import { createUpdateChecker, fileDismissStore, type UpdateChecker, updateMode } from './update/checker'
+import { createInstaller, replaceableBundle } from './update/installer'
 
 /** Light --color-surface from packages/ui/src/styles/tokens.css, painted before the renderer loads. */
 const SURFACE_LIGHT = '#f9f6f2'
@@ -58,14 +60,20 @@ let stopSetup: (() => void) | undefined
 /** Asks GitHub for a newer release (packaged app only); null in dev and e2e unless faked. */
 let updates: UpdateChecker | undefined
 
-function createUpdates(userData: string): UpdateChecker | undefined {
+async function createUpdates(userData: string): Promise<UpdateChecker | undefined> {
   const mode = updateMode(app.isPackaged, process.env)
   if (mode.kind === 'off') return undefined
+  const workDir = join(userData, 'updates')
+  // What the last update left behind (the staged app and the swap script) once it has run.
+  await rm(workDir, { recursive: true, force: true }).catch(() => {})
+  const bundle = mode.kind === 'github' ? await replaceableBundle(process.execPath) : null
   return createUpdateChecker({
     current: app.getVersion(),
     fetch,
     store: fileDismissStore(join(userData, 'update.json')),
     openExternal: (url) => shell.openExternal(url),
+    installer: bundle ? createInstaller({ fetch, bundle, workDir }) : null,
+    quit: () => app.quit(),
     // The phone never shows the notice, so the status goes to the window only.
     onChange: (status) => window?.webContents.send(EVENT_CHANNEL, { type: 'update.status', status }),
     fake: mode.kind === 'fake' ? mode.release : undefined,
@@ -209,7 +217,7 @@ async function start(): Promise<void> {
     return picked.canceled ? null : picked.filePaths[0] ?? null
   }
   const materials = { fetch: freeFetch, workDir: join(tmpDir, 'free-sources'), pickFolder }
-  updates = createUpdates(userData)
+  updates = await createUpdates(userData)
   const services = createServices(ctx, { pregen, phone: phone.api, library: { pickFiles }, youtube, materials, setup, update: updates })
   const api = withChangeEvents(services.api, ctx.emit)
   registerIpc(ipcMain, api, (url) => isTrustedUrl(url, devServerUrl))

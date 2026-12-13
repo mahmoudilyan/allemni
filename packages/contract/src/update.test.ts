@@ -2,8 +2,8 @@ import { describe, expect, test } from 'vitest'
 import { DismissUpdateInput, INPUT_SCHEMAS, METHODS, OpenUpdateInput, PHONE_METHODS } from './index'
 
 describe('update check', () => {
-  test('the three update methods are listed, with their schemas, and stay on the Mac', () => {
-    for (const m of ['getUpdateStatus', 'openUpdate', 'dismissUpdate'] as const) {
+  test('the update methods are listed, with their schemas, and stay on the Mac', () => {
+    for (const m of ['getUpdateStatus', 'openUpdate', 'dismissUpdate', 'installUpdate', 'restartToUpdate'] as const) {
       expect(METHODS).toContain(m)
       expect(PHONE_METHODS).not.toContain(m)
     }

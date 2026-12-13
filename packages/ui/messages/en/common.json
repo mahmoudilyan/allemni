@@ -162,6 +162,11 @@
     "download": "Download",
     "notes": "What’s new",
     "dismiss": "Hide until the next version",
-    "failed": "Couldn’t open the page. Try again."
+    "failed": "Couldn’t open the page. Try again.",
+    "install": "Update",
+    "downloading": "Downloading the update",
+    "restart": "Restart to update",
+    "installFailed": "Couldn’t update here. Download it instead.",
+    "restartFailed": "Couldn’t restart. Try again."
   }
 }

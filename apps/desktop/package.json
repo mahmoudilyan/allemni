@@ -13,7 +13,7 @@
     "test": "vitest run --dir src --passWithNoTests --testTimeout=20000",
     "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.sw.json",
     "e2e": "pnpm build && playwright test --pass-with-no-tests",
-    "dist": "pnpm build && electron-builder --mac dmg"
+    "dist": "pnpm build && electron-builder --mac && node scripts/sign-update.mjs"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "^0.3.322",

@@ -1,6 +1,7 @@
-# Ad-hoc signed macOS DMG, released on GitHub (mahmoudilyan/allemni). There is no Apple Developer ID yet,
-# so the app is not notarized: macOS asks before the first launch, and the app cannot update itself
-# (src/main/update/checker.ts only points to the new DMG).
+# Ad-hoc signed macOS DMG and zip, released on GitHub (mahmoudilyan/allemni). There is no Apple Developer ID
+# yet, so the app is not notarized: macOS asks before the first launch, and Squirrel.Mac cannot update it.
+# The app updates itself from the zip instead, checked against a manifest signed by scripts/sign-update.mjs
+# (src/main/update/installer.ts).
 appId: app.allemni.desktop
 productName: Allemni
 copyright: Copyright © 2026 Mahmoud Ilyan. AGPL-3.0-or-later.
@@ -43,8 +44,11 @@ mac:
   target:
     - target: dmg
       arch: [arm64]
+    # What the app's own updater downloads.
+    - target: zip
+      arch: [arm64]
   # Ad-hoc ("-"): every binary is signed and sealed, with no certificate. Replace with the Developer ID
-  # identity (and notarize) once there is one; electron-updater can then install updates.
+  # identity (and notarize) once there is one; electron-updater could then install updates.
   identity: '-'
   hardenedRuntime: true
   # Ad-hoc signing under the hardened runtime needs library validation off (no Team ID to match), plus

@@ -598,4 +598,6 @@ export const INPUT_SCHEMAS = {
   getUpdateStatus: EmptyInput,
   openUpdate: OpenUpdateInput,
   dismissUpdate: DismissUpdateInput,
+  installUpdate: EmptyInput,
+  restartToUpdate: EmptyInput,
 } as const satisfies { [M in keyof AllemniApi]: z.ZodType }

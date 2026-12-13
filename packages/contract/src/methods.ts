@@ -106,6 +106,8 @@ export const METHODS = [
   'getUpdateStatus',
   'openUpdate',
   'dismissUpdate',
+  'installUpdate',
+  'restartToUpdate',
 ] as const satisfies readonly (keyof AllemniApi)[]
 
 export type Method = (typeof METHODS)[number]
@@ -160,6 +162,8 @@ const DESKTOP_ONLY: ReadonlySet<Method> = new Set([
   'getUpdateStatus',
   'openUpdate',
   'dismissUpdate',
+  'installUpdate',
+  'restartToUpdate',
 ])
 
 /** What a paired phone may call; anything else is a 404 on the phone server. */

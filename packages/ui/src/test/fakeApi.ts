@@ -29,6 +29,7 @@ import {
   type VoiceSettingsDTO,
   type VoiceStatusDTO,
   type WeeklyReviewDTO,
+  type UpdateInstallDTO,
 } from '@allemni/contract'
 
 export const FAKE_USER: UserDTO = {
@@ -224,10 +225,11 @@ export type FakeApi = AllemniApi & {
 // In-memory AllemniApi. `init.user: null` starts at first run; overrides replace single methods.
 export function createFakeApi(
   overrides: Partial<AllemniApi> = {},
-  init: { user?: UserDTO | null; gurus?: GuruDTO[]; plans?: PlanDTO[]; weekday?: Weekday; update?: string } & FakeDraftOptions = {},
+  init: { user?: UserDTO | null; gurus?: GuruDTO[]; plans?: PlanDTO[]; weekday?: Weekday; update?: string; updateInstall?: UpdateInstallDTO } & FakeDraftOptions = {},
 ): FakeApi {
   // A newer Allemni main found on GitHub, and the version the learner dismissed.
   const update = init.update ?? null
+  let updateInstall: UpdateInstallDTO = init.updateInstall ?? { state: 'manual' }
   let dismissed: string | null = null
   let state: AppStateDTO = {
     user: init.user === undefined ? FAKE_USER : init.user,
@@ -924,7 +926,18 @@ export function createFakeApi(
     },
     // No newer release unless `init.update` names one; dismissing it hides that version.
     async getUpdateStatus() {
-      return update && update !== dismissed ? { available: true, version: update } : { available: false, version: null }
+      return update && update !== dismissed
+        ? { available: true, version: update, install: updateInstall }
+        : { available: false, version: null, install: { state: 'manual' } }
+    },
+    async installUpdate() {
+      if (!update || update === dismissed) throw new ApiError('not_found', 'No newer release')
+      if (updateInstall.state === 'manual') throw new ApiError('not_ready', 'This update can only be downloaded by hand')
+      updateInstall = { state: 'downloading', progress: null }
+      return base.getUpdateStatus()
+    },
+    async restartToUpdate() {
+      if (updateInstall.state !== 'ready') throw new ApiError('not_ready', 'No update downloaded')
     },
     async openUpdate() {
       if (!update || update === dismissed) throw new ApiError('not_found', 'No newer release')

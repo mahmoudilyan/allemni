@@ -737,9 +737,26 @@ export interface GuruGreetingDTO {
   generated: boolean
 }
 
+/**
+ * How the newer release reaches this Mac.
+ * - `manual`: the notice opens the DMG in the browser. The release has no signed update, or the app runs from
+ *   somewhere it cannot replace itself (the DMG, a translocated copy, a folder it cannot write).
+ * - `idle`: the app can update itself; nothing downloaded yet.
+ * - `downloading`: `progress` is 0–1, or null before the size is known.
+ * - `ready`: downloaded, signature and app checked; a restart swaps it in.
+ * - `failed`: the download or a check failed; the notice offers the DMG instead.
+ */
+export type UpdateInstallDTO =
+  | { state: 'manual' }
+  | { state: 'idle' }
+  | { state: 'downloading'; progress: number | null }
+  | { state: 'ready' }
+  | { state: 'failed' }
+
 /** A newer Allemni on GitHub. `available` is false when there is none, it was dismissed, or this build does not check (dev, e2e). */
 export interface UpdateStatusDTO {
   available: boolean
   /** The newer version ("1.2.0"); null when there is none. */
   version: string | null
+  install: UpdateInstallDTO
 }

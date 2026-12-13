@@ -1,8 +1,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
-import { ApiError, type UpdateStatusDTO } from '@allemni/contract'
+import { ApiError, type UpdateInstallDTO, type UpdateStatusDTO } from '@allemni/contract'
 import { z } from 'zod'
 import { opensUpdateLink } from '../security'
+import type { Installer, UpdateAssets } from './installer'
+import { MANIFEST_ASSET, SIGNATURE_ASSET, ZIP_ASSET } from './manifest'
 import { formatVersion, isNewer, parseVersion } from './version'
 
 /** Where Allemni is released, and the one asset the notice downloads. */
@@ -21,6 +23,8 @@ export interface Release {
   notesUrl: string
   /** The DMG on github.com; the release page when the release has none. */
   downloadUrl: string
+  /** The signed zip the app can update itself from; null when the release has none. */
+  assets: UpdateAssets | null
 }
 
 const ReleaseJson = z.object({
@@ -38,9 +42,15 @@ export function parseRelease(json: unknown): Release | null {
   const version = parseVersion(parsed.data.tag_name)
   if (!version) return null
   const notesUrl = parsed.data.html_url
-  const downloadUrl = parsed.data.assets.find((a) => a.name === DMG_ASSET)?.browser_download_url ?? notesUrl
+  const asset = (name: string) => parsed.data.assets.find((a) => a.name === name)?.browser_download_url
+  const downloadUrl = asset(DMG_ASSET) ?? notesUrl
   if (!opensUpdateLink(notesUrl) || !opensUpdateLink(downloadUrl)) return null
-  return { version: formatVersion(version), notesUrl, downloadUrl }
+  const zipUrl = asset(ZIP_ASSET)
+  const manifestUrl = asset(MANIFEST_ASSET)
+  const signatureUrl = asset(SIGNATURE_ASSET)
+  const assets =
+    zipUrl && manifestUrl && signatureUrl && [zipUrl, manifestUrl, signatureUrl].every(opensUpdateLink) ? { zipUrl, manifestUrl, signatureUrl } : null
+  return { version: formatVersion(version), notesUrl, downloadUrl, assets }
 }
 
 /** Development and e2e only: `ALLEMNI_FAKE_UPDATE=<version>` stands in for a release on GitHub, with no request. */
@@ -52,6 +62,7 @@ export function fakeRelease(version: string): Release | null {
     version: formatVersion(v),
     notesUrl: `https://github.com/${UPDATE_REPO}/releases/tag/${tag}`,
     downloadUrl: `https://github.com/${UPDATE_REPO}/releases/download/${tag}/${DMG_ASSET}`,
+    assets: null,
   }
 }
 
@@ -95,6 +106,10 @@ export interface UpdateDeps {
   store: DismissStore
   /** `shell.openExternal`; only ever called with a URL `opensUpdateLink` allows. */
   openExternal: (url: string) => Promise<void>
+  /** Downloads and swaps in a release; without one (the app cannot replace itself) the notice opens the DMG. */
+  installer?: Installer | null
+  /** Quits the app once the swap script is running. */
+  quit?: () => void
   /** Called when the status changes, to push it to the window. */
   onChange?: (status: UpdateStatusDTO) => void
   clock?: () => number
@@ -113,17 +128,26 @@ export interface UpdateChecker {
   status(): UpdateStatusDTO
   open(link: 'download' | 'notes'): Promise<void>
   dismiss(version: string): UpdateStatusDTO
+  /** Starts the download in the background; returns the status at once. */
+  install(): UpdateStatusDTO
+  restart(): Promise<void>
 }
 
-const NONE: UpdateStatusDTO = { available: false, version: null }
+const NONE: UpdateStatusDTO = { available: false, version: null, install: { state: 'manual' } }
+
+/** The one download in flight or done, for one version. */
+interface Job {
+  version: string
+  install: UpdateInstallDTO
+  staged: string | null
+}
 
 /**
  * Asks GitHub for the latest release and tells the window when it is newer than this app.
  *
- * Without an Apple Developer ID the app cannot replace itself, so the notice only opens the DMG in the
- * browser. Once the app is Developer-ID signed and notarized, `electron-updater` (autoUpdater with the
- * GitHub provider) can take over in `open('download')`: download, verify and install on quit. The
- * check, the status, the dismissal and the notice stay as they are.
+ * The app is ad-hoc signed (no Apple Developer ID), so Squirrel.Mac / electron-updater refuse to install
+ * updates. Instead, when the release carries a zip and a manifest signed with Allemni's update key, `install()`
+ * downloads and checks it (installer.ts) and `restart()` swaps it in. Otherwise Download opens the DMG.
  */
 export function createUpdateChecker(deps: UpdateDeps): UpdateChecker {
   const clock = deps.clock ?? Date.now
@@ -134,9 +158,34 @@ export function createUpdateChecker(deps: UpdateDeps): UpdateChecker {
   let timer: ReturnType<typeof setInterval> | undefined
   let running: Promise<void> | null = null
 
+  let job: Job | null = null
+
+  function installOf(release: Release): UpdateInstallDTO {
+    if (job?.version === release.version) return job.install
+    return deps.installer && release.assets ? { state: 'idle' } : { state: 'manual' }
+  }
+
   function status(): UpdateStatusDTO {
     if (!latest || !isNewer(latest.version, deps.current) || deps.store.load() === latest.version) return NONE
-    return { available: true, version: latest.version }
+    return { available: true, version: latest.version, install: installOf(latest) }
+  }
+
+  function setJob(next: Job): void {
+    job = next
+    deps.onChange?.(status())
+  }
+
+  async function runJob(release: Release, installer: Installer, assets: UpdateAssets): Promise<void> {
+    const { version } = release
+    try {
+      const staged = await installer.prepare(version, assets, (progress) => {
+        if (job?.version === version && job.install.state === 'downloading') setJob({ version, install: { state: 'downloading', progress }, staged: null })
+      })
+      if (job?.version === version) setJob({ version, install: { state: 'ready' }, staged })
+    } catch (error) {
+      console.error('[update] could not prepare', version, error)
+      if (job?.version === version) setJob({ version, install: { state: 'failed' }, staged: null })
+    }
   }
 
   async function fetchLatest(): Promise<void> {
@@ -170,7 +219,7 @@ export function createUpdateChecker(deps: UpdateDeps): UpdateChecker {
         // Offline, timed out or an odd answer: say nothing and try again next time.
       }
       const after = status()
-      if (after.available !== before.available || after.version !== before.version) deps.onChange?.(after)
+      if (after.available !== before.available || after.version !== before.version || after.install.state !== before.install.state) deps.onChange?.(after)
     })().finally(() => (running = null))
     return running
   }
@@ -200,6 +249,23 @@ export function createUpdateChecker(deps: UpdateDeps): UpdateChecker {
       const next = status()
       deps.onChange?.(next)
       return next
+    },
+    install() {
+      const current = status()
+      if (!current.available || !latest) throw new ApiError('not_found', 'No newer release')
+      const { installer } = deps
+      const { assets } = latest
+      if (!installer || !assets) throw new ApiError('not_ready', 'This update can only be downloaded by hand')
+      if (current.install.state === 'downloading' || current.install.state === 'ready') return current
+      setJob({ version: latest.version, install: { state: 'downloading', progress: null }, staged: null })
+      void runJob(latest, installer, assets)
+      return status()
+    },
+    async restart() {
+      const staged = job && latest && job.version === latest.version && job.install.state === 'ready' ? job.staged : null
+      if (!staged || !deps.installer) throw new ApiError('not_ready', 'No update downloaded')
+      await deps.installer.swap(staged)
+      deps.quit?.()
     },
   }
 }

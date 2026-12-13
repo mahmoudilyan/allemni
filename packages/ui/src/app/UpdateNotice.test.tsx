@@ -45,7 +45,7 @@ describe('update notice', () => {
     renderApp({ api, screens })
     const nav = await sidebar()
     await waitFor(() => expect(api.calls.getUpdateStatus.length).toBeGreaterThan(0))
-    api.emit({ type: 'update.status', status: { available: true, version: '2.0.0' } })
+    api.emit({ type: 'update.status', status: { available: true, version: '2.0.0', install: { state: 'manual' } } })
     expect(await nav.findByRole('region', { name: 'New version' })).toHaveTextContent('Allemni 2.0.0 is ready')
   })
 
@@ -62,6 +62,39 @@ describe('update notice', () => {
     const nav = await sidebar()
     await user.click(await nav.findByRole('button', { name: 'Download' }))
     expect(await nav.findByRole('alert')).toHaveTextContent('Couldn’t open the page. Try again.')
+  })
+
+  test('when the app can replace itself, Update downloads in the background and shows progress', async () => {
+    const api = createFakeApi({}, { update: '1.2.0', updateInstall: { state: 'idle' } })
+    const { user } = renderApp({ api, screens })
+    const nav = await sidebar()
+    const notice = within(await nav.findByRole('region', { name: 'New version' }))
+    expect(notice.queryByRole('button', { name: 'Download' })).not.toBeInTheDocument()
+    await user.click(notice.getByRole('button', { name: 'Update' }))
+    expect(api.calls.installUpdate).toEqual([undefined])
+    expect(await notice.findByRole('progressbar', { name: 'Downloading the update' })).toBeInTheDocument()
+    expect(notice.getByRole('button', { name: 'Update' })).toBeDisabled()
+
+    api.emit({ type: 'update.status', status: { available: true, version: '1.2.0', install: { state: 'downloading', progress: 0.42 } } })
+    await waitFor(() => expect(notice.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '42'))
+  })
+
+  test('a downloaded update restarts into the new version', async () => {
+    const api = createFakeApi({}, { update: '1.2.0', updateInstall: { state: 'ready' } })
+    const { user } = renderApp({ api, screens })
+    const nav = await sidebar()
+    await user.click(await nav.findByRole('button', { name: 'Restart to update' }))
+    expect(api.calls.restartToUpdate).toEqual([undefined])
+  })
+
+  test('a failed update offers the DMG instead', async () => {
+    const api = createFakeApi({}, { update: '1.2.0', updateInstall: { state: 'failed' } })
+    const { user } = renderApp({ api, screens })
+    const nav = await sidebar()
+    const notice = within(await nav.findByRole('region', { name: 'New version' }))
+    expect(notice.getByText('Couldn’t update here. Download it instead.')).toBeInTheDocument()
+    await user.click(notice.getByRole('button', { name: 'Download' }))
+    expect(api.calls.openUpdate).toEqual([{ link: 'download' }])
   })
 
   test('in Arabic the version stays left to right', async () => {

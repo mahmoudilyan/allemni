@@ -293,4 +293,8 @@ export interface AllemniApi {
   openUpdate(i: OpenUpdateInput): Promise<void>
   /** Hides the notice until a version later than `version` is out. */
   dismissUpdate(i: DismissUpdateInput): Promise<UpdateStatusDTO>
+  /** Starts downloading the newer release in the background, when `install.state` is `idle` or `failed`; returns at once. `not_found` without one, `not_ready` when it can only be downloaded by hand. */
+  installUpdate(): Promise<UpdateStatusDTO>
+  /** Quits, swaps in the downloaded app and opens it, when `install.state` is `ready`. `not_ready` otherwise. */
+  restartToUpdate(): Promise<void>
 }

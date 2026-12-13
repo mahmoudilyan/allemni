@@ -2,6 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import type { UpdateStatusDTO } from '@allemni/contract'
+import type { Installer } from './installer'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import {
   createUpdateChecker,
@@ -53,7 +54,7 @@ function setup(fetchImpl: (url: string, init?: RequestInit) => Promise<Response>
 
 describe('parseRelease', () => {
   it('takes the version, the release page and the DMG', () => {
-    expect(parseRelease(release())).toEqual({ version: '1.2.0', notesUrl: NOTES, downloadUrl: DMG })
+    expect(parseRelease(release())).toEqual({ version: '1.2.0', notesUrl: NOTES, downloadUrl: DMG, assets: null })
   })
 
   it('without the DMG, Download opens the release page', () => {
@@ -88,16 +89,16 @@ describe('updateMode', () => {
 describe('createUpdateChecker', () => {
   it('a newer release on GitHub is available, and the window hears about it once', async () => {
     const { checker, fetch, changes } = setup(async () => json(release()))
-    expect(checker.status()).toEqual({ available: false, version: null })
+    expect(checker.status()).toEqual({ available: false, version: null, install: { state: 'manual' } })
     await checker.check()
     expect(fetch).toHaveBeenCalledTimes(1)
     const [url, init] = fetch.mock.calls[0] ?? []
     expect(url).toBe(LATEST_RELEASE_URL)
     expect(init?.signal).toBeInstanceOf(AbortSignal)
     expect(new Headers(init?.headers).has('authorization')).toBe(false)
-    expect(checker.status()).toEqual({ available: true, version: '1.2.0' })
+    expect(checker.status()).toEqual({ available: true, version: '1.2.0', install: { state: 'manual' } })
     await checker.check()
-    expect(changes).toEqual([{ available: true, version: '1.2.0' }])
+    expect(changes).toEqual([{ available: true, version: '1.2.0', install: { state: 'manual' } }])
   })
 
   it('the same or an older version is not an update', async () => {
@@ -120,7 +121,7 @@ describe('createUpdateChecker', () => {
     for (const fail of failures) {
       const { checker, changes } = setup(fail)
       await expect(checker.check()).resolves.toBeUndefined()
-      expect(checker.status()).toEqual({ available: false, version: null })
+      expect(checker.status()).toEqual({ available: false, version: null, install: { state: 'manual' } })
       expect(changes).toEqual([])
     }
   })
@@ -162,7 +163,7 @@ describe('createUpdateChecker', () => {
     await checker.check()
     await checker.check()
     expect(new Headers(fetch.mock.calls[1]?.[1]?.headers).get('if-none-match')).toBe('"abc"')
-    expect(checker.status()).toEqual({ available: true, version: '1.2.0' })
+    expect(checker.status()).toEqual({ available: true, version: '1.2.0', install: { state: 'manual' } })
   })
 
   it('dismissing hides this version only, across launches, until a later one is out', async () => {
@@ -172,8 +173,8 @@ describe('createUpdateChecker', () => {
       let tag = 'v1.2.0'
       const first = setup(async () => json(release({ tag_name: tag })), { store })
       await first.checker.check()
-      expect(first.checker.dismiss('1.2.0')).toEqual({ available: false, version: null })
-      expect(first.changes.at(-1)).toEqual({ available: false, version: null })
+      expect(first.checker.dismiss('1.2.0')).toEqual({ available: false, version: null, install: { state: 'manual' } })
+      expect(first.changes.at(-1)).toEqual({ available: false, version: null, install: { state: 'manual' } })
 
       const relaunched = setup(async () => json(release({ tag_name: tag })), { store: fileDismissStore(join(dir, 'update.json')) })
       await relaunched.checker.check()
@@ -181,7 +182,7 @@ describe('createUpdateChecker', () => {
 
       tag = 'v1.3.0'
       await relaunched.checker.check()
-      expect(relaunched.checker.status()).toEqual({ available: true, version: '1.3.0' })
+      expect(relaunched.checker.status()).toEqual({ available: true, version: '1.3.0', install: { state: 'manual' } })
     } finally {
       rmSync(dir, { recursive: true, force: true })
     }
@@ -209,7 +210,7 @@ describe('createUpdateChecker', () => {
     await checker.check()
     checker.stop()
     expect(fetch).not.toHaveBeenCalled()
-    expect(checker.status()).toEqual({ available: true, version: '9.9.9' })
+    expect(checker.status()).toEqual({ available: true, version: '9.9.9', install: { state: 'manual' } })
   })
 
   it('start checks now and again every interval, until stopped', async () => {
@@ -238,3 +239,87 @@ describe('createUpdateChecker', () => {
 })
 
 afterEach(() => vi.restoreAllMocks())
+
+describe('self-update', () => {
+  const BASE = 'https://github.com/mahmoudilyan/allemni/releases/download/v1.2.0/'
+  const withUpdate = () =>
+    release({
+      assets: [
+        { name: 'Allemni-arm64.dmg', browser_download_url: DMG },
+        { name: 'Allemni-arm64.zip', browser_download_url: `${BASE}Allemni-arm64.zip` },
+        { name: 'allemni-update.json', browser_download_url: `${BASE}allemni-update.json` },
+        { name: 'allemni-update.json.sig', browser_download_url: `${BASE}allemni-update.json.sig` },
+      ],
+    })
+
+  function setupInstall(prepare: Installer['prepare'], body = withUpdate()) {
+    const installer = { prepare: vi.fn(prepare), swap: vi.fn(async () => {}) }
+    const quit = vi.fn()
+    const changes: UpdateStatusDTO[] = []
+    const checker = createUpdateChecker({
+      current: '1.0.0',
+      fetch: (async () => json(body)) as unknown as typeof fetch,
+      store: memoryStore(),
+      openExternal: async () => {},
+      onChange: (s) => changes.push(s),
+      installer,
+      quit,
+    })
+    return { checker, installer, quit, changes }
+  }
+
+  it('reads the signed update from the release', () => {
+    expect(parseRelease(withUpdate())?.assets).toEqual({
+      zipUrl: `${BASE}Allemni-arm64.zip`,
+      manifestUrl: `${BASE}allemni-update.json`,
+      signatureUrl: `${BASE}allemni-update.json.sig`,
+    })
+  })
+
+  it('without the signed update, or an app that can replace itself, the notice falls back to the DMG', async () => {
+    const { checker } = setupInstall(async () => '', release())
+    await checker.check()
+    expect(checker.status().install).toEqual({ state: 'manual' })
+    expect(() => checker.install()).toThrow(/by hand/)
+
+    const plain = createUpdateChecker({ current: '1.0.0', fetch: (async () => json(withUpdate())) as unknown as typeof fetch, store: memoryStore(), openExternal: async () => {} })
+    await plain.check()
+    expect(plain.status().install).toEqual({ state: 'manual' })
+  })
+
+  it('downloads in the background, then restarts into it', async () => {
+    let finish: (staged: string) => void = () => {}
+    const { checker, installer, quit, changes } = setupInstall((_v, _a, onProgress) => {
+      onProgress(0.5)
+      return new Promise((resolve) => (finish = resolve))
+    })
+    await checker.check()
+    expect(checker.status().install).toEqual({ state: 'idle' })
+    await expect(checker.restart()).rejects.toThrow(/No update downloaded/)
+
+    expect(checker.install().install).toEqual({ state: 'downloading', progress: 0.5 })
+    // A second click while it downloads does not start another.
+    checker.install()
+    expect(installer.prepare).toHaveBeenCalledTimes(1)
+
+    finish('/staged/Allemni.app')
+    await vi.waitFor(() => expect(checker.status().install).toEqual({ state: 'ready' }))
+    expect(changes.at(-1)?.install).toEqual({ state: 'ready' })
+
+    await checker.restart()
+    expect(installer.swap).toHaveBeenCalledWith('/staged/Allemni.app')
+    expect(quit).toHaveBeenCalled()
+  })
+
+  it('a failed download says so and can be tried again', async () => {
+    const { checker, installer } = setupInstall(async () => {
+      throw new Error('offline')
+    })
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    await checker.check()
+    checker.install()
+    await vi.waitFor(() => expect(checker.status().install).toEqual({ state: 'failed' }))
+    checker.install()
+    expect(installer.prepare).toHaveBeenCalledTimes(2)
+  })
+})

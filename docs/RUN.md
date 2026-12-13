@@ -363,20 +363,27 @@ serves the phone app on `http://127.0.0.1:47821` (open it in a desktop browser w
 pnpm --filter @allemni/desktop dist
 ```
 
-Output: `apps/desktop/dist/Allemni-arm64.dmg` (the same name for every version; also `apps/desktop/dist/mac-arm64/Allemni.app`). The version is `apps/desktop/package.json`'s, and the GitHub release tag is `v` plus it (`v1.0.0`), with `Allemni-arm64.dmg` attached.
+Output in `apps/desktop/dist/` (the same names for every version): `Allemni-arm64.dmg`, `Allemni-arm64.zip` (what the app updates itself from), `allemni-update.json` and `allemni-update.json.sig` (the signed manifest), and `mac-arm64/Allemni.app`. The version is `apps/desktop/package.json`'s, and the GitHub release tag is `v` plus it:
+
+```sh
+cd apps/desktop/dist
+gh release create v1.1.0 Allemni-arm64.dmg Allemni-arm64.zip allemni-update.json allemni-update.json.sig
+```
+
+- **Update key.** `dist` ends with `scripts/sign-update.mjs`, which signs the manifest with the Ed25519 key in `~/.config/allemni/update-signing-key.pem` (or `ALLEMNI_UPDATE_KEY`). Keep that file off GitHub and back it up somewhere safe (a password manager): installed apps only accept updates signed by it (`UPDATE_PUBLIC_KEY` in `src/main/update/manifest.ts`). If it is lost, make a new pair, put the new public key in the app, and everyone installs that release by hand once.
 
 - **Signing.** Ad-hoc (`mac.identity: "-"`), under the hardened runtime with `build/entitlements.mac.plist` (JIT, library validation off, microphone). There is no Apple Developer ID yet, so it is not notarized: after dragging to Applications, open it with right-click → Open the first time (or System Settings → Privacy & Security → Open Anyway). Check the signature with `codesign -dv --verbose=2 apps/desktop/dist/mac-arm64/Allemni.app`.
 - **Fuses.** `electronFuses` turns off `RunAsNode`, `NODE_OPTIONS` and `--inspect`, loads the app only from `app.asar` and checks its integrity. They are flipped in the packaged binary only; e2e and `pnpm dev` run the `electron` package's own binary, untouched.
 
 ### Update check
 
-A packaged app asks GitHub for `https://api.github.com/repos/mahmoudilyan/allemni/releases/latest` on launch and every 24 hours (no sign-in, 10 s timeout; offline, errors and rate limits are silent, and a rate limit waits for GitHub's reset time). When the tag is a newer version than the app's, the sidebar foot shows "Allemni 1.2.0 is ready" with **Download** (the release's `Allemni-arm64.dmg`) and **What's new** (the release page). Both open in the browser through main, which only opens `https://github.com/mahmoudilyan/allemni/releases/…`. Hiding it lasts until a later version (`<userData>/update.json`). The phone never shows it. Dev and e2e builds never ask GitHub; `ALLEMNI_FAKE_UPDATE=9.9.9` fakes a release:
+A packaged app asks GitHub for `https://api.github.com/repos/mahmoudilyan/allemni/releases/latest` on launch and every 24 hours (no sign-in, 10 s timeout; offline, errors and rate limits are silent, and a rate limit waits for GitHub's reset time). When the tag is a newer version than the app's, the sidebar foot shows "Allemni 1.2.0 is ready" with **Update** and **What's new** (the release page). Both open in the browser through main, which only opens `https://github.com/mahmoudilyan/allemni/releases/…`. Hiding it lasts until a later version (`<userData>/update.json`). The phone never shows it. Dev and e2e builds never ask GitHub; `ALLEMNI_FAKE_UPDATE=9.9.9` fakes a release:
 
 ```sh
 ALLEMNI_FAKE_UPDATE=9.9.9 ALLEMNI_DATA_DIR="$(mktemp -d)" pnpm --filter @allemni/desktop dev
 ```
 
-Once the app is signed with a Developer ID and notarized, `electron-updater` can replace the download step (see `apps/desktop/src/main/update/checker.ts`).
+**Self-update** (`src/main/update/installer.ts`). Ad-hoc signed apps cannot use Squirrel.Mac, so the app does it itself. **Update** downloads the release's `allemni-update.json` and `.sig`, checks the Ed25519 signature and that it names this version, downloads `Allemni-arm64.zip` into `<userData>/updates/` (size and SHA-256 must match, only from github.com and GitHub's download hosts), unpacks it with `ditto`, and checks the app's bundle id, version and `codesign --verify --deep --strict`. **Restart to update** writes `swap.sh`, which waits for the app to quit, copies the new app beside the old, swaps them with two renames (putting the old one back if a step fails) and opens it. Files the app downloads carry no quarantine flag, so Gatekeeper does not ask again. The app falls back to **Download** (the DMG in the browser) when the release has no signed update, when it runs from the DMG, a translocated copy or a folder the user cannot write, and when any step fails.
 
 The DMG ships the phone web app in `Allemni.app/Contents/Resources/phone/` and the microphone usage string (`NSMicrophoneUsageDescription`) in `Info.plist`.
 
